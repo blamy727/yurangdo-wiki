@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유랑도 위키</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a friendly field guide for players of a healing RPG island
+   IDEA a traveller's guidebook for the island: chapters as tabs, tables like a printed almanac
+   PICTURE an illustrated island at sea across the top band, plaza on the hill, a slime and a balloon
+   COLOUR sea blue ground band, deep sea ink, grass green support, coral accent for warnings and highlights
+   TYPE Jua display + Noto Sans KR text
+   LAYOUT title and search over the scene band; chapter row below; one chapter at a time, full width */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d26);--ink:light-dark(#0f2d3a,#e6f1f4);--soft:light-dark(#4a6470,#9db6bf);--line:light-dark(#d9e6ea,#21404d);--card:light-dark(#f3f9fa,#122c37);--sea:light-dark(#2d8fb8,#14506b);--sea2:light-dark(#7cc9e3,#1d6a88);--sky:light-dark(#cfeefa,#0d2532);--sky2:light-dark(#fdf3dc,#12344a);--grass:light-dark(#3f9b5a,#3b8a55);--grass2:light-dark(#6cc17b,#4fa368);--sand:light-dark(#f3dca4,#b59a63);--coral:light-dark(#e2553a,#ff8a6c);--gold:light-dark(#b9851a,#f1c15b)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,60px)}
+h2{font-size:clamp(30px,4vw,40px);margin-bottom:6px}
+h3{font-size:23px;margin:34px 0 10px}
+p{margin:8px 0;max-width:72ch}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{position:relative;overflow:hidden;background:var(--sky);min-height:330px;display:flex;align-items:flex-start}
+header svg{position:absolute;inset:0;width:100%;height:100%}
+.head{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding-bottom:150px}
+.lead{font-size:18px;max-width:34ch;margin:0}
+.search{display:flex;gap:8px;max-width:440px}
+.search input{flex:1;font:16px "Noto Sans KR",sans-serif;padding:11px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);min-height:46px}
+.search input:focus{outline:3px solid var(--coral);outline-offset:2px}
+.search button{font:500 15px "Noto Sans KR",sans-serif;border:0;border-radius:12px;padding:0 16px;background:var(--ink);color:var(--bg);cursor:pointer;min-height:46px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);}
+nav .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto}
+nav a{flex:none;text-decoration:none;color:var(--bg);padding:9px 14px;border-radius:999px;font-weight:500;font-size:15px;min-height:40px;display:flex;align-items:center}
+nav a:hover{background:color-mix(in srgb,var(--bg) 18%,transparent)}
+nav a[aria-current=page]{background:var(--coral);color:#fff}
+.scroll{overflow-x:auto}
+main section{display:none}
+main section.on{display:block}
+.intro{font-size:17px;color:var(--soft);max-width:70ch}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 4px}
+th{font-weight:700;text-align:left;border-bottom:2px solid var(--ink);padding:8px 10px;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:hover{background:var(--card)}
+.tw{overflow-x:auto;margin:0 0 8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px 36px}
+.box{background:var(--card);border-radius:14px;padding:16px 18px}
+.box h3{margin-top:0}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:4px 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+.guess{background:color-mix(in srgb,var(--coral) 16%,transparent);color:var(--coral)}
+.ult{background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--gold)}
+.k{font:600 14px "Noto Sans KR",sans-serif;border:1.5px solid var(--soft);border-bottom-width:3px;border-radius:6px;padding:0 6px;white-space:nowrap}
+code{font:14px ui-monospace,Menlo,Consolas,monospace;background:var(--card);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--soft)}
+mark{background:color-mix(in srgb,var(--coral) 30%,transparent);color:inherit;border-radius:3px}
+.hide{display:none!important}
+.jobhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:38px 0 6px}
+.jobhead h3{margin:0}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;min-width:60px}
+.bar i{display:block;height:100%;background:var(--grass)}
+.empty{padding:20px 0;color:var(--soft);display:none}
+footer{background:var(--ink);color:var(--bg);font-size:14px}
+footer p{max-width:none}
+@media(max-width:600px){header{min-height:300px}.head{padding-bottom:120px}table{font-size:13px}th,td{padding:6px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--soft);font-weight:500}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+<svg viewBox="0 0 1400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+<linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sea2)"/><stop offset="1" style="stop-color:var(--sea)"/></linearGradient>
+<g id="tr"><rect x="-4" y="-6" width="8" height="26" rx="2" fill="#7a5532"/><circle r="22" cy="-22" style="fill:var(--grass)"/><circle r="15" cx="-8" cy="-30" style="fill:var(--grass2)"/></g>
+</defs>
+<rect width="1400" height="420" fill="url(#sk)"/>
+<g opacity=".55" fill="#fff"><ellipse cx="1120" cy="70" rx="70" ry="18"/><ellipse cx="1160" cy="58" rx="42" ry="20"/><ellipse cx="860" cy="110" rx="50" ry="12"/></g>
+<rect y="318" width="1400" height="102" fill="url(#se)"/>
+<path d="M560 330 C640 250 760 200 900 196 C1040 192 1170 236 1260 330Z" style="fill:var(--sand)"/>
+<path d="M600 318 C680 248 780 214 900 210 C1030 206 1140 246 1220 318Z" style="fill:var(--grass)"/>
+<path d="M760 232 C820 200 900 186 980 196 C1020 202 1050 214 1070 226 C990 216 880 216 760 232Z" style="fill:var(--grass2)" opacity=".8"/>
+<g transform="translate(880 150)"><rect x="-38" y="0" width="76" height="52" style="fill:var(--sky2)"/><rect x="-38" y="0" width="76" height="52" fill="#f6efe2" opacity=".9"/><path d="M-50 2 L0 -36 L50 2Z" style="fill:var(--coral)"/><rect x="-10" y="22" width="20" height="30" fill="#7a5532"/><rect x="18" y="12" width="12" height="12" style="fill:var(--sea2)"/><rect x="-30" y="12" width="12" height="12" style="fill:var(--sea2)"/></g>
+<use href="#tr" x="700" y="272"/><use href="#tr" x="760" y="250"/><use href="#tr" x="1010" y="236"/><use href="#tr" x="1090" y="262"/><use href="#tr" x="1150" y="292"/><use href="#tr" x="650" y="300"/>
+<g transform="translate(990 290)"><ellipse rx="26" ry="5" cy="12" fill="#000" opacity=".15"/><path d="M-24 10 C-24 -22 24 -22 24 10Z" fill="#8fd0ff" opacity=".9"/><circle cx="-8" cy="-2" r="3" fill="#0f2d3a"/><circle cx="8" cy="-2" r="3" fill="#0f2d3a"/><path d="M-14 -12 C-8 -18 0 -18 4 -16" stroke="#fff" stroke-width="4" fill="none" opacity=".7"/></g>
+<g class="bob"><path d="M1196 230 C1190 200 1178 170 1176 146" stroke="var(--ink)" stroke-width="1.5" fill="none" opacity=".6"/><path d="M1176 146 C1150 120 1150 96 1176 96 C1202 96 1202 120 1176 146Z" style="fill:var(--coral)"/><path d="M1166 106 C1170 100 1176 100 1180 102" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/></g>
+<g style="fill:var(--sea)" opacity=".9"><path d="M330 336 l40 0 l-6 14 l-30 0Z"/><rect x="348" y="300" width="3" height="36" fill="#7a5532"/><path d="M352 302 L380 330 L352 330Z" fill="#fff"/></g>
+<g stroke="#fff" stroke-width="2" opacity=".5" fill="none"><path d="M80 360 q20 -8 40 0 t40 0"/><path d="M420 390 q20 -8 40 0 t40 0"/><path d="M1260 372 q20 -8 40 0 t40 0"/></g>
+</svg>
+<div class="wrap head">
+<h1>유랑도 위키</h1>
+<p class="lead">힐링 RPG 경제 서버 유랑도의 플레이 안내서입니다. 직업, 강화, 던전, 시장 시세까지 한곳에서 찾을 수 있습니다.</p>
+<form class="search" id="sf" role="search"><input id="q" type="search" placeholder="예) 강화 확률, 별젤리, 탈것" aria-label="위키 검색" autocomplete="off"><button type="submit">찾기</button></form>
+</div>
+</header>
+<nav><div class="scroll" id="nav"></div></nav>
+<main class="band"><div class="wrap" id="main">
+<p class="empty" id="none">찾는 내용이 없습니다. 다른 낱말로 검색해 보시기 바랍니다.</p>
+
+<section id="start" data-t="시작하기">
+<h2>처음 오셨다면</h2>
+<p class="intro">유랑도는 생활 직업으로 돈을 벌고, 던전에서 장비를 키우며, 시장과 경매장으로 다른 유랑자와 거래하는 힐링 RPG 경제 서버입니다. 서버는 2월 28일 결산식까지 운영됩니다.</p>
+<div class="cols">
+<div class="box"><h3>첫 접속</h3><ul>
+<li>한글 닉네임은 2~8자로 정합니다.</li>
+<li>처음 접속하면 먹을거리가 든 <b>유랑자 꾸러미</b>를 받습니다. 우클릭해서 열어 보세요.</li>
+<li>초보자 기간에는 죽어도 아이템과 경험치를 잃지 않습니다. 생활 직업을 처음 고르는 순간(1차 전직) 초보자 보호가 끝납니다.</li>
+<li>궁금한 명령어는 <code>/도움말</code>로 확인할 수 있습니다.</li>
+</ul></div>
+<div class="box"><h3>이동</h3><ul>
+<li>마을 귀환 주문서(500G)를 우클릭하면 광장으로 돌아옵니다.</li>
+<li>광장의 '야생으로 이동' NPC를 누르면 야생에 찍어 둔 침대·리스폰 앵커 위치나 야생 기본 스폰 지점으로 갑니다.</li>
+<li><code>/긴급귀환</code>으로 3시간마다 귀환 주문서 1장을 무료로 받습니다.</li>
+</ul></div>
+<div class="box"><h3>화폐</h3><ul>
+<li><b>골드(G)</b> 기본 화폐입니다. 왼쪽 위에 잔액이 보이고 <code>/골드</code>로도 확인합니다.</li>
+<li><b>유랑 코인</b> 특수 화폐입니다. 직업 코인을 모아 교환해서 얻고 유랑 코인 상점에서 씁니다.</li>
+<li><b>외형 코인</b> 외형 상인에서 꾸미기 상자를 살 때 씁니다.</li>
+<li><b>직업 코인</b> 생활 직업 활동으로 모읍니다. 같은 코인 4개 또는 다른 직업 코인 2개로 유랑 코인을 만듭니다.</li>
+</ul></div>
+<div class="box"><h3>내 땅 갖기</h3><ul>
+<li>기본 상인에게 땅문서를 100,000G에 삽니다.</li>
+<li>땅문서를 들고 광장 주거 구역을 걸으면 청크 경계가 보입니다. 초록색일 때 우클릭하면 내 땅이 됩니다.</li>
+<li>가질 수 있는 청크 수에는 제한이 없습니다. 높이 67~128 사이에만 지을 수 있습니다.</li>
+<li>남의 땅에 있는 상자를 열 수 있습니다.</li>
+</ul></div>
+</div>
+<div class="box"><h3>알아 두면 좋은 것</h3><ul>
+<li>주민과 떠돌이 상인과는 거래할 수 없습니다.</li>
+<li>경작지는 밟아도 흙으로 바뀌지 않습니다.</li>
+<li>내구도가 1 남은 도구로는 블록이 캐지지 않아 도구가 부서지지 않습니다.</li>
+</ul></div>
+<h3>추천 성장 순서</h3>
+<div class="tw"><table class="stack"><thead><tr><th>단계</th><th>할 일</th><th>자세히</th></tr></thead><tbody>
+<tr><td>처음</td><td>생활 직업 1차(5,000~15,000G)를 고르고 채광·농사·낚시로 시장에 팔아 자금을 모읍니다.</td><td><a href="#life">생활 직업</a>, <a href="#economy">경매장</a></td></tr>
+<tr><td>자금이 모이면</td><td>생활 직업을 2차 이상으로 올려 수입을 늘리고, 수리 키트로 장비 내구도를 관리합니다.</td><td><a href="#life">생활 직업</a>, <a href="#repair">수리 키트</a></td></tr>
+<tr><td>전투 시작</td><td>전투 직업을 고르고 슬라임 동굴(3,000G)에서 경험치와 강화석을 모읍니다.</td><td><a href="#combat">전투 직업</a>, <a href="#dungeon">던전</a></td></tr>
+<tr><td>장비 키우기</td><td>모은 강화석으로 무기·방어구를 강화하고, 보주로 잠재옵션을 붙입니다.</td><td><a href="#enhance">강화</a></td></tr>
+</tbody></table></div>
+<h3>파티</h3>
+<p>파티는 최대 4명입니다. <code>/파티 생성 [이름]</code>, <code>/파티 초대 &lt;닉네임&gt;</code>, <code>/파티 나가기</code>, <code>/파티 채팅 &lt;내용&gt;</code>을 씁니다. 파티장은 <code>/파티 추방</code>, <code>/파티 위임</code>, <code>/파티 해체</code>를 쓸 수 있습니다. 초대는 60초 동안 유효합니다.</p>
+<h3>잃지 않게 지키기</h3>
+<p>인벤토리 보호권(50,000G)을 가지고 있으면 죽어도 아이템과 경험치를 잃지 않습니다. 지켜 줄 때마다 1장씩 사라집니다.</p>
+</section>
+
+<section id="life" data-t="생활 직업">
+<h2>생활 직업</h2>
+<p class="intro">광부, 농부, 어부, 세공사 중 하나를 고르고 골드를 내서 1차부터 4차까지 전직합니다. 전직 단계가 오를수록 해당 직업 아이템을 시장에 팔 때 판매가가 크게 오릅니다.</p>
+<div class="tw"><table><thead><tr><th>직업</th><th class="n">1차</th><th class="n">2차</th><th class="n">3차</th><th class="n">4차</th><th class="n">합계</th></tr></thead><tbody id="lifecost"></tbody></table></div>
+<p class="note">직업을 바꾸면 10,000G가 들고 전직 단계가 모두 사라집니다. 유랑 코인 상점의 생활 직업 초기화권(50코인)으로도 초기화할 수 있습니다.</p>
+<div class="cols" id="lifejobs"></div>
+<h3>세공사 열쇠 제작</h3>
+<p>세공사는 세공 작업대(세공 상인 3,000G)를 설치하고 우클릭해 보물 상자 열쇠를 만듭니다. 전직 단계가 오를수록 높은 등급의 열쇠를 만들 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>열쇠</th><th>필요 단계</th><th>재료</th></tr></thead><tbody>
+<tr><td>C급</td><td>세공사 1차</td><td>구리 주괴 50, 자수정 조각 5, 다이아몬드 3</td></tr>
+<tr><td>B급</td><td>세공사 2차</td><td>C급 열쇠 1 + 20,000G</td></tr>
+<tr><td>A급</td><td>세공사 3차</td><td>B급 열쇠 1 + 50,000G</td></tr>
+<tr><td>S급</td><td>세공사 4차</td><td>A급 열쇠 1 + 100,000G</td></tr>
+</tbody></table></div>
+<h3>직업 코인</h3>
+<p>생활 직업 활동을 하면 직업 코인을 모을 수 있습니다. 같은 코인 4개 또는 다른 직업 코인 2개로 유랑 코인을 만들 수 있습니다.</p>
+</section>
+
+<section id="combat" data-t="전투 직업">
+<h2>전투 직업</h2>
+<p class="intro">던전에서 함께할 전투 직업을 하나 고릅니다. 직업마다 쓰는 무기와 싸우는 방식이 다르고, 던전에서 몬스터를 잡으며 성장할수록 새 스킬이 열립니다.</p>
+<div class="cols">
+<div class="box"><h3>전사</h3><p>검을 들고 맨 앞에서 싸우는 근접 직업입니다. 보호막과 방패로 아군을 지키는 방어형과, 묵직한 한 방으로 적을 몰아붙이는 브루저형 스킬을 함께 씁니다.</p></div>
+<div class="box"><h3>궁수</h3><p>활을 쓰는 원거리 직업입니다. 먼 곳의 적을 노리는 저격과, 가까이에서 빠르게 쏟아붓는 연사를 오가며 구르기와 도약으로 거리를 조절합니다.</p></div>
+<div class="box"><h3>메이지</h3><p>넓은 범위를 한꺼번에 쓸어 내는 광역 직업입니다. 바라보는 지점에 마법을 떨어뜨리고, 점멸과 마력 장막으로 위험을 피합니다.</p></div>
+<div class="box"><h3>드루이드</h3><p>적을 약하게 만들고 오래 괴롭히는 디버프·지속피해 직업입니다. 가시씨앗과 포자로 피해를 쌓고, 덩굴로 적을 묶어 파티를 돕습니다.</p></div>
+</div>
+<p>전투 직업은 전투 직업 선택권으로 고릅니다.</p>
+</section>
+
+<section id="enhance" data-t="강화">
+<h2>장비 강화</h2>
+<p class="intro">강화 NPC에게 강화석과 골드를 내고 장비를 강화합니다. 실패하면 단계가 유지되거나 떨어지고, 높은 단계에서는 장비가 파괴될 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>장비</th><th class="n">최대 강화</th><th>강화 효과</th></tr></thead><tbody>
+<tr><td>무기</td><td class="n">+15</td><td>공격력</td></tr>
+<tr><td>방어구</td><td class="n">+10</td><td>투구 치명타 확률, 갑옷 방어 강도, 바지 최대 체력, 신발 공격력</td></tr>
+<tr><td>도구</td><td class="n">+5</td><td>손에 들었을 때 채굴 속도</td></tr>
+</tbody></table></div>
+<div class="cols">
+<div class="box"><h3>보호 아이템</h3><ul>
+<li><b>하락 방지권</b> 강화 창에서 켜 두면 시도할 때마다 1장 쓰고 단계 하락을 막습니다.</li>
+<li><b>파괴 방지권</b> 켜 두면 파괴될 때만 1장 쓰고 파괴를 막습니다.</li>
+</ul></div>
+<div class="box"><h3>달의 파편과 별의 파편</h3><ul>
+<li>강화 중 파괴된 장비는 사라지지 않고 잔해로 남습니다.</li>
+<li>무기 잔해는 <b>달의 파편</b>, 방어구 잔해는 <b>별의 파편</b>으로 되살릴 수 있습니다. 잠재옵션도 함께 돌아옵니다.</li>
+<li>파편은 A·S급 보물 상자에서 나옵니다.</li>
+</ul></div>
+<div class="box"><h3>강화석 얻는 곳</h3><ul>
+<li>던전 몬스터가 떨어뜨립니다. 높은 단계 던전일수록 많이 나오고, 가끔 하락·파괴 방지권도 나옵니다.</li>
+<li>보물 상자를 열면 강화석이 확정으로 나옵니다. <a href="#treasure">보물 상자</a>를 참고하시기 바랍니다.</li>
+<li>높은 단계 던전 보스를 잡으면 강화석을 많이 받습니다.</li>
+</ul></div>
+</div>
+<h3>잠재옵션과 보주</h3>
+<p>보주 상인에게 보주를 사서 장비를 클릭하면 잠재옵션 1개가 무작위로 새로 정해집니다. 전투 보주(100,000G)는 무기·방어구에, 생활 보주(10,000G)는 곡괭이·도끼·괭이·삽에 씁니다. 옵션은 장비 종류에 맞는 것 중에서 고르고, 수치는 아래 범위 안에서 정해집니다.</p>
+<div class="tw"><table class="stack"><thead><tr><th>보주</th><th>장비</th><th>옵션</th></tr></thead><tbody id="pots"></tbody></table></div>
+</section>
+
+<section id="repair" data-t="수리 키트">
+<h2>수리 키트</h2>
+<p class="intro">수리 키트를 인벤토리에 넣어 두면 장비 내구도를 자동으로 채워 줍니다. 들고 우클릭하면 켜고 끌 수 있습니다.</p>
+<ul>
+<li>광장의 <b>수리 키트 충전</b> NPC에서 만들고 충전합니다.</li>
+<li>1초마다 장비 하나당 내구도를 10씩 채우고, 내구도 1을 채울 때 충전량 1을 씁니다.</li>
+<li>충전량 1당 4G입니다. 골드가 모자라면 가진 만큼만 충전합니다.</li>
+<li>높은 등급은 바로 아래 등급 키트 1개가 재료로 들어가고, 남은 충전량은 새 키트로 옮겨집니다.</li>
+</ul>
+<div class="tw"><table class="stack"><thead><tr><th>키트</th><th class="n">최대 충전량</th><th class="n">제작 골드</th><th>재료</th></tr></thead><tbody>
+<tr><td>가죽</td><td class="n">500</td><td class="n">5,000G</td><td>가죽 20, 실 6, 깃털 2, 수선 책 1</td></tr>
+<tr><td>구리</td><td class="n">1,500</td><td class="n">20,000G</td><td>가죽 키트 + 구리 주괴 36, 가죽 10, 실 4</td></tr>
+<tr><td>철</td><td class="n">4,000</td><td class="n">50,000G</td><td>구리 키트 + 철 주괴 36, 가죽 10, 실 4</td></tr>
+<tr><td>금</td><td class="n">10,000</td><td class="n">100,000G</td><td>철 키트 + 금 주괴 36, 가죽 10, 실 4</td></tr>
+<tr><td>다이아몬드</td><td class="n">25,000</td><td class="n">200,000G</td><td>금 키트 + 다이아몬드 36, 가죽 10, 실 4</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="enchant" data-t="인챈트">
+<h2>인챈트</h2>
+<p class="intro">유랑도 전용 인챈트 3종과 바닐라 인챈트의 효과입니다. 바닐라 인챈트의 수치는 마인크래프트 기본값입니다.</p>
+<h3>유랑도 전용</h3>
+<div class="tw"><table class="stack"><thead><tr><th>인챈트</th><th>최대</th><th>효과</th></tr></thead><tbody><tr><td>날카로운 눈</td><td>V</td><td>치명타 확률 +3% / 레벨 (주무기)</td></tr><tr><td>치명상</td><td>V</td><td>치명타 피해 +8% / 레벨 (주무기)</td></tr><tr><td>격노</td><td>IV</td><td>공격 피해 +2% / 레벨 (착용한 방어구 레벨 합산)</td></tr></tbody></table></div>
+<h3>방어구</h3>
+<div class="tw"><table class="stack"><thead><tr><th>인챈트</th><th>효과</th></tr></thead><tbody><tr><td>보호</td><td>받는 모든 피해 -4% / 레벨</td></tr><tr><td>화염으로부터 보호</td><td>화염 피해 -8% / 레벨, 불타는 시간 감소</td></tr><tr><td>가벼운 착지</td><td>낙하 피해 -12% / 레벨</td></tr><tr><td>폭발로부터 보호</td><td>폭발 피해 -8% / 레벨, 폭발 넉백 감소</td></tr><tr><td>발사체로부터 보호</td><td>투사체 피해 -8% / 레벨</td></tr><tr><td>호흡</td><td>물속 숨 참는 시간 +15초 / 레벨</td></tr><tr><td>친수성</td><td>물속에서도 채굴 속도가 느려지지 않음</td></tr><tr><td>가시</td><td>맞으면 15% / 레벨 확률로 공격자에게 1~4 피해</td></tr><tr><td>물갈퀴</td><td>물속 이동 속도 증가 (레벨/3)</td></tr><tr><td>차가운 걸음</td><td>걸으면 발밑의 물이 얼음으로 변함</td></tr><tr><td>영혼 가속</td><td>영혼 모래·영혼 흙 위에서 이동 속도 증가</td></tr><tr><td>신속한 잠행</td><td>웅크린 채 이동 속도 +15% / 레벨</td></tr><tr><td>귀속 저주</td><td>한번 착용하면 벗을 수 없음</td></tr></tbody></table></div>
+<h3>근접 무기</h3>
+<div class="tw"><table class="stack"><thead><tr><th>인챈트</th><th>효과</th></tr></thead><tbody><tr><td>날카로움</td><td>공격 피해 +(0.5 × 레벨 + 0.5)</td></tr><tr><td>강타</td><td>언데드 몹에게 피해 +2.5 / 레벨</td></tr><tr><td>살충</td><td>거미·곤충류에게 피해 +2.5 / 레벨, 구속 효과</td></tr><tr><td>밀치기</td><td>적을 더 멀리 밀쳐냄 (+3칸 / 레벨)</td></tr><tr><td>발화</td><td>적을 4초 / 레벨 동안 불태움</td></tr><tr><td>약탈</td><td>몹 전리품 드롭 최대 +1개 / 레벨</td></tr><tr><td>휩쓸기</td><td>휩쓸기 공격 피해 레벨/(레벨+1) 배</td></tr><tr><td>밀도</td><td>철퇴 낙하 공격 피해 +0.5 / 레벨 (낙하 1칸당)</td></tr><tr><td>파괴</td><td>대상의 방어력 효과 15% / 레벨 무시</td></tr><tr><td>돌풍</td><td>내려찍기 후 위로 튀어오름</td></tr></tbody></table></div>
+<h3>도구</h3>
+<div class="tw"><table class="stack"><thead><tr><th>인챈트</th><th>효과</th></tr></thead><tbody><tr><td>효율</td><td>채굴 속도 증가 (+레벨² + 1)</td></tr><tr><td>섬세한 손길</td><td>블록을 부순 그대로 얻음</td></tr><tr><td>행운</td><td>광물·작물 드롭 증가 (최대 레벨+1 배)</td></tr><tr><td>내구성</td><td>내구도가 덜 닳음 (약 레벨+1 배 오래 감)</td></tr><tr><td>수선</td><td>얻는 경험치로 내구도 회복</td></tr><tr><td>소실 저주</td><td>죽으면 아이템이 사라짐</td></tr></tbody></table></div>
+<h3>활 · 쇠뇌 · 삼지창 · 낚싯대</h3>
+<div class="tw"><table class="stack"><thead><tr><th>인챈트</th><th>효과</th></tr></thead><tbody><tr><td>힘</td><td>화살 피해 +25% × (레벨+1)</td></tr><tr><td>밀어내기</td><td>화살 넉백 +3칸 / 레벨</td></tr><tr><td>화염</td><td>화살이 적을 불태움</td></tr><tr><td>무한</td><td>화살 1개만 있으면 무한 발사</td></tr><tr><td>다중 발사</td><td>화살 3발을 한 번에 발사</td></tr><tr><td>빠른 장전</td><td>장전 시간 -0.25초 / 레벨</td></tr><tr><td>관통</td><td>화살이 적을 레벨 수만큼 관통</td></tr><tr><td>충성</td><td>던진 삼지창이 돌아옴</td></tr><tr><td>찌르기</td><td>물속·젖은 대상에게 피해 +2.5 / 레벨</td></tr><tr><td>급류</td><td>물속·빗속에서 던지면 함께 돌진</td></tr><tr><td>집전</td><td>뇌우 중 맞힌 대상에게 번개</td></tr><tr><td>바다의 행운</td><td>낚시 보물 확률 증가</td></tr><tr><td>미끼</td><td>입질 대기 시간 -5초 / 레벨</td></tr></tbody></table></div>
+</section>
+
+<section id="dungeon" data-t="던전">
+<h2>던전</h2>
+<p class="intro">전투 직업을 고른 뒤 던전 NPC에서 입장료를 내고 15분 동안 사냥합니다. 시간이 끝나면 들어오기 전 자리로 돌아갑니다. 던전 몹은 골드를 떨어뜨리며, 처음 15초 동안은 잡은 사람만 주울 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>던전</th><th>단계</th><th class="n">입장료</th><th class="n">입장권으로 낼 때</th><th class="n">시간</th></tr></thead><tbody>
+<tr><td>슬라임 동굴</td><td>1단계</td><td class="n">3,000G</td><td class="n">1장</td><td class="n">15분</td></tr>
+<tr><td>버려진 성채</td><td>2단계</td><td class="n">9,000G</td><td class="n">3장</td><td class="n">15분</td></tr>
+<tr><td>낡은 제련소</td><td>3단계</td><td class="n">18,000G</td><td class="n">6장</td><td class="n">15분</td></tr>
+<tr><td>공허</td><td>4단계</td><td class="n">30,000G</td><td class="n">10장</td><td class="n">15분</td></tr>
+</tbody></table></div>
+<p class="note">던전 입장권이 충분하면 골드 대신 입장권을 먼저 씁니다.</p>
+<ul>
+<li>던전 몹은 공격의 일부가 방어구를 무시합니다. 높은 단계일수록 더 많이 무시합니다.</li>
+<li>낡은 제련소와 공허의 몹에게 맞으면 불이 붙습니다.</li>
+<li>몹마다 돌진, 방패 자세 같은 기술을 씁니다. 움직임을 잘 보고 피하세요.</li>
+<li>던전 안에서는 블록을 캐거나 놓을 수 없습니다.</li>
+<li>던전 몹에게서 인벤토리 보호권과 직업 코인 랜덤 상자가 드물게 나옵니다.</li>
+</ul>
+<h3>보스</h3>
+<p>보스 정보는 누군가 처음 그 보스에 입장하면 공개됩니다. 보스 입장권은 각 던전 몹에게서 얻고, 파티원마다 1장씩 필요합니다. 보스전에서는 죽어도 아이템과 경험치를 잃지 않습니다.</p>
+<div class="cols" id="bosses"></div>
+</section>
+
+<section id="economy" data-t="경매장">
+<h2>경매장</h2>
+<p class="intro">경매장에서 다른 유랑자에게 물건을 팔고 살 수 있습니다.</p>
+<div><ul>
+<li>광장 경매장 NPC에서 엽니다. '물품 등록'을 누르고 아이템을 골라 가격을 입력합니다.</li>
+<li>등록할 때 수수료 100G가 들고, 팔리면 판매 금액의 5%가 수수료로 나갑니다.</li>
+<li>판매 기간은 24시간이고, 한 사람당 최대 14개까지 올릴 수 있습니다.</li>
+<li>팔리면 '물품 등록'에서 대금을 받고, 기간이 끝난 물품도 여기서 회수합니다.</li>
+<li>거래 불가 아이템은 올릴 수 없습니다.</li>
+</ul></div>
+</section>
+
+<section id="treasure" data-t="보물 상자">
+<h2>보물 상자</h2>
+<p class="intro">C·B·A·S급 보물 상자는 세공 상인에게 그대로 팔거나, 같은 등급 열쇠로 열어 골드와 강화 재료를 얻을 수 있습니다. 열쇠는 세공사가 세공 작업대에서 만듭니다.</p>
+<div class="tw"><table><thead><tr><th>등급</th><th class="n">판매가</th><th class="n">열면 골드</th><th class="n">강화석</th><th class="n">하락 방지권</th><th class="n">파괴 방지권</th><th class="n">달·별의 파편</th><th class="n">외형 코인</th></tr></thead><tbody id="boxes"></tbody></table></div>
+
+<h3>낚시 보물상자</h3>
+<p>낚시를 하다 보면 가끔 <b>낚시 보물상자</b>를 낚습니다. 우클릭해서 열면 다음 중 하나가 나옵니다.</p>
+<ul>
+<li>골드 (1,000G ~ 30,000G)</li>
+<li>금별 물고기 3마리</li>
+<li>바다의 행운 III, 미끼 III, 내구성 III, 수선 마법 부여 책</li>
+<li>이름표, 앵무조개 껍데기 2개, 바다의 심장</li>
+</ul>
+<h3>열쇠</h3>
+<p>열쇠는 세공사가 세공 작업대에서 만듭니다. 등급별 재료와 필요 단계는 <a href="#life">생활 직업</a>에 있습니다.</p>
+</section>
+
+<section id="pets" data-t="펫·탈것">
+<h2>전투펫과 탈것</h2>
+<p class="intro">전투펫은 곁에서 함께 싸우며, 주인이 때리거나 맞은 몬스터를 10초 동안 노립니다. 탈것은 광장에서 등급만큼 빠르게 달립니다.</p>
+<h3>전투펫</h3>
+<p>전투펫 티켓으로 무작위 전투펫을 얻습니다. 펫 메뉴에서 꺼내고 넣으며, 펫 외형권이 있으면 모든 펫에 외형을 입힐 수 있습니다.</p>
+<div class="tw"><table class="stack"><thead><tr><th>펫</th><th>스킬</th><th class="n">재사용</th></tr></thead><tbody id="petlist"></tbody></table></div>
+<p class="note">공격 피해 1은 체력 2(하트 1칸)입니다.</p>
+<h3>탈것</h3>
+<p>탈것 상인의 탈것 티켓(100,000G)으로 무작위 탈것을 얻습니다. 등급 속도는 광장에서만 적용되고, 야생에서는 모두 보통 말 속도로 달립니다. 던전 등 그 밖의 월드에서는 탈 수 없습니다.</p>
+<div class="tw"><table><thead><tr><th>등급</th><th class="n">확률</th><th class="n">광장 속도</th><th>속도 막대</th><th class="n">점프</th><th>탈것</th></tr></thead><tbody id="mounts"></tbody></table></div>
+</section>
+
+<section id="cosmetic" data-t="꾸미기">
+<h2>꾸미기</h2>
+<p class="intro">모자, 등 장식, 풍선을 모아 꾸미기 도감에 등록하고 자유롭게 장착합니다. 모자를 쓰면 방어구 투구가 외형 안으로 들어가 능력치는 그대로 유지됩니다.</p>
+<div class="cols">
+<div class="box"><h3>얻는 법</h3><ul>
+<li>외형 상인에서 외형 코인으로 상자를 삽니다. 꾸밈 랜덤 박스(전체) 1코인, 모자·등 장식·풍선 랜덤 상자 각 3코인입니다.</li>
+<li>외형 코인은 유랑 코인 상점에서 20코인에 사거나, S급 보물 상자를 열면 1개 확정으로 나옵니다.</li>
+<li>나온 꾸미기 아이템을 우클릭하면 도감에 등록됩니다.</li>
+</ul></div>
+
+</div>
+</section>
+
+<section id="codex" data-t="도감">
+<h2>수집 도감</h2>
+<p class="intro">유랑도에서 만나는 아이템을 모아 도감에 등록합니다. 광질, 농사, 벌목·채집, 낚시·해양, 사냥·목축, 제작, 탐험, 지옥, 엔더, 갑옷 장식, 물약까지 11개 분류에 300종이 있습니다.</p>
+<ul>
+<li>도감 창에서 분류를 골라 항목을 봅니다. 필터로 전체, 미등록, 지금 등록할 수 있는 항목만 골라 볼 수 있습니다.</li>
+<li>항목마다 필요한 개수와 내가 가진 개수가 보입니다. 재료가 충분할 때 클릭하면 그 개수만큼 내고 등록됩니다.</li>
+<li>등록한 아이템은 가방에서 사라지니, 여유분이 생겼을 때 등록하는 것이 좋습니다.</li>
+<li>진행도는 도감 창 위쪽에 등록한 종 수로 표시됩니다.</li>
+</ul>
+</section>
+
+<section id="commands" data-t="명령어">
+<h2>명령어</h2>
+<p class="intro">대부분의 기능은 광장 NPC와 메뉴에서 엽니다. 직접 입력하는 명령어는 아래와 같습니다. 메뉴는 웅크린 채 F를 누르면 열립니다.</p>
+<div class="tw"><table class="stack"><thead><tr><th>명령어</th><th>하는 일</th></tr></thead><tbody id="cmds"></tbody></table></div>
+
+</section>
+</div></main>
+<footer class="band"><div class="wrap">
+<p>수치는 2026년 12월 5일 서버 설정과 플러그인(전투 2.2.9, 코어 0.43.42, 펫 1.6.18)에서 가져왔습니다.</p>
+<p>디스코드: <a href="https://discord.gg/Kbe9Hxfy4K">discord.gg/Kbe9Hxfy4K</a></p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const f=n=>Number(n).toLocaleString('ko-KR');
+const P=v=>(Math.round(v*1000)/10)+'%';
+const row=a=>'<tr>'+a.map(c=>Array.isArray(c)?'<td class="n">'+c[0]+'</td>':'<td>'+c+'</td>').join('')+'</tr>';
+
+const life=[
+['광부',[10000,25000,50000,80000],['광물·돌 150개마다 성급함 I 15초 · 광물 판매가 +25%','150개마다 성급함 I 15초 · 광물 5% 확률 +1 · 판매가 +50%','100개마다 성급함 II 15초 · 광물 20% 확률 +1 · 화염 저항 상시 · 판매가 +100%','100개마다 성급함 II 15초 · 광물 20% 확률 +2 · 화염 저항 · 판매가 +150%']],
+['농부',[5000,25000,60000,100000],['작물 10% 확률 +1 · 작물 판매가 +20%','작물 15% 확률 +1 · 판매가 +40%','20% 확률 +1 · 기본 작물 자동 심기 · 재생 · 판매가 +70%','20% 확률 +2 · 자동 심기 · 재생 · 판매가 +100%']],
+['어부',[10000,25000,60000,100000],['생선 5% 확률 +1','생선 20% 확률 +1 · 어류 판매가 +100%','30% 확률 +1 · 수중 호흡 · 판매가 +150%','30% 확률 +2 · 수중 호흡 · 판매가 +300%']],
+['세공사',[15000,30000,70000,100000],['C급 열쇠 제작','B급 열쇠 제작','A급 열쇠 제작','S급 열쇠 제작']]];
+$('lifecost').innerHTML=life.map(j=>row([j[0],...j[1].map(c=>[f(c)+'G']),[f(j[1].reduce((a,b)=>a+b))+'G']])).join('');
+$('lifejobs').innerHTML=life.map(j=>'<div class="box"><h3>'+j[0]+'</h3><ul>'+j[2].map((t,i)=>'<li><b>'+(i+1)+'차</b> '+t+'</li>').join('')+'</ul></div>').join('');
+
+
+const pots=[['전투','무기·방어구','생명력 흡수 +0.5 ~ 1.5'],['전투','무기·방어구','크리티컬 확률 +1.0 ~ 10.0%'],['전투','무기·방어구','크리티컬 대미지 +1.0 ~ 10.0%'],['전투','무기·방어구','회피 확률 +0.5 ~ 5.0%'],['전투','무기·방어구','내 체력이 10.0 ~ 25.0% 이하일 때 공격력 +3.0 ~ 7.0'],['전투','무기·방어구','크리티컬 시 5 ~ 20초간 크리티컬 대미지 +5.0 ~ 10.0% (최대 5중첩, 크리티컬 확률 옵션 필요)'],['전투','무기·방어구','공격력 +0.5 ~ 5.0'],['전투','무기·방어구','타격 시 0.1 ~ 3.0% 확률로 체력 10 ~ 30% 이하 대상 즉시 처치 (보스 제외)'],['전투','무기·방어구','최대 체력 +0.5 ~ 3칸'],['전투','무기·방어구','피격 시 1.0 ~ 2.0% 확률로 포화 I 1초'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 닭·토끼·돼지·양·소·몬스터 처치 시 전리품 1 ~ 2개 추가 (동물마다 따로)'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 농작물 수확 시 뼛가루 1 ~ 2개'],['생활','모든 생활 도구','2.0 ~ 5.0% 확률로 경험치 획득 시 경험치 +3 ~ 5'],['생활','곡괭이','광물 채굴 시 제련된 형태로 드랍 (섬세한 손길과 함께 못 씀)'],['생활','곡괭이','채굴 시 상·하 1칸 또는 3×3 범위 동시 채굴 (야생)'],['생활','곡괭이','0.1 ~ 5.0% 확률로 광물 채굴 시 1 ~ 3등급 광물 드랍 (섬세한 손길과 함께 못 씀)'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 작물 1 ~ 3개 추가'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 씨앗 1 ~ 3개 추가'],['생활','삽','모래를 채굴하면 유리로 드랍'],['생활','도끼','원목 위로 3 ~ 5칸까지 동시 채굴 (야생)']];
+$('pots').innerHTML=pots.map(r=>row(r)).join('');
+const BOSS=[
+['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','30,000G · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
+['ruinfist','루인 피스트','오래전 성채의 문을 지키던 수문장 골렘. 마지막 명령을 잊지 못해 무너진 성벽을 홀로 지키고 있습니다.',[['입장권','버려진 성채 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','60,000G · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
+['redstone_golem','용광로 사령관','제련소의 불을 책임지던 용광로의 지휘관. 지금도 망치를 든 채 꺼져 가는 불씨 곁을 떠나지 않습니다.',[['입장권','낡은 제련소 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','100,000G · 강화석 45~65개 · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
+['deep_creature','심연의 괴수','공허의 가장 깊은 곳에서 잠들어 있던 존재. 작은 발소리에도 깨어나 모든 것을 삼킨다고 전해집니다.',[['입장권','공허 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','160,000G · 강화석 70~105개 · 하락 방지권 2개·파괴 방지권, 달·별의 파편, 인벤토리 보호권, 직업 코인 상자(확률)']]]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const drawBoss=d=>{$('bosses').innerHTML=BOSS.map(b=>{const r=d&&d[b[0]];if(!r)return '<div class="box"><h3>???</h3><p class="note">아직 아무도 입장하지 않은 보스입니다.</p></div>';return '<div class="box"><h3>'+b[1]+'</h3><p>'+b[2]+'</p><table><tbody>'+b[3].map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('')+'</tbody></table><p class="note">처음 입장: '+esc(r.first||'')+(r.at?' ('+esc(r.at)+')':'')+'</p></div>'}).join('')};
+drawBoss(null);
+fetch('discovered.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>drawBoss(d)).catch(()=>{});
+const boxes=[['C','100','1,000 / 1,500 / 2,000','5~10','5% (1)','2% (1)','',''],['B','500','4,000 / 5,000 / 6,000','30~50','15% (3)','8% (2)','','20%'],['A','1,000','15,000 / 20,000 / 25,000','60~100','30% (5)','15% (3)','각 3%','50%'],['S','5,000','60,000 / 80,000 / 100,000','200~300','50% (10)','25% (5)','각 10%','100%']];
+$('boxes').innerHTML=boxes.map(b=>row([b[0]+'급',[b[1]+'G'],[b[2]+'G'],[b[3]],[b[4]],[b[5]],[b[6]],[b[0]==='S'?'1개':'']])).join('');
+
+const pets=[['포브레',3,'[공격] 15칸 이내 몬스터에게 화살(1 공격 피해) 발사'],['미스트',4,'[공격] 주변 15칸에 독 포션 투척 (지속 4초)'],['카렌',7,'[공격] 7칸 이내 몬스터에게 화염 레이저(2 공격 피해) 2회 발사'],['브루리아',3,'[공격] 10칸 이내 몬스터에게 화염(2 공격 피해) 발사'],['비스터마스터',3,'[공격] 15칸 이내 화살(1) 발사, 2.5칸 이내 할퀴기(3)'],['바드',7,'[구속] 12칸 이내 몬스터에게 구속 III 2초 (4 공격 피해)'],['루이드',7,'[공격] 12칸 이내 몬스터에게 허리케인(4 공격 피해)을 소환해 날림'],['일루니',7,'[실명] 15칸 이내 클론(4 공격 피해)을 소환하고 실명 1초'],['몽크',4,'12칸 안에서 무작위 2개: [보호] 주인에게 쉴드 1칸(최대 4칸 중첩) · [공격] 주변 적 공격(2)'],['샤먼',7,'[치유] 주인에게 5칸 범위 힐 토템 5초 설치 (최대 5 회복)'],['서머너',3,'[공격] 15칸 이내 몬스터에게 칼날(3 공격 피해) 2개 발사'],['섀도우맨서',7,'[속박] 13칸 이내 몬스터에게 4칸 범위 블랙홀(3 공격 피해) 소환 후 속박'],['엘리멘탈',7,'12칸 안에서 무작위 4개: 파이어 체인(2) · 아이스 샤드 장판(1)+구속 I 3초 · 에어 쉴드 넉백 · 어스 아머 쉴드 4칸(최대 20칸)'],['클레릭',0,'[자석] 5칸 이내 아이템을 모두 끌어당겨 인벤토리로 넣음']];
+$('petlist').innerHTML=pets.map(p=>row([p[0],p[2],[p[1]?p[1]+'초':'없음']])).join('');
+const mt=[['일반',65,120,.7,'백마, 흑마, 갈색마'],['고급',29,150,.75,'유니콘, 티라노사우루스, 구미호'],['희귀',5,200,.85,'가시덤불 짐승, 자수정 동굴거미, 이끼 멧돼지'],['전설',1,250,1,'꽃사슴, 슬라임, 그리핀']];
+$('mounts').innerHTML=mt.map(m=>row([m[0],[m[1]+'%'],[m[2]+'%'],'<div class="bar"><i style="width:'+(m[2]/2.5)+'%"></i></div>',[m[3]],m[4]])).join('');
+$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','3시간마다 마을 귀환 주문서 1장 받기'],['/골드','내 골드 잔액'],['/코인','가진 유랑 코인 개수'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
+
+const secs=[...document.querySelectorAll('main section')];
+$('nav').innerHTML=secs.map(s=>'<a href="#'+s.id+'">'+s.dataset.t+'</a>').join('');
+const links=[...$('nav').querySelectorAll('a')];
+const show=()=>{const h=location.hash.slice(1);const cur=secs.find(s=>s.id===h)||secs[0];secs.forEach(s=>s.classList.toggle('on',s===cur));links.forEach(a=>a.getAttribute('href')==='#'+cur.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
+let snap=null;
+const unmark=()=>{if(snap){snap.forEach(([el,html])=>el.innerHTML=html);snap=null}document.querySelectorAll('.hide').forEach(e=>e.classList.remove('hide'))};
+const search=q=>{unmark();q=q.trim();if(!q){$('none').style.display='none';show();return}
+const ql=q.toLowerCase();snap=[];let any=false;
+secs.forEach(s=>{let hit=false;s.querySelectorAll('tbody tr').forEach(tr=>{const m=tr.textContent.toLowerCase().includes(ql);tr.classList.toggle('hide',!m);if(m)hit=true});
+s.querySelectorAll('.tw').forEach(w=>{const rows=w.querySelectorAll('tbody tr');if(rows.length&&![...rows].some(r=>!r.classList.contains('hide')))w.classList.add('hide')});
+s.querySelectorAll('p,li,h3').forEach(el=>{if(el.closest('table'))return;if(el.textContent.toLowerCase().includes(ql))hit=true});
+s.classList.toggle('on',hit);if(hit)any=true;
+if(hit){const w=document.createTreeWalker(s,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode()){const n=w.currentNode;if(n.nodeValue.toLowerCase().includes(ql)&&!n.parentElement.closest('.hide'))ns.push(n)}
+ns.forEach(n=>{const p=n.parentElement;if(!snap.some(x=>x[0]===p))snap.push([p,p.innerHTML])});
+ns.forEach(n=>{const i=n.nodeValue.toLowerCase().indexOf(ql);const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+q.length);const m=document.createElement('mark');r.surroundContents(m)})}});
+links.forEach(a=>a.removeAttribute('aria-current'));$('none').style.display=any?'none':'block'};
+$('sf').addEventListener('submit',e=>{e.preventDefault();search($('q').value);$('main').scrollIntoView({behavior:'smooth'})});
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>search($('q').value),250)});
+addEventListener('hashchange',()=>{if($('q').value){$('q').value='';unmark();$('none').style.display='none'}show()});
+show();
+}
+</script>
+</body>
+</html>
