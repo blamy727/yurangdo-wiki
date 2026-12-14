@@ -148,7 +148,7 @@ footer p{max-width:none}
 <section id="life" data-t="생활 직업">
 <h2>생활 직업</h2>
 <p class="intro">광부, 농부, 어부, 세공사 중 하나를 고르고 골드를 내서 1차부터 4차까지 전직합니다. 전직 단계가 오를수록 해당 직업 아이템을 시장에 팔 때 판매가가 크게 오릅니다.</p>
-<div class="tw"><table><thead><tr><th>직업</th><th class="n">1차</th><th class="n">2차</th><th class="n">3차</th><th class="n">4차</th><th class="n">합계</th></tr></thead><tbody id="lifecost"></tbody></table></div>
+<div class="tw"><table><thead><tr><th>직업</th><th class="n">1차</th><th class="n">2차</th><th class="n">3차</th><th class="n">4차</th></tr></thead><tbody id="lifecost"></tbody></table></div>
 <p class="note">직업을 바꾸면 10,000G가 들고 전직 단계가 모두 사라집니다. 유랑 코인 상점의 생활 직업 초기화권(50코인)으로도 초기화할 수 있습니다.</p>
 <div class="cols" id="lifejobs"></div>
 <h3>세공사 열쇠 제작</h3>
@@ -347,7 +347,7 @@ const life=[
 ['농부',[5000,25000,60000,100000],['작물 10% 확률 +1 · 작물 판매가 +20%','작물 15% 확률 +1 · 판매가 +40%','20% 확률 +1 · 기본 작물 자동 심기 · 재생 · 판매가 +70%','20% 확률 +2 · 자동 심기 · 재생 · 판매가 +100%']],
 ['어부',[10000,25000,60000,100000],['생선 5% 확률 +1','생선 20% 확률 +1 · 어류 판매가 +100%','30% 확률 +1 · 수중 호흡 · 판매가 +150%','30% 확률 +2 · 수중 호흡 · 판매가 +300%']],
 ['세공사',[15000,30000,70000,100000],['C급 열쇠 제작','B급 열쇠 제작','A급 열쇠 제작','S급 열쇠 제작']]];
-$('lifecost').innerHTML=life.map(j=>row([j[0],...j[1].map(c=>[f(c)+'G']),[f(j[1].reduce((a,b)=>a+b))+'G']])).join('');
+$('lifecost').innerHTML=life.map(j=>row([j[0],...j[1].map(c=>[f(c)+'G'])])).join('');
 $('lifejobs').innerHTML=life.map(j=>'<div class="box"><h3>'+j[0]+'</h3><ul>'+j[2].map((t,i)=>'<li><b>'+(i+1)+'차</b> '+t+'</li>').join('')+'</ul></div>').join('');
 
 
