@@ -426,7 +426,7 @@ const BOSS=[
 ['redstone_golem','용광로 사령관','제련소의 불을 책임지던 용광로의 지휘관. 지금도 망치를 든 채 꺼져 가는 불씨 곁을 떠나지 않습니다.',[['입장권','낡은 제련소 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','100,000G · 강화석 45~65개 · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
 ['deep_creature','심연의 괴수','공허의 가장 깊은 곳에서 잠들어 있던 존재. 작은 발소리에도 깨어나 모든 것을 삼킨다고 전해집니다.',[['입장권','공허 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','160,000G · 강화석 70~105개 · 하락 방지권 2개·파괴 방지권, 달·별의 파편, 인벤토리 보호권, 직업 코인 상자(확률)']]]];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const drawBoss=d=>{$('bosses').innerHTML=BOSS.map(b=>{const r=d&&d[b[0]];if(!r)return '<div class="box"><h3>???</h3><p class="note">아직 아무도 입장하지 않은 보스입니다.</p></div>';return '<div class="box"><h3>'+b[1]+'</h3><p>'+b[2]+'</p><table><tbody>'+b[3].map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('')+'</tbody></table><p class="note">처음 입장: '+esc(r.first||'')+(r.at?' ('+esc(r.at)+')':'')+'<br>첫 클리어: '+(r.clear?esc([].concat(r.clear).join(', '))+(r.clear_at?' ('+esc(r.clear_at)+')':''):'아직 없음')+'</p></div>'}).join('')};
+const drawBoss=d=>{$('bosses').innerHTML=BOSS.map(b=>{const r=d&&d[b[0]];if(!r)return '<div class="box"><h3>???</h3><p class="note">아직 아무도 입장하지 않은 보스입니다.</p></div>';return '<div class="box"><h3>'+b[1]+'</h3><p>'+b[2]+'</p><table><tbody>'+b[3].map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('')+'</tbody></table><p class="note">처음 입장: '+esc(r.first||'')+'<br>첫 클리어: '+(r.clear?esc([].concat(r.clear).join(', ')):'아직 없음')+'</p></div>'}).join('')};
 drawBoss(null);
 fetch('discovered.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>drawBoss(d)).catch(()=>{});
 const boxes=[
