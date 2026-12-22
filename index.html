@@ -116,8 +116,15 @@ footer p{max-width:none}
 <h2>처음 오셨다면</h2>
 <p class="intro">유랑도는 생활 직업으로 돈을 벌고, 던전에서 장비를 키우는 힐링 RPG 경제 서버입니다.</p>
 <p class="intro"><b>Shift + F</b>로 메뉴를 열 수 있습니다.</p>
+<div class="tw"><table class="stack"><thead><tr><th>메뉴</th><th>들어 있는 기능</th></tr></thead><tbody>
+<tr><td>도감 · 펫 · 생활 직업</td><td>누르면 바로 열립니다</td></tr>
+<tr><td>기능</td><td>칭호, 우편함, 출석, 파티, 쓰레기통, 꾸미기</td></tr>
+<tr><td>전투</td><td>스킬, 장신구, 내 능력치</td></tr>
+<tr><td>기타</td><td>위키, 디스코드, 튜토리얼</td></tr>
+</tbody></table></div>
 <div class="cols">
 <div class="box"><h3>첫 접속</h3><ul>
+<li>처음 접속하면 튜토리얼 섬에서 시작하고, 끝까지 마치면 3,000G를 한 번 받습니다. 광장에서 메뉴의 기타로 다시 볼 수 있습니다.</li>
 <li>한글 닉네임은 2~8자로 정합니다.</li>
 <li>초보자 기간에는 죽어도 아이템과 경험치를 잃지 않습니다. 생활 직업을 처음 고르는 순간(1차 전직) 초보자 보호가 끝납니다.</li>
 <li>궁금한 명령어는 <code>/도움말</code>로 확인할 수 있습니다.</li>
@@ -140,7 +147,8 @@ footer p{max-width:none}
 <li>남의 땅에 있는 상자를 열 수 있습니다.</li>
 </ul></div>
 <div class="box"><h3>알아 두면 좋은 것</h3><ul>
-<li>주민과 떠돌이 상인과는 거래할 수 없습니다.</li>
+<li>주민과 떠돌이 상인과는 거래할 수 없습니다. 야생 주민을 우클릭하면 거래 대신 <a href="#economy">마을 의뢰</a> 창이 열립니다.</li>
+<li>필요 없는 아이템은 <code>/쓰레기통</code>에서 버립니다. 거래 불가 아이템도 버릴 수 있고, 버린 아이템은 되찾을 수 없습니다.</li>
 <li>경작지는 밟아도 흙으로 바뀌지 않습니다.</li>
 <li>강화된 도구는 내구도가 1 남으면 블록이 캐지지 않아 부서지지 않습니다.</li>
 <li><code>/귓 &lt;닉네임&gt; &lt;메시지&gt;</code>로 귓속말을 보낼 수 있습니다.</li>
@@ -152,6 +160,17 @@ footer p{max-width:none}
 </div>
 <h3>파티</h3>
 <p>파티는 최대 4명입니다. <code>/파티 생성 [이름]</code>, <code>/파티 초대 &lt;닉네임&gt;</code>, <code>/파티 나가기</code>, <code>/파티 채팅 &lt;내용&gt;</code>을 씁니다. 파티장은 <code>/파티 추방</code>, <code>/파티 위임</code>, <code>/파티 해체</code>를 쓸 수 있습니다. 초대는 60초 동안 유효합니다.</p>
+<h3>출석</h3>
+<p>2027년 1월 1일부터 메뉴의 출석이나 <code>/출석</code>에서 하루에 한 칸씩 받습니다. 하루는 0시에 바뀌고, 빠진 날이 있어도 이어서 받습니다. 출석판은 14일마다 모두 함께 초기화됩니다.</p>
+<div class="tw"><table><thead><tr><th>칸</th><th class="n">골드</th><th>아이템</th></tr></thead><tbody>
+<tr><td>1칸</td><td class="n">1,000G</td><td>-</td></tr>
+<tr><td>2칸</td><td class="n">1,000G</td><td>마을 귀환 주문서 1개</td></tr>
+<tr><td>3칸</td><td class="n">1,500G</td><td>길벗 전병 상자 (10개)</td></tr>
+<tr><td>4칸</td><td class="n">2,000G</td><td>요구르트 젤리 상자 (3개)</td></tr>
+<tr><td>5칸</td><td class="n">2,500G</td><td>외형 코인 1개</td></tr>
+<tr><td>6칸</td><td class="n">3,000G</td><td>감자 수프 1개</td></tr>
+<tr><td>7칸</td><td class="n">5,000G</td><td>생활 보주 1개</td></tr>
+</tbody></table></div>
 <h3>잃지 않게 지키기</h3>
 <p>인벤토리 보호권(50,000G)을 가지고 있으면 죽어도 아이템과 경험치를 잃지 않습니다. 지켜 줄 때마다 1장씩 사라집니다.</p>
 </section>
@@ -184,11 +203,11 @@ footer p{max-width:none}
 <p>세공사는 세공 작업대(세공 상인 3,000G)를 설치하고 우클릭해 보물 상자 열쇠를 만듭니다. 전직 단계가 오를수록 높은 등급의 열쇠를 만들 수 있습니다.</p>
 <div class="tw"><table><thead><tr><th>열쇠</th><th>필요 단계</th><th>재료</th></tr></thead><tbody>
 <tr><td>C급</td><td>세공사 1차</td><td>구리 주괴 50, 자수정 조각 5, 다이아몬드 3</td></tr>
-<tr><td>B급</td><td>세공사 2차</td><td>C급 열쇠 1 + 20,000G</td></tr>
-<tr><td>A급</td><td>세공사 3차</td><td>B급 열쇠 1 + 50,000G</td></tr>
-<tr><td>S급</td><td>세공사 4차</td><td>A급 열쇠 1 + 100,000G</td></tr>
+<tr><td>B급</td><td>세공사 2차</td><td>C급 열쇠 1 + 60,000G</td></tr>
+<tr><td>A급</td><td>세공사 3차</td><td>B급 열쇠 1 + 150,000G</td></tr>
+<tr><td>S급</td><td>세공사 4차</td><td>A급 열쇠 1 + 300,000G</td></tr>
 </tbody></table></div>
-<p class="note">보물 상자는 여러 활동을 통해 얻을 수 있습니다.</p>
+<p class="note">보물 상자는 던전 몬스터와 보스 경매에서 얻습니다. 확률은 <a href="#dungeon">던전</a>에 있습니다.</p>
 <h3>직업 코인</h3>
 <p>생활 직업 활동을 하면 직업 코인을 모을 수 있습니다. 같은 코인 4개 또는 다른 직업 코인 2개로 유랑 코인을 만들 수 있습니다.</p>
 </section>
@@ -202,36 +221,115 @@ footer p{max-width:none}
 <div class="box"><h3>메이지</h3><p>넓은 범위를 한꺼번에 쓸어 내는 광역 직업입니다. 바라보는 지점에 캐스팅하여 마법을 사용하고, 점멸과 마력 장막으로 위험을 피합니다.</p></div>
 <div class="box"><h3>드루이드</h3><p>적을 약하게 만들고 오래 괴롭히는 디버프·지속피해 직업입니다. 가시씨앗과 포자로 피해를 쌓고, 덩굴로 적을 묶어 파티를 돕습니다.</p></div>
 </div>
-<p>전투 직업은 도감 100종 달성 시 선택할 수 있습니다.</p>
+<p>전투 직업은 도감 100종 달성 시 선택할 수 있습니다. 어떤 직업이든 스킬은 검을 들고 있어야 쓸 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>차수</th><th class="n">필요한 누적 경험치</th><th class="n">스킬 피해</th></tr></thead><tbody>
+<tr><td>1차</td><td class="n">0</td><td class="n">1배</td></tr>
+<tr><td>2차</td><td class="n">20,000</td><td class="n">1.2배</td></tr>
+<tr><td>3차</td><td class="n">100,000</td><td class="n">1.5배</td></tr>
+<tr><td>4차</td><td class="n">300,000</td><td class="n">2배</td></tr>
+</tbody></table></div>
 </section>
 
 <section id="enhance" data-t="강화">
 <h2>장비 강화</h2>
-<p class="intro">강화 NPC에게 강화석과 골드를 내고 장비를 강화합니다. 실패하면 단계가 유지되거나 떨어지고, 높은 단계에서는 장비가 파괴될 수 있습니다. 강화된 장비는 거래 불가 상태가 됩니다.</p>
+<p class="intro">강화 NPC에게 강화석과 골드를 내고 장비를 강화합니다. 강화한 장비는 검을 포함해 모두 거래 불가가 됩니다.</p>
 <div class="tw"><table><thead><tr><th>장비</th><th class="n">최대 강화</th><th>강화 효과</th></tr></thead><tbody>
-<tr><td>무기</td><td class="n">+15</td><td>공격력</td></tr>
+<tr><td>검 (성흔 강화)</td><td class="n">25성</td><td>공격력</td></tr>
 <tr><td>방어구</td><td class="n">+10</td><td>투구 치명타 확률, 갑옷 방어 강도, 바지 최대 체력, 신발 공격력</td></tr>
-<tr><td>도구</td><td class="n">+5</td><td>손에 들었을 때 채굴 속도</td></tr>
+<tr><td>곡괭이·도끼·삽</td><td class="n">+5</td><td>손에 들었을 때 채굴 속도</td></tr>
+<tr><td>낚싯대</td><td class="n">+5</td><td>입질 시간 감소</td></tr>
+</tbody></table></div>
+<h3>성흔 강화 (검)</h3>
+<p>검은 성흔 강화로 0성부터 25성까지 올립니다. 실패해도 별이 떨어지지 않고, 15성부터는 검이 파괴될 수 있습니다.</p>
+<ul>
+<li>파괴 방지권은 15성부터 21성까지의 검에 쓸 수 있고, 파괴될 때만 1장 씁니다.</li>
+<li>파괴된 검은 잔해로 남습니다. 무료로 12성까지, <b>별의 파편</b> 1개로 17성까지 복구합니다. 파괴될 때의 별보다 높게 복구되지는 않습니다.</li>
+<li>무료로 복구한 뒤에도 다시 강화하기 전이라면 별의 파편으로 17성까지 복구할 수 있습니다.</li>
+<li>표의 공격력은 성공한 뒤의 값입니다.</li>
+<li>16성부터는 성공과 파괴가 서버 전체에 알려집니다.</li>
+</ul>
+<div class="tw"><table><thead><tr><th>단계</th><th class="n">성공</th><th class="n">유지</th><th class="n">파괴</th><th class="n">골드</th><th class="n">강화석</th><th class="n">공격력</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">0 → 1성</td><td class="n">95%</td><td class="n">5%</td><td class="n">-</td><td class="n">500G</td><td class="n">2개</td><td class="n">+1</td></tr>
+<tr><td style="white-space:nowrap">1 → 2성</td><td class="n">90%</td><td class="n">10%</td><td class="n">-</td><td class="n">1,000G</td><td class="n">3개</td><td class="n">+2</td></tr>
+<tr><td style="white-space:nowrap">2 → 3성</td><td class="n">80%</td><td class="n">20%</td><td class="n">-</td><td class="n">2,000G</td><td class="n">4개</td><td class="n">+3</td></tr>
+<tr><td style="white-space:nowrap">3 → 4성</td><td class="n">70%</td><td class="n">30%</td><td class="n">-</td><td class="n">3,000G</td><td class="n">6개</td><td class="n">+4</td></tr>
+<tr><td style="white-space:nowrap">4 → 5성</td><td class="n">60%</td><td class="n">40%</td><td class="n">-</td><td class="n">4,500G</td><td class="n">8개</td><td class="n">+5</td></tr>
+<tr><td style="white-space:nowrap">5 → 6성</td><td class="n">50%</td><td class="n">50%</td><td class="n">-</td><td class="n">6,500G</td><td class="n">10개</td><td class="n">+6</td></tr>
+<tr><td style="white-space:nowrap">6 → 7성</td><td class="n">40%</td><td class="n">60%</td><td class="n">-</td><td class="n">9,500G</td><td class="n">13개</td><td class="n">+7</td></tr>
+<tr><td style="white-space:nowrap">7 → 8성</td><td class="n">30%</td><td class="n">70%</td><td class="n">-</td><td class="n">13,500G</td><td class="n">17개</td><td class="n">+8</td></tr>
+<tr><td style="white-space:nowrap">8 → 9성</td><td class="n">25%</td><td class="n">75%</td><td class="n">-</td><td class="n">18,500G</td><td class="n">21개</td><td class="n">+9</td></tr>
+<tr><td style="white-space:nowrap">9 → 10성</td><td class="n">22%</td><td class="n">78%</td><td class="n">-</td><td class="n">24,000G</td><td class="n">25개</td><td class="n">+11</td></tr>
+<tr><td style="white-space:nowrap">10 → 11성</td><td class="n">20%</td><td class="n">80%</td><td class="n">-</td><td class="n">30,500G</td><td class="n">29개</td><td class="n">+13</td></tr>
+<tr><td style="white-space:nowrap">11 → 12성</td><td class="n">17%</td><td class="n">83%</td><td class="n">-</td><td class="n">37,500G</td><td class="n">33개</td><td class="n">+15</td></tr>
+<tr><td style="white-space:nowrap">12 → 13성</td><td class="n">15%</td><td class="n">85%</td><td class="n">-</td><td class="n">46,000G</td><td class="n">37개</td><td class="n">+17</td></tr>
+<tr><td style="white-space:nowrap">13 → 14성</td><td class="n">13%</td><td class="n">87%</td><td class="n">-</td><td class="n">56,000G</td><td class="n">41개</td><td class="n">+19</td></tr>
+<tr><td style="white-space:nowrap">14 → 15성</td><td class="n">10%</td><td class="n">90%</td><td class="n">-</td><td class="n">80,000G</td><td class="n">46개</td><td class="n">+22</td></tr>
+<tr><td style="white-space:nowrap">15 → 16성</td><td class="n">9%</td><td class="n">83%</td><td class="n">8%</td><td class="n">97,500G</td><td class="n">51개</td><td class="n">+25</td></tr>
+<tr><td style="white-space:nowrap">16 → 17성</td><td class="n">9%</td><td class="n">82%</td><td class="n">9%</td><td class="n">115,000G</td><td class="n">56개</td><td class="n">+29</td></tr>
+<tr><td style="white-space:nowrap">17 → 18성</td><td class="n">8%</td><td class="n">83%</td><td class="n">9%</td><td class="n">132,500G</td><td class="n">62개</td><td class="n">+36</td></tr>
+<tr><td style="white-space:nowrap">18 → 19성</td><td class="n">8%</td><td class="n">82%</td><td class="n">10%</td><td class="n">157,500G</td><td class="n">68개</td><td class="n">+46</td></tr>
+<tr><td style="white-space:nowrap">19 → 20성</td><td class="n">6%</td><td class="n">84%</td><td class="n">10%</td><td class="n">182,500G</td><td class="n">72개</td><td class="n">+59</td></tr>
+<tr><td style="white-space:nowrap">20 → 21성</td><td class="n">6%</td><td class="n">83%</td><td class="n">11%</td><td class="n">207,500G</td><td class="n">77개</td><td class="n">+69</td></tr>
+<tr><td style="white-space:nowrap">21 → 22성</td><td class="n">5%</td><td class="n">83%</td><td class="n">12%</td><td class="n">246,500G</td><td class="n">83개</td><td class="n">+80</td></tr>
+<tr><td style="white-space:nowrap">22 → 23성</td><td class="n">5%</td><td class="n">83%</td><td class="n">12%</td><td class="n">300,000G</td><td class="n">100개</td><td class="n">+95</td></tr>
+<tr><td style="white-space:nowrap">23 → 24성</td><td class="n">4%</td><td class="n">84%</td><td class="n">12%</td><td class="n">400,000G</td><td class="n">120개</td><td class="n">+112</td></tr>
+<tr><td style="white-space:nowrap">24 → 25성</td><td class="n">3%</td><td class="n">85%</td><td class="n">12%</td><td class="n">500,000G</td><td class="n">140개</td><td class="n">+135</td></tr>
+</tbody></table></div>
+<h3>방어구 강화</h3>
+<p>실패하면 단계가 유지되거나 1단계 떨어지고, 높은 단계에서는 파괴될 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>단계</th><th class="n">성공</th><th class="n">유지</th><th class="n">하락</th><th class="n">파괴</th><th class="n">골드</th><th class="n">강화석</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">+0 → +1</td><td class="n">100%</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">1,000G</td><td class="n">2개</td></tr>
+<tr><td style="white-space:nowrap">+1 → +2</td><td class="n">90%</td><td class="n">10%</td><td class="n">-</td><td class="n">-</td><td class="n">3,000G</td><td class="n">3개</td></tr>
+<tr><td style="white-space:nowrap">+2 → +3</td><td class="n">80%</td><td class="n">20%</td><td class="n">-</td><td class="n">-</td><td class="n">5,000G</td><td class="n">5개</td></tr>
+<tr><td style="white-space:nowrap">+3 → +4</td><td class="n">65%</td><td class="n">25%</td><td class="n">10%</td><td class="n">-</td><td class="n">10,000G</td><td class="n">8개</td></tr>
+<tr><td style="white-space:nowrap">+4 → +5</td><td class="n">50%</td><td class="n">30%</td><td class="n">20%</td><td class="n">-</td><td class="n">20,000G</td><td class="n">11개</td></tr>
+<tr><td style="white-space:nowrap">+5 → +6</td><td class="n">35%</td><td class="n">39%</td><td class="n">26%</td><td class="n">-</td><td class="n">35,000G</td><td class="n">14개</td></tr>
+<tr><td style="white-space:nowrap">+6 → +7</td><td class="n">25%</td><td class="n">44%</td><td class="n">31%</td><td class="n">-</td><td class="n">50,000G</td><td class="n">18개</td></tr>
+<tr><td style="white-space:nowrap">+7 → +8</td><td class="n">15%</td><td class="n">49%</td><td class="n">36%</td><td class="n">-</td><td class="n">70,000G</td><td class="n">23개</td></tr>
+<tr><td style="white-space:nowrap">+8 → +9</td><td class="n">10%</td><td class="n">45%</td><td class="n">39%</td><td class="n">6%</td><td class="n">100,000G</td><td class="n">30개</td></tr>
+<tr><td style="white-space:nowrap">+9 → +10</td><td class="n">5%</td><td class="n">-</td><td class="n">85%</td><td class="n">10%</td><td class="n">150,000G</td><td class="n">45개</td></tr>
+</tbody></table></div>
+<h3>방어구 강화 효과</h3>
+<div class="tw"><table><thead><tr><th>단계</th><th class="n">투구<br>치명타 확률</th><th class="n">갑옷<br>방어 강도</th><th class="n">바지<br>최대 체력</th><th class="n">신발<br>공격력</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">+1</td><td class="n">+5%</td><td class="n">+1</td><td class="n">+2</td><td class="n">+0.5</td></tr>
+<tr><td style="white-space:nowrap">+2</td><td class="n">+8%</td><td class="n">+2</td><td class="n">+5</td><td class="n">+1</td></tr>
+<tr><td style="white-space:nowrap">+3</td><td class="n">+11%</td><td class="n">+3</td><td class="n">+9</td><td class="n">+1.5</td></tr>
+<tr><td style="white-space:nowrap">+4</td><td class="n">+14%</td><td class="n">+4</td><td class="n">+13</td><td class="n">+2</td></tr>
+<tr><td style="white-space:nowrap">+5</td><td class="n">+18%</td><td class="n">+5</td><td class="n">+17</td><td class="n">+2.5</td></tr>
+<tr><td style="white-space:nowrap">+6</td><td class="n">+22%</td><td class="n">+6</td><td class="n">+21</td><td class="n">+3.5</td></tr>
+<tr><td style="white-space:nowrap">+7</td><td class="n">+27%</td><td class="n">+8</td><td class="n">+25</td><td class="n">+4.5</td></tr>
+<tr><td style="white-space:nowrap">+8</td><td class="n">+33%</td><td class="n">+10</td><td class="n">+36</td><td class="n">+6</td></tr>
+<tr><td style="white-space:nowrap">+9</td><td class="n">+40%</td><td class="n">+12</td><td class="n">+47</td><td class="n">+8</td></tr>
+<tr><td style="white-space:nowrap">+10</td><td class="n">+50%</td><td class="n">+15</td><td class="n">+60</td><td class="n">+10</td></tr>
+</tbody></table></div>
+<h3>도구와 낚싯대 강화</h3>
+<p>도구와 낚싯대는 파괴되지 않습니다. 확률과 비용은 같습니다. 괭이는 강화할 수 없습니다.</p>
+<div class="tw"><table><thead><tr><th>단계</th><th class="n">성공</th><th class="n">유지</th><th class="n">하락</th><th class="n">골드</th><th class="n">강화석</th><th class="n">채굴 속도</th><th class="n">입질 시간</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">+0 → +1</td><td class="n">100%</td><td class="n">-</td><td class="n">-</td><td class="n">1,000G</td><td class="n">1개</td><td class="n">+10%</td><td class="n">-5%</td></tr>
+<tr><td style="white-space:nowrap">+1 → +2</td><td class="n">90%</td><td class="n">10%</td><td class="n">-</td><td class="n">3,000G</td><td class="n">2개</td><td class="n">+20%</td><td class="n">-10%</td></tr>
+<tr><td style="white-space:nowrap">+2 → +3</td><td class="n">75%</td><td class="n">25%</td><td class="n">-</td><td class="n">8,000G</td><td class="n">3개</td><td class="n">+35%</td><td class="n">-17%</td></tr>
+<tr><td style="white-space:nowrap">+3 → +4</td><td class="n">55%</td><td class="n">40%</td><td class="n">5%</td><td class="n">15,000G</td><td class="n">5개</td><td class="n">+55%</td><td class="n">-25%</td></tr>
+<tr><td style="white-space:nowrap">+4 → +5</td><td class="n">40%</td><td class="n">45%</td><td class="n">15%</td><td class="n">30,000G</td><td class="n">8개</td><td class="n">+80%</td><td class="n">-35%</td></tr>
 </tbody></table></div>
 <div class="cols">
 <div class="box"><h3>보호 아이템</h3><ul>
-<li><b>하락 방지권</b> 강화 창에서 켜 두면 시도할 때마다 1장 쓰고 단계 하락을 막습니다.</li>
-<li><b>파괴 방지권</b> 켜 두면 파괴될 때만 1장 쓰고 파괴를 막습니다.</li>
+<li><b>하락 방지권</b> 방어구와 도구에 씁니다. 강화 창에서 켜 두면 시도할 때마다 1장 쓰고 단계 하락을 막습니다.</li>
+<li><b>파괴 방지권</b> 검과 방어구에 씁니다. 켜 두면 파괴될 때만 1장 쓰고 파괴를 막습니다.</li>
 </ul></div>
-<div class="box"><h3>달의 파편과 별의 파편</h3><ul>
+<div class="box"><h3>별의 파편과 달의 파편</h3><ul>
 <li>강화 중 파괴된 장비는 사라지지 않고 잔해로 남습니다.</li>
-<li>무기 잔해는 <b>달의 파편</b>, 방어구 잔해는 <b>별의 파편</b>으로 되살릴 수 있습니다. 잠재옵션도 함께 돌아옵니다.</li>
-<li>파편은 A·S급 보물 상자 및 보스에서 드랍됩니다.</li>
+<li>검 잔해는 <b>별의 파편</b>으로 17성까지, 방어구 잔해는 <b>달의 파편</b>으로 +5까지 되살립니다. 잠재옵션도 함께 돌아옵니다.</li>
+<li>파편은 A·S급 보물 상자와 보스 경매에서 나옵니다.</li>
 </ul></div>
 <div class="box"><h3>강화석 얻는 곳</h3><ul>
-<li>던전 몬스터가 떨어뜨립니다. 높은 단계 던전일수록 많이 나오고, 가끔 하락·파괴 방지권도 나옵니다.</li>
+<li>1·2단계 던전 몬스터는 강화석 조각을, 3·4단계는 강화석과 조각을 떨어뜨립니다. 확률은 <a href="#dungeon">던전</a>에 있습니다.</li>
 <li>강화석 조각 9개를 조합대에서 합치면 강화석 1개가 됩니다.</li>
 <li>A·S급 보물 상자를 열면 강화석이, C·B급은 강화석 조각이 확정으로 나옵니다. <a href="#treasure">보물 상자</a>를 참고하시기 바랍니다.</li>
-<li>높은 단계 던전 보스를 잡으면 강화석을 많이 받습니다.</li>
+<li>보스를 잡으면 강화석이나 강화석 조각을 받습니다.</li>
 </ul></div>
 </div>
 <h3>잠재옵션과 보주</h3>
-<p>보주 상인에게 보주를 사서 장비를 클릭하면 잠재옵션 1개가 무작위로 새로 정해집니다. 전투 보주(100,000G)는 무기·방어구에, 생활 보주(10,000G)는 곡괭이·도끼·괭이·삽에 사용합니다.</p>
+<p>보주 상인에게 보주를 사서 장비를 클릭하면 잠재옵션 1개가 무작위로 새로 정해집니다. 전투 보주(100,000G)는 무기·방어구에, 생활 보주(10,000G)는 곡괭이·도끼·괭이·삽·낚싯대에 사용합니다.</p>
 <h3>전투 보주 옵션</h3>
 <div class="tw"><table class="stack"><thead><tr><th>장비</th><th>옵션</th></tr></thead><tbody id="pots-c"></tbody></table></div>
 <h3>생활 보주 옵션</h3>
@@ -385,22 +483,36 @@ footer p{max-width:none}
 <li>높은 등급은 바로 아래 등급 키트 1개가 재료로 들어가고, 남은 충전량은 새 키트로 옮겨집니다.</li>
 </ul>
 <div class="tw"><table class="stack"><thead><tr><th>키트</th><th class="n">최대 충전량</th><th class="n">제작 골드</th><th>재료</th></tr></thead><tbody>
-<tr><td>가죽</td><td class="n">500</td><td class="n">5,000G</td><td>가죽 20, 실 6, 깃털 2, 수선 책 1</td></tr>
-<tr><td>구리</td><td class="n">1,500</td><td class="n">20,000G</td><td>가죽 키트 + 구리 주괴 36, 가죽 10, 실 4</td></tr>
-<tr><td>철</td><td class="n">4,000</td><td class="n">50,000G</td><td>구리 키트 + 철 주괴 36, 가죽 10, 실 4</td></tr>
-<tr><td>금</td><td class="n">10,000</td><td class="n">100,000G</td><td>철 키트 + 금 주괴 36, 가죽 10, 실 4</td></tr>
-<tr><td>다이아몬드</td><td class="n">25,000</td><td class="n">200,000G</td><td>금 키트 + 다이아몬드 36, 가죽 10, 실 4</td></tr>
+<tr><td>가죽</td><td class="n">1,000</td><td class="n">5,000G</td><td>가죽 20, 실 6, 깃털 2, 수선 책 1</td></tr>
+<tr><td>구리</td><td class="n">3,000</td><td class="n">20,000G</td><td>가죽 키트 + 구리 주괴 36, 가죽 10, 실 4</td></tr>
+<tr><td>철</td><td class="n">8,000</td><td class="n">50,000G</td><td>구리 키트 + 철 주괴 36, 가죽 10, 실 4</td></tr>
+<tr><td>금</td><td class="n">15,000</td><td class="n">100,000G</td><td>철 키트 + 금 주괴 36, 가죽 10, 실 4</td></tr>
+<tr><td>다이아몬드</td><td class="n">30,000</td><td class="n">200,000G</td><td>금 키트 + 다이아몬드 36, 가죽 10, 실 4</td></tr>
 </tbody></table></div>
 </section>
 
-<section id="cooking" data-t="요리">
+<section id="cooking" data-t="요리·성수">
 <h2>요리</h2>
 <p class="intro">재료와 골드를 내고 요리를 만들어 먹으면 일정 시간 동안 능력치가 오릅니다.</p>
 <ul>
 <li>요리 효과는 한 번에 한 종류만 적용됩니다.</li>
 <li>지속 시간은 접속해 있는 동안에만 줄어듭니다.</li>
 </ul>
-<div class="tw"><table class="stack"><thead><tr><th>요리</th><th>효과</th><th class="n">지속</th><th class="n">제작 골드</th><th>재료</th></tr></thead><tbody><tr><td>천상의 디저트 파티</td><td>공격력 +10</td><td class="n">30분</td><td class="n">50,000G</td><td>밀 3, 달걀 2, 우유 양동이 1, 설탕 3, 꿀이 든 병 1, 황금 사과 2, 코코아 콩 2</td></tr><tr><td>꿀 에이드</td><td>공격력 +5 · 이동 속도 +20% · 공격 속도 +10%</td><td class="n">30분</td><td class="n">35,000G</td><td>꿀이 든 병 2, 설탕 2, 얼음 1, 황금 사과 1</td></tr><tr><td>연꽃 파이</td><td>공격력 +2 · 치명타 확률 +20%</td><td class="n">30분</td><td class="n">35,000G</td><td>분홍 꽃잎 16, 밀 3, 달걀 1, 설탕 2, 꿀이 든 병 1</td></tr><tr><td>발광 열매 케이크</td><td>공격력 +3 · 치명타 피해 +35%</td><td class="n">30분</td><td class="n">35,000G</td><td>발광 열매 16, 밀 3, 달걀 1, 설탕 2, 우유 양동이 1</td></tr><tr><td>쌀국수</td><td>최대 체력 +50 · 받는 회복 효과 +50%</td><td class="n">30분</td><td class="n">30,000G</td><td>익히지 않은 소고기 1, 밀 2, 황금 당근 4, 갈색 버섯 2, 문어 1</td></tr><tr><td>단호박 수프</td><td>최대 체력 +10 · 받는 피해 -30%</td><td class="n">30분</td><td class="n">30,000G</td><td>호박 4, 감자 3, 황금 당근 4, 우유 양동이 1</td></tr><tr><td>참치 구이</td><td>일반 몬스터에게 주는 피해 +50% (보스 제외)</td><td class="n">60분</td><td class="n">10,000G</td><td>참치 1, 당근 1, 말린 켈프 2</td></tr><tr><td>감자 수프</td><td>채굴 속도 +30%</td><td class="n">60분</td><td class="n">10,000G</td><td>감자 5, 갈색 버섯 2, 우유 양동이 1</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>요리</th><th>효과</th><th class="n">지속</th><th class="n">제작 골드</th><th>재료</th></tr></thead><tbody><tr><td>천상의 디저트 파티</td><td>공격력 +20%</td><td class="n">30분</td><td class="n">50,000G</td><td>밀 3, 달걀 2, 우유 양동이 1, 설탕 3, 꿀이 든 병 1, 황금 사과 2, 코코아 콩 2</td></tr><tr><td>꿀 에이드</td><td>공격력 +10% · 이동 속도 +20% · 공격 속도 +10%</td><td class="n">30분</td><td class="n">35,000G</td><td>꿀이 든 병 2, 설탕 2, 얼음 1, 황금 사과 1</td></tr><tr><td>연꽃 파이</td><td>공격력 +5% · 치명타 확률 +20%</td><td class="n">30분</td><td class="n">35,000G</td><td>분홍 꽃잎 16, 밀 3, 달걀 1, 설탕 2, 꿀이 든 병 1</td></tr><tr><td>발광 열매 케이크</td><td>공격력 +3% · 치명타 피해 +35%</td><td class="n">30분</td><td class="n">35,000G</td><td>발광 열매 16, 밀 3, 달걀 1, 설탕 2, 우유 양동이 1</td></tr><tr><td>쌀국수</td><td>최대 체력 +50 · 받는 회복 효과 +50%</td><td class="n">30분</td><td class="n">30,000G</td><td>익히지 않은 소고기 1, 밀 2, 황금 당근 4, 갈색 버섯 2, 문어 1</td></tr><tr><td>단호박 수프</td><td>최대 체력 +10 · 받는 피해 -30%</td><td class="n">30분</td><td class="n">30,000G</td><td>호박 4, 감자 3, 황금 당근 4, 우유 양동이 1</td></tr><tr><td>참치 구이</td><td>일반 몬스터에게 주는 피해 +50% (보스 제외)</td><td class="n">60분</td><td class="n">10,000G</td><td>참치 1, 당근 1, 말린 켈프 2</td></tr><tr><td>감자 수프</td><td>채굴 속도 +30%</td><td class="n">60분</td><td class="n">10,000G</td><td>감자 5, 갈색 버섯 2, 우유 양동이 1</td></tr></tbody></table></div>
+<h3>성수</h3>
+<p>우클릭하면 바로 체력을 회복합니다. 체력이 가득 차 있어도 마실 수 있고, 모든 성수가 재사용 대기시간 15초를 함께 씁니다.</p>
+<div class="tw"><table><thead><tr><th>성수</th><th class="n">회복량</th><th class="n">성화 결정</th><th class="n">골드</th></tr></thead><tbody>
+<tr><td>하급 성수</td><td class="n">최대 체력의 5%</td><td class="n">1개</td><td class="n">10G</td></tr>
+<tr><td>중급 성수</td><td class="n">최대 체력의 10%</td><td class="n">3개</td><td class="n">50G</td></tr>
+<tr><td>상급 성수</td><td class="n">최대 체력의 20%</td><td class="n">10개</td><td class="n">200G</td></tr>
+<tr><td>최상급 성수</td><td class="n">최대 체력의 40%</td><td class="n">30개</td><td class="n">500G</td></tr>
+</tbody></table></div>
+<ul>
+<li>성수 상인에게서 성화 결정과 골드로 만듭니다.</li>
+<li>정화되지 않은 성화 결정 1개를 성수 상인에게서 10G로 정화하면 성화 결정 1개가 됩니다.</li>
+<li>제작대에 벌집 조각, 설탕, 네더 사마귀, 황금 사과를 1개씩 넣으면 정화되지 않은 성화 결정 20개가 나옵니다.</li>
+<li>던전 몬스터가 1% 확률로 정화되지 않은 성화 결정을 줍니다. 1단계 던전은 1~2개, 2단계부터는 2~5개입니다.</li>
+</ul>
 </section>
 
 <section id="enchant" data-t="인챈트">
@@ -423,19 +535,51 @@ footer p{max-width:none}
 <p class="intro">전투 직업을 고른 뒤 던전 NPC에서 입장료를 내고 15분 동안 사냥합니다. 시간이 끝나면 들어오기 전 자리로 돌아갑니다. 던전 몹은 골드를 떨어뜨리며, 처음 15초 동안은 잡은 사람만 주울 수 있습니다.</p>
 <div class="tw"><table><thead><tr><th>던전</th><th>단계</th><th class="n">입장료</th><th class="n">입장권으로 낼 때</th><th class="n">시간</th></tr></thead><tbody>
 <tr><td>슬라임 동굴</td><td>1단계</td><td class="n">3,000G</td><td class="n">1장</td><td class="n">15분</td></tr>
-<tr><td>버려진 성채</td><td>2단계</td><td class="n">9,000G</td><td class="n">3장</td><td class="n">15분</td></tr>
-<tr><td>낡은 제련소</td><td>3단계</td><td class="n">18,000G</td><td class="n">6장</td><td class="n">15분</td></tr>
-<tr><td>공허</td><td>4단계</td><td class="n">30,000G</td><td class="n">10장</td><td class="n">15분</td></tr>
+<tr><td>버려진 성채 <span class="note">업데이트 예정</span></td><td>2단계</td><td class="n">9,000G</td><td class="n">3장</td><td class="n">15분</td></tr>
+<tr><td>낡은 제련소 <span class="note">업데이트 예정</span></td><td>3단계</td><td class="n">18,000G</td><td class="n">6장</td><td class="n">15분</td></tr>
+<tr><td>공허 <span class="note">업데이트 예정</span></td><td>4단계</td><td class="n">30,000G</td><td class="n">10장</td><td class="n">15분</td></tr>
 </tbody></table></div>
 <p class="note">던전 입장권이 충분하면 골드 대신 입장권을 먼저 씁니다.</p>
 <ul>
 <li>던전 몹은 공격의 일부가 방어구를 무시합니다. 높은 단계일수록 더 많이 무시합니다.</li>
 <li>던전 안에서는 블록을 캐거나 놓을 수 없습니다.</li>
-<li>던전 몹에게서 인벤토리 보호권과 직업 코인 랜덤 상자가 드물게 나옵니다.</li>
 </ul>
+<h3>던전 몬스터가 주는 것</h3>
+<p>몬스터 한 마리를 잡을 때마다의 확률입니다. 괄호 안은 개수입니다.</p>
+<div class="tw"><table><thead><tr><th>아이템</th><th class="n">1단계</th><th class="n">2단계</th><th class="n">3단계</th><th class="n">4단계</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">강화석 조각</td><td class="n">10% (1)</td><td class="n">15% (1~3)</td><td class="n">10% (3~5)</td><td class="n">12% (5~8)</td></tr>
+<tr><td style="white-space:nowrap">강화석</td><td class="n">-</td><td class="n">-</td><td class="n">3% (1~3)</td><td class="n">7% (1~3)</td></tr>
+<tr><td style="white-space:nowrap">하락 방지권</td><td class="n">0.3%</td><td class="n">0.15%</td><td class="n">0.8%</td><td class="n">1.2%</td></tr>
+<tr><td style="white-space:nowrap">파괴 방지권</td><td class="n">0.1%</td><td class="n">0.04%</td><td class="n">0.25%</td><td class="n">0.4%</td></tr>
+<tr><td style="white-space:nowrap">C급 보물 상자</td><td class="n">1%</td><td class="n">1.5%</td><td class="n">-</td><td class="n">-</td></tr>
+<tr><td style="white-space:nowrap">B급 보물 상자</td><td class="n">-</td><td class="n">0.3%</td><td class="n">1%</td><td class="n">1.5%</td></tr>
+<tr><td style="white-space:nowrap">A급 보물 상자</td><td class="n">-</td><td class="n">-</td><td class="n">0.2%</td><td class="n">0.5%</td></tr>
+<tr><td style="white-space:nowrap">S급 보물 상자</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">0.05%</td></tr>
+<tr><td style="white-space:nowrap">그 던전의 보스 입장권</td><td class="n">0.3%</td><td class="n">0.3%</td><td class="n">0.3%</td><td class="n">0.3%</td></tr>
+<tr><td style="white-space:nowrap">인벤토리 보호권</td><td class="n">0.05%</td><td class="n">0.05%</td><td class="n">0.05%</td><td class="n">0.05%</td></tr>
+<tr><td style="white-space:nowrap">직업 코인 랜덤 상자</td><td class="n">0.2%</td><td class="n">0.2%</td><td class="n">0.2%</td><td class="n">0.2%</td></tr>
+</tbody></table></div>
+<p class="note">장신구 재료는 <a href="#accessory">장신구</a>, 성화 결정은 <a href="#cooking">요리·성수</a>에 있습니다.</p>
 <h3>보스</h3>
-<p>보스 정보는 누군가 처음 그 보스에 입장하면 공개됩니다. 보스 입장권은 각 던전 몹에게서 얻고, 파티원마다 1장씩 필요합니다. 보스전에서는 죽어도 아이템과 경험치를 잃지 않습니다.</p>
+<p>보스 정보는 누군가 처음 그 보스에 입장하면 공개됩니다. 보스 입장권은 각 던전 몹에게서 얻고, 파티원마다 1장씩 필요합니다. 보스전에서는 죽어도 아이템과 경험치를 잃지 않지만, 배고픔으로 체력이 자연 회복되지 않습니다.</p>
 <div class="cols" id="bosses"></div>
+<h3>보스 경매</h3>
+<p>파티로 보스를 잡으면 보상과 별도로 경매가 열립니다. 혼자 잡으면 열리지 않습니다.</p>
+<ul>
+<li>물품마다 500G부터 시작합니다. 입찰이 들어오면 남은 시간이 10초로 돌아가고, 입찰이 없으면 유찰됩니다.</li>
+<li>낙찰 골드는 수수료 5%를 빼고 나머지 파티원이 나눠 받습니다.</li>
+<li>보스 강화석 상자, 보물 상자, 보스 재료 상자(재료 5개)는 항상 나오고, 나머지는 확률로 나옵니다.</li>
+</ul>
+<div class="tw"><table><thead><tr><th>경매 물품</th><th class="n">별젤리 슬라임</th><th class="n">루인 피스트</th><th class="n">용광로 사령관</th><th class="n">심연의 괴수</th></tr></thead><tbody>
+<tr><td>보스 강화석 상자</td><td class="n">강화석 조각 25~35</td><td class="n">강화석 조각 40~55</td><td class="n">강화석 12~16</td><td class="n">강화석 20~30</td></tr>
+<tr><td>보물 상자</td><td class="n">C급</td><td class="n">C급</td><td class="n">B급</td><td class="n">A급</td></tr>
+<tr><td>별의 파편</td><td class="n">5%</td><td class="n">5%</td><td class="n">5%</td><td class="n">20%</td></tr>
+<tr><td>달의 파편</td><td class="n">5%</td><td class="n">5%</td><td class="n">5%</td><td class="n">20%</td></tr>
+<tr><td>인벤토리 보호권</td><td class="n">10%</td><td class="n">10%</td><td class="n">10%</td><td class="n">15%</td></tr>
+<tr><td>하락 방지권</td><td class="n">20%</td><td class="n">25%</td><td class="n">35%</td><td class="n">50% (2)</td></tr>
+<tr><td>파괴 방지권</td><td class="n">5%</td><td class="n">10%</td><td class="n">15%</td><td class="n">25%</td></tr>
+</tbody></table></div>
+<p class="note">확률로 나오는 물품이 하나도 없으면 하락 방지권이 대신 나옵니다.</p>
 </section>
 
 <section id="economy" data-t="거래">
@@ -458,6 +602,21 @@ footer p{max-width:none}
 <li>거래 불가 아이템은 올릴 수 없습니다.</li>
 </ul></div>
 </div>
+<h3>마을 의뢰</h3>
+<p>야생 주민을 우클릭하면 농사, 광산, 채집, 사냥 의뢰 가운데 하루 3개를 받습니다. 의뢰는 매일 오전 6시에 바뀝니다.</p>
+<ul>
+<li>의뢰 1개를 끝내면 마을 증표 2개, 3개를 모두 끝내면 4개를 더 받습니다.</li>
+<li>사냥 의뢰는 야생에서 직접 잡은 몬스터만 세고, 스포너에서 나온 몬스터는 세지 않습니다.</li>
+<li>마을 증표는 광장의 마을 상인에게 씁니다.</li>
+</ul>
+<div class="tw"><table><thead><tr><th>마을 상인 물품</th><th class="n">마을 증표</th></tr></thead><tbody>
+<tr><td>마을 귀환 주문서</td><td class="n">5개</td></tr>
+<tr><td>길벗 전병 상자 (5개)</td><td class="n">10개</td></tr>
+<tr><td>요구르트 젤리 상자 (1개)</td><td class="n">20개</td></tr>
+<tr><td>인벤토리 보호권</td><td class="n">50개</td></tr>
+<tr><td>강화석 랜덤 박스</td><td class="n">100개</td></tr>
+</tbody></table></div>
+<p class="note">강화석 랜덤 박스는 잡아 본 보스가 높을수록 많이 나옵니다. 기록이 없으면 강화석 조각 1~3개, 별젤리 슬라임을 잡았으면 8~15개입니다.</p>
 </section>
 
 <section id="treasure" data-t="보물 상자">
@@ -467,12 +626,20 @@ footer p{max-width:none}
 
 <h3>낚시 보물상자</h3>
 <p>낚시를 하다 보면 가끔 <b>낚시 보물상자</b>를 낚습니다. 우클릭해서 열면 다음 중 하나가 나옵니다.</p>
-<ul>
-<li>골드 (1,000G ~ 30,000G)</li>
-<li>금별 물고기 3마리</li>
-<li>바다의 행운 III, 미끼 III, 내구성 III, 수선 마법 부여 책</li>
-<li>이름표, 앵무조개 껍데기 2개, 바다의 심장</li>
-</ul>
+<div class="tw"><table><thead><tr><th>보상</th><th class="n">확률</th></tr></thead><tbody>
+<tr><td>골드 1,000G</td><td class="n">13%</td></tr>
+<tr><td>골드 3,000G</td><td class="n">6%</td></tr>
+<tr><td>골드 8,000G</td><td class="n">2%</td></tr>
+<tr><td>골드 30,000G</td><td class="n">1%</td></tr>
+<tr><td>금별 물고기 3마리</td><td class="n">39%</td></tr>
+<tr><td>앵무조개 껍데기 2개</td><td class="n">18%</td></tr>
+<tr><td>이름표</td><td class="n">12%</td></tr>
+<tr><td>바다의 행운 III 책</td><td class="n">2%</td></tr>
+<tr><td>미끼 III 책</td><td class="n">2%</td></tr>
+<tr><td>내구성 III 책</td><td class="n">2%</td></tr>
+<tr><td>수선 책</td><td class="n">1%</td></tr>
+<tr><td>바다의 심장</td><td class="n">2%</td></tr>
+</tbody></table></div>
 <h3>열쇠</h3>
 <p>열쇠는 세공사가 세공 작업대에서 만듭니다. 등급별 재료와 필요 단계는 <a href="#life">생활 직업</a>에 있습니다.</p>
 </section>
@@ -512,6 +679,18 @@ footer p{max-width:none}
 <li>등록한 아이템은 가방에서 사라지니, 여유분이 생겼을 때 등록하는 것이 좋습니다.</li>
 <li>진행도는 도감 창 위쪽에 등록한 종 수로 표시됩니다.</li>
 </ul>
+<h3>도감 보상</h3>
+<div class="tw"><table><thead><tr><th>등록</th><th class="n">유랑 코인</th><th>아이템</th></tr></thead><tbody>
+<tr><td>10종</td><td class="n">1개</td><td>-</td></tr>
+<tr><td>20종</td><td class="n">5개</td><td>생활 보주</td></tr>
+<tr><td>30종</td><td class="n">5개</td><td>땅문서</td></tr>
+<tr><td>50종</td><td class="n">10개</td><td>탈것 티켓</td></tr>
+<tr><td>100종</td><td class="n">20개</td><td>전투 직업 선택권</td></tr>
+<tr><td>150종</td><td class="n">30개</td><td>전투펫 티켓</td></tr>
+<tr><td>200종</td><td class="n">50개</td><td>???</td></tr>
+<tr><td>250종</td><td class="n">-</td><td>도구 외형 선택권</td></tr>
+<tr><td>300종</td><td class="n">100개</td><td>-</td></tr>
+</tbody></table></div>
 </section>
 
 <section id="faq" data-t="자주 묻는 질문">
@@ -555,29 +734,29 @@ $('lifecost').innerHTML=life.map(j=>row([j[0],...j[1].map(c=>[f(c)+'G'])])).join
 $('lifejobs').innerHTML=life.map(j=>'<div class="box"><h3>'+j[0]+'</h3><ul>'+j[2].map((t,i)=>'<li><b>'+(i+1)+'차</b> '+t+'</li>').join('')+'</ul></div>').join('');
 
 
-const pots=[['전투','무기·방어구','생명력 흡수 +0.5 ~ 1.5'],['전투','무기·방어구','크리티컬 확률 +1.0 ~ 10.0%'],['전투','무기·방어구','크리티컬 대미지 +1.0 ~ 10.0%'],['전투','무기·방어구','회피 확률 +0.5 ~ 5.0%'],['전투','무기·방어구','내 체력이 10.0 ~ 25.0% 이하일 때 공격력 +3.0 ~ 7.0'],['전투','무기·방어구','크리티컬 시 5 ~ 20초간 크리티컬 대미지 +5.0 ~ 10.0% (최대 5중첩, 크리티컬 확률 옵션 필요)'],['전투','무기·방어구','공격력 +0.5 ~ 5.0'],['전투','무기·방어구','타격 시 0.1 ~ 3.0% 확률로 체력 10 ~ 30% 이하 대상 즉시 처치 (보스 제외)'],['전투','무기·방어구','최대 체력 +0.5 ~ 3칸'],['전투','무기·방어구','피격 시 1.0 ~ 2.0% 확률로 포화 I 1초'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 닭 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 토끼 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 돼지 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 양 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 소 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 몬스터 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 농작물 수확 시 뼛가루 1 ~ 2개'],['생활','모든 생활 도구','2.0 ~ 5.0% 확률로 경험치 획득 시 경험치 +3 ~ 5'],['생활','곡괭이','광물 채굴 시 제련된 형태로 드랍 (섬세한 손길과 함께 못 씀)'],['생활','곡괭이','채굴 시 상·하 1칸 또는 3×3 범위 동시 채굴 (야생)'],['생활','곡괭이','0.1 ~ 5.0% 확률로 광물 채굴 시 1 ~ 3등급 광물 드랍 (섬세한 손길과 함께 못 씀)'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 작물 1 ~ 3개 추가'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 씨앗 1 ~ 3개 추가'],['생활','삽','모래를 채굴하면 유리로 드랍'],['생활','도끼','원목 위로 3 ~ 5칸까지 동시 채굴 (야생)']];
+const pots=[['전투','무기·방어구','생명력 흡수 +0.5 ~ 1.5'],['전투','무기·방어구','크리티컬 확률 +1.0 ~ 10.0%'],['전투','무기·방어구','크리티컬 대미지 +1.0 ~ 10.0%'],['전투','무기·방어구','회피 확률 +0.5 ~ 5.0%'],['전투','무기·방어구','내 체력이 10.0 ~ 25.0% 이하일 때 공격력 +3.0 ~ 7.0'],['전투','무기·방어구','크리티컬 시 5 ~ 20초간 크리티컬 대미지 +5.0 ~ 10.0% (최대 5중첩, 크리티컬 확률 옵션 필요)'],['전투','무기','공격력 +0.5 ~ 5.0'],['전투','무기','타격 시 0.1 ~ 3.0% 확률로 체력 10 ~ 30% 이하 대상 즉시 처치 (보스 제외)'],['전투','방어구','최대 체력 +0.5 ~ 3칸'],['전투','방어구','피격 시 1.0 ~ 2.0% 확률로 포화 I 1초'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 닭 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 토끼 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 돼지 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 양 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 소 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 몬스터 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 농작물 수확 시 뼛가루 1 ~ 2개'],['생활','모든 생활 도구','2.0 ~ 5.0% 확률로 경험치 획득 시 경험치 +3 ~ 5'],['생활','곡괭이','광물 채굴 시 제련된 형태로 드랍 (섬세한 손길과 함께 못 씀)'],['생활','곡괭이','채굴 시 상·하 1칸 또는 3×3 범위 동시 채굴 (야생)'],['생활','곡괭이','0.1 ~ 5.0% 확률로 광물 채굴 시 1 ~ 3등급 광물 드랍 (섬세한 손길과 함께 못 씀)'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 작물 1 ~ 3개 추가'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 씨앗 1 ~ 3개 추가'],['생활','삽','모래를 채굴하면 유리로 드랍'],['생활','도끼','원목 위로 3 ~ 5칸까지 동시 채굴 (야생)'],['생활','낚싯대','입질 시간 -5 ~ 20%'],['생활','낚싯대','2.0 ~ 5.0% 확률로 물고기 1 ~ 2마리 추가'],['생활','낚싯대','낚시 보물상자 확률 +5 ~ 20%']];
 $('pots-c').innerHTML=pots.filter(r=>r[0]==='전투').map(r=>row(r.slice(1))).join('');$('pots-l').innerHTML=pots.filter(r=>r[0]!=='전투').map(r=>row(r.slice(1))).join('');
 const BOSS=[
-['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','30,000G · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
-['ruinfist','루인 피스트','오래전 성채의 문을 지키던 수문장 골렘. 마지막 명령을 잊지 못해 무너진 성벽을 홀로 지키고 있습니다.',[['입장권','버려진 성채 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','60,000G · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
-['redstone_golem','용광로 사령관','제련소의 불을 책임지던 용광로의 지휘관. 지금도 망치를 든 채 꺼져 가는 불씨 곁을 떠나지 않습니다.',[['입장권','낡은 제련소 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','100,000G · 강화석 45~65개 · 하락·파괴 방지권, 인벤토리 보호권, 직업 코인 상자(확률)']]],
-['deep_creature','심연의 괴수','공허의 가장 깊은 곳에서 잠들어 있던 존재. 작은 발소리에도 깨어나 모든 것을 삼킨다고 전해집니다.',[['입장권','공허 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','160,000G · 강화석 70~105개 · 하락 방지권 2개·파괴 방지권, 달·별의 파편, 인벤토리 보호권, 직업 코인 상자(확률)']]]];
+['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','9,000G · 강화석 조각 25~35개 · 별젤리 조각 3개 · 직업 코인 랜덤 상자 30%']]],
+['ruinfist','루인 피스트','오래전 성채의 문을 지키던 수문장 골렘. 마지막 명령을 잊지 못해 무너진 성벽을 홀로 지키고 있습니다.',[['입장권','버려진 성채 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','20,000G · 강화석 조각 40~55개 · 루인의 주먹돌 3개 · 직업 코인 랜덤 상자 40%'],['상태','업데이트 예정']]],
+['redstone_golem','용광로 사령관','제련소의 불을 책임지던 용광로의 지휘관. 지금도 망치를 든 채 꺼져 가는 불씨 곁을 떠나지 않습니다.',[['입장권','낡은 제련소 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','40,000G · 강화석 12~16개 · 꺼지지 않는 불씨 3개 · 직업 코인 랜덤 상자 50%'],['상태','업데이트 예정']]],
+['deep_creature','심연의 괴수','공허의 가장 깊은 곳에서 잠들어 있던 존재. 작은 발소리에도 깨어나 모든 것을 삼킨다고 전해집니다.',[['입장권','공허 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','80,000G · 강화석 20~30개 · 심연의 눈물 3개 · 직업 코인 랜덤 상자 60%'],['상태','업데이트 예정']]]];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const drawBoss=d=>{$('bosses').innerHTML=BOSS.map(b=>{const r=d&&d[b[0]];if(!r)return '<div class="box"><h3>???</h3><p class="note">아직 아무도 입장하지 않은 보스입니다.</p></div>';return '<div class="box"><h3>'+b[1]+'</h3><p>'+b[2]+'</p><table><tbody>'+b[3].map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('')+'</tbody></table><p class="note">처음 입장: '+esc(r.first||'')+'<br>첫 클리어: '+(r.clear?esc([].concat(r.clear).join(', ')):'아직 없음')+'</p></div>'}).join('')};
 drawBoss(null);
 fetch('discovered.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>drawBoss(d)).catch(()=>{});
 const boxes=[
-['C','100',['강화석 조각 9~18개','먹을거리'],['하락 방지권 5% (1)','파괴 방지권 2% (1)','던전 입장권 20% (1)','마을 귀환 주문서 30% (1~2)','생활 보주 3% (1)','인벤토리 보호권 1% (1)']],
-['B','500',['강화석 조각 27~45개','마을 귀환 주문서 1~3장','생활 보주 1~2개','먹을거리'],['하락 방지권 15% (3)','파괴 방지권 8% (2)','인챈트북 뽑기권','던전 입장권 30% (1~2)','전투 보주 10% (1)','인벤토리 보호권 20% (1)']],
-['A','1,000',['강화석 30~50개','하락 방지권 3~5장','마을 귀환 주문서 2~4장','생활 보주 1~3개','먹을거리'],['파괴 방지권 40% (2~3)','달·별의 파편 각 3%','인챈트북 뽑기권','던전 입장권 40% (1~3)','전투 보주 10% (1)','인벤토리 보호권 20% (1)']],
-['S','5,000',['강화석 60~90개','하락 방지권 5~10장','인챈트북 뽑기권 1장','외형 코인 1개','마을 귀환 주문서 3~5장','생활 보주 3~5개','전투 보주 1개','인벤토리 보호권 1장','먹을거리'],['파괴 방지권 75% (3~5)','달·별의 파편 각 10%','던전 입장권 50% (2~4)']]];
+['C','100',['골드 1,000~2,000G','강화석 조각 9~18개','길벗 전병 3~5개','요구르트 젤리 1개'],['하락 방지권 5% (1)','파괴 방지권 2% (1)','던전 입장권 20% (1)','마을 귀환 주문서 30% (1~2)','생활 보주 3% (1)','인벤토리 보호권 1% (1)']],
+['B','500',['골드 4,000~6,000G','강화석 조각 18~30개','마을 귀환 주문서 1~3장','생활 보주 1~2개','길벗 전병 5~10개','요구르트 젤리 1~3개'],['하락 방지권 15% (3)','파괴 방지권 8% (2)','인챈트북 뽑기권 5% (1)','던전 입장권 30% (1~2)','전투 보주 10% (1)','인벤토리 보호권 20% (1)']],
+['A','1,000',['골드 15,000~25,000G','강화석 10~16개','하락 방지권 3~5장','마을 귀환 주문서 2~4장','생활 보주 1~3개','길벗 전병 10~20개','요구르트 젤리 3~8개'],['파괴 방지권 40% (2~3)','달·별의 파편 각 3%','인챈트북 뽑기권 15% (1)','던전 입장권 40% (1~3)','전투 보주 10% (1)','인벤토리 보호권 20% (1)']],
+['S','5,000',['골드 60,000~100,000G','강화석 20~30개','하락 방지권 5~10장','인챈트북 뽑기권 1장','외형 코인 1개','마을 귀환 주문서 3~5장','생활 보주 3~5개','전투 보주 1개','인벤토리 보호권 1장','길벗 전병 20~32개','요구르트 젤리 8~10개'],['파괴 방지권 75% (3~5)','달·별의 파편 각 10%','던전 입장권 50% (2~4)']]];
 $('boxes').innerHTML=boxes.map(b=>'<div class="box"><h3>'+b[0]+'급 보물 상자</h3><p class="note">세공 상인 판매가 '+b[1]+'G</p><h4>확정 보상</h4><ul>'+b[2].map(x=>'<li>'+x+'</li>').join('')+'</ul><h4>확률적 보상</h4><ul>'+b[3].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
 
 const pets=[['포브레',3,'[공격] 15칸 이내 몬스터에게 화살(1 공격 피해) 발사'],['미스트',4,'[공격] 주변 15칸에 독 포션 투척 (지속 4초)'],['카렌',7,'[공격] 7칸 이내 몬스터에게 화염 레이저(2 공격 피해) 2회 발사'],['브루리아',3,'[공격] 10칸 이내 몬스터에게 화염(2 공격 피해) 발사'],['비스터마스터',3,'[공격] 15칸 이내 화살(1) 발사, 2.5칸 이내 할퀴기(3)'],['바드',7,'[구속] 12칸 이내 몬스터에게 구속 III 2초 (4 공격 피해)'],['루이드',7,'[공격] 12칸 이내 몬스터에게 허리케인(4 공격 피해)을 소환해 날림'],['일루니',7,'[실명] 15칸 이내 클론(4 공격 피해)을 소환하고 실명 1초'],['몽크',4,'12칸 안에서 무작위 2개: [보호] 주인에게 쉴드 1칸(최대 4칸 중첩) · [공격] 주변 적 공격(2)'],['샤먼',7,'[치유] 주인에게 5칸 범위 힐 토템 5초 설치 (최대 5 회복)'],['서머너',3,'[공격] 15칸 이내 몬스터에게 칼날(3 공격 피해) 2개 발사'],['섀도우맨서',7,'[속박] 13칸 이내 몬스터에게 4칸 범위 블랙홀(3 공격 피해) 소환 후 속박'],['엘리멘탈',7,'12칸 안에서 무작위 4개: 파이어 체인(2) · 아이스 샤드 장판(1)+구속 I 3초 · 에어 쉴드 넉백 · 어스 아머 쉴드 4칸(최대 20칸)'],['클레릭',0,'[자석] 5칸 이내 아이템을 모두 끌어당겨 인벤토리로 넣음']];
 $('petlist').innerHTML=pets.map(p=>row([p[0],p[2],[p[1]?p[1]+'초':'없음']])).join('');
 const mt=[['일반',65,120,.7,'백마, 흑마, 갈색마'],['고급',29,150,.75,'유니콘, 티라노사우루스, 구미호'],['희귀',5,200,.85,'가시덤불 짐승, 자수정 동굴거미, 이끼 멧돼지'],['전설',1,250,1,'꽃사슴, 슬라임, 그리핀']];
 $('mounts').innerHTML=mt.map(m=>row([m[0],[m[1]+'%'],[m[2]+'%'],[m[3]],m[4]])).join('');
-$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','바로 광장으로 이동 (3시간마다 한 번)'],['/골드','내 골드 잔액'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/장신구','부적과 장신구 제작, 업그레이드, 팔찌 옵션 바꾸기'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
+$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','바로 광장으로 이동 (3시간마다 한 번)'],['/골드','내 골드 잔액'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/장신구','부적과 장신구 제작, 업그레이드, 팔찌 옵션 바꾸기'],['/능력치','내 능력치 창 열기'],['/출석','출석판 열기 (2027년 1월 1일부터)'],['/쓰레기통','필요 없는 아이템 버리기'],['/골드랭킹','골드 랭킹 보기'],['/튜토리얼','튜토리얼 다시 하기 (광장에서만)'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
 
 const secs=[...document.querySelectorAll('main section')];
 $('nav').innerHTML=secs.map(s=>'<a href="#'+s.id+'">'+s.dataset.t+'</a>').join('');
