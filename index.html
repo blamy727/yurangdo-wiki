@@ -428,14 +428,22 @@ footer p{max-width:none}
 <h3>벨트 세공</h3>
 <p>벨트는 정해진 능력치 대신, 효과를 직접 골라 세공해서 능력치를 얻습니다. 벨트를 만들면 세공 창이 열리고, 나중에는 장신구 창에서 벨트를 눌러 '벨트 세공'으로 엽니다.</p>
 <ul>
-<li>올릴 효과 2개와 내릴 효과 1개를 고릅니다. 같은 능력치를 올리면서 내릴 수는 없고, 세공을 시작하면 효과를 바꿀 수 없습니다.</li>
+<li>올릴 효과 2개와 내릴 효과 1개를 고릅니다. 같은 능력치를 올리면서 내릴 수는 없고, 세공을 시작한 뒤 효과를 바꾸려면 벨트 초기화권으로 초기화해야 합니다.</li>
 <li>효과마다 10칸씩 모두 30칸을 세공합니다. 어느 효과부터 세공할지는 한 칸마다 고를 수 있습니다.</li>
 <li>성공 확률은 75%에서 시작합니다. 성공하면 10%p 내려가고 실패하면 10%p 올라가며, 25~75% 사이에서 움직입니다. 이 확률은 세 효과가 함께 씁니다.</li>
 <li>성공한 칸이 많을수록 효과가 커집니다. 내릴 효과는 실패해야 이득입니다.</li>
-<li>30칸을 모두 세공해야 효과가 적용됩니다. 세공 비용은 없습니다.</li>
+<li>30칸을 모두 세공해야 효과가 적용됩니다.</li>
 <li>벨트를 업그레이드해도 세공 결과는 그대로이고, 수치만 새 등급에 맞춰 바뀝니다.</li>
 <li>세공이 생기기 전에 만든 벨트는 등급은 그대로이고 세공하지 않은 상태가 됩니다.</li>
 </ul>
+<h3>벨트 세공 비용</h3>
+<p>1칸을 세공할 때마다 골드가 들며, 실패해도 돌려받지 못합니다.</p>
+<div class="tw"><table><thead><tr><th>벨트 등급</th><th class="n">1칸</th><th class="n">30칸 모두</th></tr></thead><tbody>
+<tr><td>희귀</td><td class="n">500G</td><td class="n">15,000G</td></tr>
+<tr><td>영웅</td><td class="n">1,200G</td><td class="n">36,000G</td></tr>
+<tr><td>전설</td><td class="n">2,500G</td><td class="n">75,000G</td></tr>
+<tr><td>신화</td><td class="n">5,000G</td><td class="n">150,000G</td></tr>
+</tbody></table></div>
 <h3>벨트 칸 보너스</h3>
 <p>올릴 효과는 5칸 이상 성공하면 보너스 칸이 더해집니다. 내릴 효과에는 보너스가 없습니다.</p>
 <div class="tw"><table><thead><tr><th>성공한 칸</th><th>보너스</th><th>적용되는 수치</th></tr></thead><tbody>
@@ -453,11 +461,13 @@ footer p{max-width:none}
 <tr><td style="white-space:nowrap">치명타 확률</td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td></tr>
 <tr><td style="white-space:nowrap">치명타 피해</td><td class="n">+1.8%<br><span class="note">10칸 +27%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td></tr>
 <tr><td style="white-space:nowrap">보스 피해<br><span class="note" style="white-space:normal">보스에게 주는 피해 증가</span></td><td class="n">+0.4%<br><span class="note">10칸 +6%</span></td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.7%<br><span class="note">10칸 +10.5%</span></td><td class="n">+0.9%<br><span class="note">10칸 +13.5%</span></td></tr>
-<tr><td style="white-space:nowrap">쿨타임 감소</td><td class="n">-0.5%<br><span class="note">10칸 -7.5%</span></td><td class="n">-0.7%<br><span class="note">10칸 -10.5%</span></td><td class="n">-0.9%<br><span class="note">10칸 -13.5%</span></td><td class="n">-1.1%<br><span class="note">10칸 -16.5%</span></td></tr>
+<tr><td style="white-space:nowrap">쿨타임 감소<br><span class="note" style="white-space:normal">메이지는 1.4배로 적용</span></td><td class="n">-0.6%<br><span class="note">10칸 -9%</span></td><td class="n">-0.9%<br><span class="note">10칸 -13.5%</span></td><td class="n">-1.1%<br><span class="note">10칸 -16.5%</span></td><td class="n">-1.3%<br><span class="note">10칸 -19.5%</span></td></tr>
 <tr><td style="white-space:nowrap">몬스터 피해<br><span class="note" style="white-space:normal">일반 몬스터에게 주는 피해 증가</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td></tr>
-<tr><td style="white-space:nowrap">마무리 피해<br><span class="note" style="white-space:normal">체력이 30% 이하인 적에게 주는 피해 증가</span></td><td class="n">+1.4%<br><span class="note">10칸 +21%</span></td><td class="n">+1.9%<br><span class="note">10칸 +28.5%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td><td class="n">+2.8%<br><span class="note">10칸 +42%</span></td></tr>
-<tr><td style="white-space:nowrap">궁극기 피해<br><span class="note" style="white-space:normal">궁극기로 주는 피해 증가</span></td><td class="n">+1.1%<br><span class="note">10칸 +16.5%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td></tr>
+<tr><td style="white-space:nowrap">스킬 피해<br><span class="note" style="white-space:normal">궁극기를 뺀 스킬로 주는 피해 증가</span></td><td class="n">+0.7%<br><span class="note">10칸 +10.5%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.1%<br><span class="note">10칸 +16.5%</span></td><td class="n">+1.4%<br><span class="note">10칸 +21%</span></td></tr>
+<tr><td style="white-space:nowrap">평타 피해<br><span class="note" style="white-space:normal">평타로 주는 피해 증가</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+4.2%<br><span class="note">10칸 +63%</span></td><td class="n">+6%<br><span class="note">10칸 +90%</span></td></tr>
+<tr><td style="white-space:nowrap">궁극기 피해<br><span class="note" style="white-space:normal">궁극기로 주는 피해 증가</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.7%<br><span class="note">10칸 +25.5%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+2.7%<br><span class="note">10칸 +40.5%</span></td></tr>
 <tr><td style="white-space:nowrap">만전 피해<br><span class="note" style="white-space:normal">내 체력이 80% 이상이면 주는 피해 증가</span></td><td class="n">+0.5%<br><span class="note">10칸 +7.5%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td></tr>
+<tr><td style="white-space:nowrap">역전 피해<br><span class="note" style="white-space:normal">내 체력이 50% 이하면 주는 피해 증가</span></td><td class="n">+1.5%<br><span class="note">10칸 +22.5%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+2.8%<br><span class="note">10칸 +42%</span></td><td class="n">+3.4%<br><span class="note">10칸 +51%</span></td></tr>
 <tr><td style="white-space:nowrap">성수 회복량</td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+3%<br><span class="note">10칸 +45%</span></td><td class="n">+4%<br><span class="note">10칸 +60%</span></td><td class="n">+5%<br><span class="note">10칸 +75%</span></td></tr>
 <tr><td style="white-space:nowrap">성수 쿨타임</td><td class="n">-0.2초<br><span class="note">10칸 -3초</span></td><td class="n">-0.3초<br><span class="note">10칸 -4.5초</span></td><td class="n">-0.4초<br><span class="note">10칸 -6초</span></td><td class="n">-0.5초<br><span class="note">10칸 -7.5초</span></td></tr>
 <tr><td style="white-space:nowrap">이동 속도</td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td></tr>
@@ -468,14 +478,17 @@ footer p{max-width:none}
 <tr><td style="white-space:nowrap">공격력 감소</td><td class="n">-0.3%<br><span class="note">10칸 -3%</span></td><td class="n">-0.4%<br><span class="note">10칸 -4%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td></tr>
 <tr><td style="white-space:nowrap">체력 감소</td><td class="n">-0.6<br><span class="note">10칸 -6</span></td><td class="n">-0.8<br><span class="note">10칸 -8</span></td><td class="n">-1.2<br><span class="note">10칸 -12</span></td><td class="n">-1.6<br><span class="note">10칸 -16</span></td></tr>
 <tr><td style="white-space:nowrap">받는 피해 증가</td><td class="n">+1.2%<br><span class="note">10칸 +12%</span></td><td class="n">+1.3%<br><span class="note">10칸 +13%</span></td><td class="n">+1.4%<br><span class="note">10칸 +14%</span></td><td class="n">+1.5%<br><span class="note">10칸 +15%</span></td></tr>
-<tr><td style="white-space:nowrap">쿨타임 증가</td><td class="n">+0.4%<br><span class="note">10칸 +4%</span></td><td class="n">+0.5%<br><span class="note">10칸 +5%</span></td><td class="n">+0.6%<br><span class="note">10칸 +6%</span></td><td class="n">+0.7%<br><span class="note">10칸 +7%</span></td></tr>
+<tr><td style="white-space:nowrap">쿨타임 증가</td><td class="n">+0.5%<br><span class="note">10칸 +5%</span></td><td class="n">+0.6%<br><span class="note">10칸 +6%</span></td><td class="n">+0.8%<br><span class="note">10칸 +8%</span></td><td class="n">+0.9%<br><span class="note">10칸 +9%</span></td></tr>
 <tr><td style="white-space:nowrap">이동 속도 감소</td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td><td class="n">-0.8%<br><span class="note">10칸 -8%</span></td><td class="n">-1%<br><span class="note">10칸 -10%</span></td><td class="n">-1.2%<br><span class="note">10칸 -12%</span></td></tr>
 <tr><td style="white-space:nowrap">성수 회복 감소</td><td class="n">-1.5%<br><span class="note">10칸 -15%</span></td><td class="n">-2%<br><span class="note">10칸 -20%</span></td><td class="n">-2.5%<br><span class="note">10칸 -25%</span></td><td class="n">-3%<br><span class="note">10칸 -30%</span></td></tr>
 <tr><td style="white-space:nowrap">치명타 확률 감소</td><td class="n">-0.4%<br><span class="note">10칸 -4%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td><td class="n">-0.7%<br><span class="note">10칸 -7%</span></td></tr>
 <tr><td style="white-space:nowrap">치명타 피해 감소</td><td class="n">-2%<br><span class="note">10칸 -20%</span></td><td class="n">-1.8%<br><span class="note">10칸 -18%</span></td><td class="n">-1.6%<br><span class="note">10칸 -16%</span></td><td class="n">-1.4%<br><span class="note">10칸 -14%</span></td></tr>
+<tr><td style="white-space:nowrap">궁극기 피해 감소</td><td class="n">-0.8%<br><span class="note">10칸 -8%</span></td><td class="n">-1%<br><span class="note">10칸 -10%</span></td><td class="n">-1.2%<br><span class="note">10칸 -12%</span></td><td class="n">-1.4%<br><span class="note">10칸 -14%</span></td></tr>
+<tr><td style="white-space:nowrap">성수 쿨타임 증가</td><td class="n">+0.2초<br><span class="note">10칸 +2초</span></td><td class="n">+0.3초<br><span class="note">10칸 +3초</span></td><td class="n">+0.4초<br><span class="note">10칸 +4초</span></td><td class="n">+0.5초<br><span class="note">10칸 +5초</span></td></tr>
 </tbody></table></div>
+<p class="note">벨트의 쿨타임 감소와 팔찌의 가속은 합쳐서 최대 40%까지만 적용됩니다. 메이지는 합친 수치가 1.4배로 적용되며, 최대 40%는 같습니다.</p>
 <h3>벨트 초기화권</h3>
-<p>30칸을 다 세공한 벨트에 1장을 쓰면 결과가 사라지고 효과 고르기부터 다시 시작합니다. 유저끼리 거래할 수 있습니다.</p>
+<p>1장을 쓰면 세공 결과가 사라지고 효과 고르기부터 다시 시작합니다. 세공하는 도중에도 쓸 수 있고, 그동안 쓴 골드는 돌려받지 못합니다. 유저끼리 거래할 수 있습니다.</p>
 <ul>
 <li>별젤리 슬라임을 잡으면 5% 확률로 1장을 얻으며, 높은 보스일수록 잘 나옵니다. 살아 있는 사람마다 확률을 따로 계산합니다.</li>
 <li><a href="#dungeon">보스 경매</a>에도 확률로 나옵니다.</li>
@@ -515,7 +528,6 @@ footer p{max-width:none}
 <tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">예리한 감각</td><td style="min-width:11em">치명타 확률 증가</td><td class="n">2~4%</td><td class="n">2~6%</td><td class="n">2~8%</td><td class="n">2~10%</td></tr>
 <tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">잔혹한 일격</td><td style="min-width:11em">치명타 피해 증가</td><td class="n">6~10%</td><td class="n">6~15%</td><td class="n">6~20%</td><td class="n">6~25%</td></tr>
 <tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">괴력</td><td style="min-width:11em">공격력 증가, 대신 스킬 쿨타임 5% 증가</td><td class="n">8~11%</td><td class="n">8~12%</td><td class="n">8~14%</td><td class="n">8~15%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">가속</td><td style="min-width:11em">스킬 쿨타임 감소</td><td class="n">5~7%</td><td class="n">5~8%</td><td class="n">5~9%</td><td class="n">5~10%</td></tr>
 <tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">투지</td><td style="min-width:11em">공격할 때마다 공격력 1% 증가 (수치는 최대 중첩 횟수, 1초에 한 번씩 쌓임)</td><td class="n">3~5번</td><td class="n">3~6번</td><td class="n">3~8번</td><td class="n">3~10번</td></tr>
 <tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">집념</td><td style="min-width:11em">보스전에서 10초마다 공격력 2% 증가 (수치는 최대 횟수)</td><td class="n">3~5번</td><td class="n">3~6번</td><td class="n">3~8번</td><td class="n">3~10번</td></tr>
 <tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">만전의 태세</td><td style="min-width:11em">내 체력이 90% 이상이면 공격력 증가</td><td class="n">4~6%</td><td class="n">4~8%</td><td class="n">4~10%</td><td class="n">4~12%</td></tr>
@@ -547,6 +559,7 @@ footer p{max-width:none}
 <tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">치유의 물결</td><td style="min-width:11em">성수를 마시면 5초에 걸쳐 체력 추가 회복 (최대 체력 기준)</td><td class="n">3~5%</td><td class="n">3~8%</td><td class="n">3~10%</td><td class="n">3~15%</td></tr>
 <tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">회복 증폭</td><td style="min-width:11em">받는 모든 회복량 증가</td><td class="n">5~10%</td><td class="n">5~15%</td><td class="n">5~20%</td><td class="n">5~25%</td></tr>
 <tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">축배</td><td style="min-width:11em">성수를 마시면 8초 동안 10칸 안 파티 전원의 공격력 증가</td><td class="n">2~3%</td><td class="n">2~4%</td><td class="n">2~5%</td><td class="n">2~6%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">가속</td><td style="min-width:11em">스킬 쿨타임 감소 (메이지는 1.4배, 벨트와 합쳐 최대 40%)</td><td class="n">5~7%</td><td class="n">5~8%</td><td class="n">5~9%</td><td class="n">5~10%</td></tr>
 <tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">등반가</td><td style="min-width:11em">한 칸 높이는 점프 없이 올라감 (수치 없음)</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">-</td></tr>
 <tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">깃털 착지</td><td style="min-width:11em">낙하 피해 감소</td><td class="n">20~40%</td><td class="n">20~50%</td><td class="n">20~60%</td><td class="n">20~80%</td></tr>
 <tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">물갈퀴</td><td style="min-width:11em">물속에서 덜 느려짐</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td><td class="n">10~50%</td></tr>
