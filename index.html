@@ -344,14 +344,14 @@ footer p{max-width:none}
 </ul>
 <h3>부적 능력치</h3>
 <div class="tw"><table><thead><tr><th>부위</th><th>1단계</th><th>2단계</th><th>3단계</th><th>4단계</th></tr></thead><tbody>
-<tr><td style="white-space:nowrap">부적</td><td>공격력 +1<br>최대 체력 +4</td><td>공격력 +2<br>최대 체력 +8</td><td>공격력 +3<br>최대 체력 +14</td><td>공격력 +5<br>최대 체력 +20</td></tr>
+<tr><td style="white-space:nowrap">부적</td><td>공격력 +1<br>최대 체력 +16<br>받는 피해 -3%</td><td>공격력 +2<br>최대 체력 +30<br>받는 피해 -5%</td><td>공격력 +3<br>최대 체력 +46<br>받는 피해 -7%</td><td>공격력 +5<br>최대 체력 +70<br>받는 피해 -10%</td></tr>
 </tbody></table></div>
 <h3>장신구 능력치</h3>
 <div class="tw"><table><thead><tr><th>부위</th><th>희귀</th><th>영웅</th><th>전설</th><th>신화</th></tr></thead><tbody>
 <tr><td style="white-space:nowrap">목걸이</td><td>공격력 +6%</td><td>공격력 +10%</td><td>공격력 +14%</td><td>공격력 +20%</td></tr>
 <tr><td style="white-space:nowrap">반지</td><td>치명타 확률 +5%</td><td>치명타 확률 +9%</td><td>치명타 확률 +13%</td><td>치명타 확률 +20%</td></tr>
 <tr><td style="white-space:nowrap">귀걸이</td><td>치명타 피해 +10%</td><td>치명타 피해 +18%</td><td>치명타 피해 +26%</td><td>치명타 피해 +40%</td></tr>
-<tr><td style="white-space:nowrap">벨트</td><td>최대 체력 +12<br>받는 피해 -3%</td><td>최대 체력 +22<br>받는 피해 -5%</td><td>최대 체력 +32<br>받는 피해 -7%</td><td>최대 체력 +50<br>받는 피해 -10%</td></tr>
+<tr><td>벨트</td><td colspan="4">직접 골라 깎은 효과 (아래 벨트 깎기 참고)</td></tr>
 <tr><td>팔찌</td><td colspan="4">무작위 옵션 3줄</td></tr>
 </tbody></table></div>
 <h3>부적 제작 재료</h3>
@@ -409,6 +409,61 @@ footer p{max-width:none}
 <tr><td>꺼지지 않는 불씨</td><td>강화석 1개</td></tr>
 <tr><td>심연의 눈물</td><td>강화석 2개</td></tr>
 </tbody></table></div>
+<h3>벨트 깎기</h3>
+<p>벨트는 정해진 능력치 대신, 효과를 직접 골라 깎아서 능력치를 얻습니다. 벨트를 만들면 깎기 창이 열리고, 나중에는 장신구 창에서 벨트를 눌러 '벨트 깎기'로 엽니다.</p>
+<ul>
+<li>올릴 효과 2개와 내릴 효과 1개를 고릅니다. 같은 능력치를 올리면서 내릴 수는 없고, 깎기를 시작하면 효과를 바꿀 수 없습니다.</li>
+<li>효과마다 10칸씩 모두 30칸을 깎습니다. 어느 효과부터 깎을지는 한 칸마다 고를 수 있습니다.</li>
+<li>성공 확률은 75%에서 시작합니다. 성공하면 10%p 내려가고 실패하면 10%p 올라가며, 25~75% 사이에서 움직입니다. 이 확률은 세 효과가 함께 씁니다.</li>
+<li>성공한 칸이 많을수록 효과가 커집니다. 내릴 효과는 실패해야 이득입니다.</li>
+<li>30칸을 모두 깎아야 효과가 적용됩니다. 깎는 비용은 없습니다.</li>
+<li>벨트를 업그레이드해도 깎은 결과는 그대로이고, 수치만 새 등급에 맞춰 바뀝니다.</li>
+<li>깎기가 생기기 전에 만든 벨트는 등급은 그대로이고 깎지 않은 상태가 됩니다.</li>
+</ul>
+<h3>벨트 칸 보너스</h3>
+<p>올릴 효과는 5칸 이상 성공하면 보너스 칸이 더해집니다. 내릴 효과에는 보너스가 없습니다.</p>
+<div class="tw"><table><thead><tr><th>성공한 칸</th><th>보너스</th><th>적용되는 수치</th></tr></thead><tbody>
+<tr><td>5칸</td><td>+1칸</td><td>6칸만큼</td></tr>
+<tr><td>6칸</td><td>+1칸</td><td>7칸만큼</td></tr>
+<tr><td>7칸</td><td>+2칸</td><td>9칸만큼</td></tr>
+<tr><td>8칸</td><td>+2칸</td><td>10칸만큼</td></tr>
+<tr><td>9칸</td><td>+3칸</td><td>12칸만큼</td></tr>
+<tr><td>10칸</td><td>+5칸</td><td>15칸만큼</td></tr>
+</tbody></table></div>
+<h3>벨트 올릴 효과</h3>
+<p>위 수치는 1칸 성공할 때, 아래 수치는 10칸을 모두 성공해 보너스까지 받았을 때입니다. 휴대폰에서는 표를 옆으로 밀면 나머지 등급이 보입니다.</p>
+<div class="tw"><table><thead><tr><th>효과</th><th class="n">희귀</th><th class="n">영웅</th><th class="n">전설</th><th class="n">신화</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">공격력</td><td class="n">+0.4%<br><span class="note">10칸 +6%</span></td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td></tr>
+<tr><td style="white-space:nowrap">치명타 확률</td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td></tr>
+<tr><td style="white-space:nowrap">치명타 피해</td><td class="n">+1.8%<br><span class="note">10칸 +27%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td></tr>
+<tr><td style="white-space:nowrap">보스 피해<br><span class="note" style="white-space:normal">보스에게 주는 피해 증가</span></td><td class="n">+0.4%<br><span class="note">10칸 +6%</span></td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.7%<br><span class="note">10칸 +10.5%</span></td><td class="n">+0.9%<br><span class="note">10칸 +13.5%</span></td></tr>
+<tr><td style="white-space:nowrap">쿨타임 감소</td><td class="n">-0.5%<br><span class="note">10칸 -7.5%</span></td><td class="n">-0.7%<br><span class="note">10칸 -10.5%</span></td><td class="n">-0.9%<br><span class="note">10칸 -13.5%</span></td><td class="n">-1.1%<br><span class="note">10칸 -16.5%</span></td></tr>
+<tr><td style="white-space:nowrap">몬스터 피해<br><span class="note" style="white-space:normal">일반 몬스터에게 주는 피해 증가</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td></tr>
+<tr><td style="white-space:nowrap">마무리 피해<br><span class="note" style="white-space:normal">체력이 30% 이하인 적에게 주는 피해 증가</span></td><td class="n">+1.4%<br><span class="note">10칸 +21%</span></td><td class="n">+1.9%<br><span class="note">10칸 +28.5%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td><td class="n">+2.8%<br><span class="note">10칸 +42%</span></td></tr>
+<tr><td style="white-space:nowrap">궁극기 피해<br><span class="note" style="white-space:normal">궁극기로 주는 피해 증가</span></td><td class="n">+1.1%<br><span class="note">10칸 +16.5%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td></tr>
+<tr><td style="white-space:nowrap">만전 피해<br><span class="note" style="white-space:normal">내 체력이 80% 이상이면 주는 피해 증가</span></td><td class="n">+0.5%<br><span class="note">10칸 +7.5%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td></tr>
+<tr><td style="white-space:nowrap">성수 회복량</td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+3%<br><span class="note">10칸 +45%</span></td><td class="n">+4%<br><span class="note">10칸 +60%</span></td><td class="n">+5%<br><span class="note">10칸 +75%</span></td></tr>
+<tr><td style="white-space:nowrap">성수 쿨타임</td><td class="n">-0.2초<br><span class="note">10칸 -3초</span></td><td class="n">-0.3초<br><span class="note">10칸 -4.5초</span></td><td class="n">-0.4초<br><span class="note">10칸 -6초</span></td><td class="n">-0.5초<br><span class="note">10칸 -7.5초</span></td></tr>
+<tr><td style="white-space:nowrap">이동 속도</td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td></tr>
+</tbody></table></div>
+<h3>벨트 내릴 효과</h3>
+<p>위 수치는 1칸 성공할 때, 아래 수치는 10칸을 모두 성공했을 때입니다.</p>
+<div class="tw"><table><thead><tr><th>효과</th><th class="n">희귀</th><th class="n">영웅</th><th class="n">전설</th><th class="n">신화</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap">공격력 감소</td><td class="n">-0.3%<br><span class="note">10칸 -3%</span></td><td class="n">-0.4%<br><span class="note">10칸 -4%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td></tr>
+<tr><td style="white-space:nowrap">체력 감소</td><td class="n">-0.6<br><span class="note">10칸 -6</span></td><td class="n">-0.8<br><span class="note">10칸 -8</span></td><td class="n">-1.2<br><span class="note">10칸 -12</span></td><td class="n">-1.6<br><span class="note">10칸 -16</span></td></tr>
+<tr><td style="white-space:nowrap">받는 피해 증가</td><td class="n">+1.2%<br><span class="note">10칸 +12%</span></td><td class="n">+1.3%<br><span class="note">10칸 +13%</span></td><td class="n">+1.4%<br><span class="note">10칸 +14%</span></td><td class="n">+1.5%<br><span class="note">10칸 +15%</span></td></tr>
+<tr><td style="white-space:nowrap">쿨타임 증가</td><td class="n">+0.4%<br><span class="note">10칸 +4%</span></td><td class="n">+0.5%<br><span class="note">10칸 +5%</span></td><td class="n">+0.6%<br><span class="note">10칸 +6%</span></td><td class="n">+0.7%<br><span class="note">10칸 +7%</span></td></tr>
+<tr><td style="white-space:nowrap">이동 속도 감소</td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td><td class="n">-0.8%<br><span class="note">10칸 -8%</span></td><td class="n">-1%<br><span class="note">10칸 -10%</span></td><td class="n">-1.2%<br><span class="note">10칸 -12%</span></td></tr>
+<tr><td style="white-space:nowrap">성수 회복 감소</td><td class="n">-1.5%<br><span class="note">10칸 -15%</span></td><td class="n">-2%<br><span class="note">10칸 -20%</span></td><td class="n">-2.5%<br><span class="note">10칸 -25%</span></td><td class="n">-3%<br><span class="note">10칸 -30%</span></td></tr>
+<tr><td style="white-space:nowrap">치명타 확률 감소</td><td class="n">-0.4%<br><span class="note">10칸 -4%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td><td class="n">-0.7%<br><span class="note">10칸 -7%</span></td></tr>
+<tr><td style="white-space:nowrap">치명타 피해 감소</td><td class="n">-2%<br><span class="note">10칸 -20%</span></td><td class="n">-1.8%<br><span class="note">10칸 -18%</span></td><td class="n">-1.6%<br><span class="note">10칸 -16%</span></td><td class="n">-1.4%<br><span class="note">10칸 -14%</span></td></tr>
+</tbody></table></div>
+<h3>벨트 초기화권</h3>
+<p>30칸을 다 깎은 벨트에 1장을 쓰면 결과가 사라지고 효과 고르기부터 다시 시작합니다. 유저끼리 거래할 수 있습니다.</p>
+<ul>
+<li>별젤리 슬라임을 잡으면 5% 확률로 1장을 얻으며, 높은 보스일수록 잘 나옵니다. 살아 있는 사람마다 확률을 따로 계산합니다.</li>
+<li><a href="#dungeon">보스 경매</a>에도 확률로 나옵니다.</li>
+</ul>
 <h3>팔찌 옵션</h3>
 <p>팔찌를 만들면 아래 옵션 중 3줄이 무작위로 붙습니다.</p>
 <ul>
@@ -595,6 +650,7 @@ footer p{max-width:none}
 <tr><td>인벤토리 보호권</td><td class="n">10%</td><td class="n">10%</td><td class="n">10%</td><td class="n">15%</td></tr>
 <tr><td>하락 방지권</td><td class="n">20%</td><td class="n">25%</td><td class="n">35%</td><td class="n">50% (2)</td></tr>
 <tr><td>파괴 방지권</td><td class="n">5%</td><td class="n">10%</td><td class="n">15%</td><td class="n">25%</td></tr>
+<tr><td>벨트 초기화권</td><td class="n">5%</td><td class="n">8%</td><td class="n">10%</td><td class="n">15%</td></tr>
 </tbody></table></div>
 <p class="note">확률로 나오는 물품이 하나도 없으면 하락 방지권이 대신 나옵니다.</p>
 </section>
@@ -754,7 +810,7 @@ $('lifejobs').innerHTML=life.map(j=>'<div class="box"><h3>'+j[0]+'</h3><ul>'+j[2
 const pots=[['전투','무기·방어구','생명력 흡수 +0.5 ~ 1.5'],['전투','무기·방어구','크리티컬 확률 +1.0 ~ 10.0%'],['전투','무기·방어구','크리티컬 대미지 +1.0 ~ 10.0%'],['전투','무기·방어구','회피 확률 +0.5 ~ 5.0%'],['전투','무기·방어구','내 체력이 10.0 ~ 25.0% 이하일 때 공격력 +3.0 ~ 7.0'],['전투','무기·방어구','크리티컬 시 5 ~ 20초간 크리티컬 대미지 +5.0 ~ 10.0% (최대 5중첩, 크리티컬 확률 옵션 필요)'],['전투','무기','공격력 +0.5 ~ 5.0'],['전투','무기','타격 시 0.1 ~ 3.0% 확률로 체력 10 ~ 30% 이하 대상 즉시 처치 (보스 제외)'],['전투','방어구','최대 체력 +0.5 ~ 3칸'],['전투','방어구','피격 시 1.0 ~ 2.0% 확률로 포화 I 1초'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 닭 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 토끼 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 돼지 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 양 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 소 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 몬스터 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 농작물 수확 시 뼛가루 1 ~ 2개'],['생활','모든 생활 도구','2.0 ~ 5.0% 확률로 경험치 획득 시 경험치 +3 ~ 5'],['생활','곡괭이','광물 채굴 시 제련된 형태로 드랍 (섬세한 손길과 함께 못 씀)'],['생활','곡괭이','채굴 시 상·하 1칸 또는 3×3 범위 동시 채굴 (야생)'],['생활','곡괭이','0.1 ~ 5.0% 확률로 광물 채굴 시 1 ~ 3등급 광물 드랍 (섬세한 손길과 함께 못 씀)'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 작물 1 ~ 3개 추가'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 씨앗 1 ~ 3개 추가'],['생활','삽','모래를 채굴하면 유리로 드랍'],['생활','도끼','원목 위로 3 ~ 5칸까지 동시 채굴 (야생)'],['생활','낚싯대','입질 시간 -5 ~ 20%'],['생활','낚싯대','2.0 ~ 5.0% 확률로 물고기 1 ~ 2마리 추가'],['생활','낚싯대','낚시 보물상자 확률 +5 ~ 20%']];
 $('pots-c').innerHTML=pots.filter(r=>r[0]==='전투').map(r=>row(r.slice(1))).join('');$('pots-l').innerHTML=pots.filter(r=>r[0]!=='전투').map(r=>row(r.slice(1))).join('');
 const BOSS=[
-['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','9,000G · 강화석 조각 25~35개 · 별젤리 조각 3개 · 직업 코인 랜덤 상자 30% · 팔찌 효과 변환권 10%']]],
+['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','9,000G · 강화석 조각 25~35개 · 별젤리 조각 3개 · 직업 코인 랜덤 상자 30% · 팔찌 효과 변환권 10% · 벨트 초기화권 5%']]],
 ['ruinfist','루인 피스트','오래전 성채의 문을 지키던 수문장 골렘. 마지막 명령을 잊지 못해 무너진 성벽을 홀로 지키고 있습니다.',[['입장권','버려진 성채 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','20,000G · 강화석 조각 40~55개 · 루인의 주먹돌 3개 · 직업 코인 랜덤 상자 40%'],['상태','업데이트 예정']]],
 ['redstone_golem','용광로 사령관','제련소의 불을 책임지던 용광로의 지휘관. 지금도 망치를 든 채 꺼져 가는 불씨 곁을 떠나지 않습니다.',[['입장권','낡은 제련소 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','40,000G · 강화석 12~16개 · 꺼지지 않는 불씨 3개 · 직업 코인 랜덤 상자 50%'],['상태','업데이트 예정']]],
 ['deep_creature','심연의 괴수','공허의 가장 깊은 곳에서 잠들어 있던 존재. 작은 발소리에도 깨어나 모든 것을 삼킨다고 전해집니다.',[['입장권','공허 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','80,000G · 강화석 20~30개 · 심연의 눈물 3개 · 직업 코인 랜덤 상자 60%'],['상태','업데이트 예정']]]];
@@ -773,7 +829,7 @@ const pets=[['포브레',3,'[공격] 15칸 이내 몬스터에게 화살(1 공�
 $('petlist').innerHTML=pets.map(p=>row([p[0],p[2],[p[1]?p[1]+'초':'없음']])).join('');
 const mt=[['일반',65,120,.7,'백마, 흑마, 갈색마'],['고급',29,150,.75,'유니콘, 티라노사우루스, 구미호'],['희귀',5,200,.85,'가시덤불 짐승, 자수정 동굴거미, 이끼 멧돼지'],['전설',1,250,1,'꽃사슴, 슬라임, 그리핀']];
 $('mounts').innerHTML=mt.map(m=>row([m[0],[m[1]+'%'],[m[2]+'%'],[m[3]],m[4]])).join('');
-$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','바로 광장으로 이동 (3시간마다 한 번)'],['/골드','내 골드 잔액'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/장신구','부적과 장신구 제작, 업그레이드'],['/옵션변환','팔찌 옵션 변환 창 바로 열기'],['/능력치','내 능력치 창 열기'],['/출석','출석판 열기 (2027년 1월 1일부터)'],['/쓰레기통','필요 없는 아이템 버리기'],['/골드랭킹','골드 랭킹 보기'],['/튜토리얼','튜토리얼 다시 하기 (광장에서만)'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
+$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','바로 광장으로 이동 (3시간마다 한 번)'],['/골드','내 골드 잔액'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/장신구','부적과 장신구 제작, 업그레이드, 벨트 깎기'],['/옵션변환','팔찌 옵션 변환 창 바로 열기'],['/능력치','내 능력치 창 열기'],['/출석','출석판 열기 (2027년 1월 1일부터)'],['/쓰레기통','필요 없는 아이템 버리기'],['/골드랭킹','골드 랭킹 보기'],['/튜토리얼','튜토리얼 다시 하기 (광장에서만)'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
 
 const secs=[...document.querySelectorAll('main section')];
 $('nav').innerHTML=secs.map(s=>'<a href="#'+s.id+'">'+s.dataset.t+'</a>').join('');
