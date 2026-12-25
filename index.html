@@ -218,15 +218,19 @@ footer p{max-width:none}
 <div class="box"><h3>전사</h3><p>검을 들고 맨 앞에서 싸우는 근접 직업입니다. 보호막과 방패로 아군을 지키는 방어형과, 묵직한 한 방으로 적을 몰아붙이는 브루저형 스킬 중 선택하여 사용할 수 있습니다.</p></div>
 <div class="box"><h3>궁수</h3><p>활을 쓰는 원거리 직업입니다. 먼 곳의 적을 노리는 저격과, 가까이에서 빠르게 쏟아붓는 연사를 오가며 구르기와 도약으로 거리를 조절합니다.</p></div>
 <div class="box"><h3>메이지</h3><p>넓은 범위를 한꺼번에 쓸어 내는 광역 직업입니다. 바라보는 지점에 캐스팅하여 마법을 사용하고, 점멸과 마력 장막으로 위험을 피합니다.</p></div>
-<div class="box"><h3>드루이드</h3><p>적을 약하게 만들고 오래 괴롭히는 디버프·지속피해 직업입니다. 가시씨앗과 포자로 피해를 쌓고, 덩굴로 적을 묶어 파티를 돕습니다.</p></div>
+<div class="box"><h3>봉술사</h3><p>늘어나는 봉과 분신으로 싸우는 근접 직업입니다. 멀리까지 닿는 여의봉 스킬과, 함께 공격하는 분신 스킬을 골라 사용하고, 구름을 타고 빠르게 이동합니다.</p></div>
 </div>
 <p>전투 직업은 도감 100종 달성 시 선택할 수 있습니다. 어떤 직업이든 스킬은 검을 들고 있어야 쓸 수 있습니다.</p>
-<div class="tw"><table><thead><tr><th>차수</th><th class="n">필요한 누적 경험치</th><th class="n">스킬 피해</th></tr></thead><tbody>
-<tr><td>1차</td><td class="n">0</td><td class="n">1배</td></tr>
-<tr><td>2차</td><td class="n">20,000</td><td class="n">1.2배</td></tr>
-<tr><td>3차</td><td class="n">100,000</td><td class="n">1.5배</td></tr>
-<tr><td>4차</td><td class="n">300,000</td><td class="n">2배</td></tr>
+<div class="tw"><table><thead><tr><th>차수</th><th class="n">필요한 누적 경험치</th><th class="n">전직 비용</th><th class="n">스킬 피해</th></tr></thead><tbody>
+<tr><td>1차</td><td class="n">0</td><td class="n">-</td><td class="n">1배</td></tr>
+<tr><td>2차</td><td class="n">20,000</td><td class="n">10,000G</td><td class="n">1.2배</td></tr>
+<tr><td>3차</td><td class="n">100,000</td><td class="n">50,000G</td><td class="n">1.5배</td></tr>
+<tr><td>4차</td><td class="n">300,000</td><td class="n">150,000G</td><td class="n">2배</td></tr>
 </tbody></table></div>
+<ul>
+<li>경험치가 차도 자동으로 전직되지 않습니다. 광장에서 전투 스킬 창의 '전직하기'를 두 번 눌러 골드를 내면 전직합니다.</li>
+<li>전투 경험치는 던전 몬스터와 보스를 잡으면 얻습니다. 별젤리 슬라임은 한 사람당 2,500을 주며, 쓰러진 채로 깨면 절반만 받습니다.</li>
+</ul>
 </section>
 
 <section id="enhance" data-t="강화">
@@ -328,7 +332,7 @@ footer p{max-width:none}
 </ul></div>
 </div>
 <h3>잠재옵션과 보주</h3>
-<p>보주 상인에게 보주를 사서 장비를 클릭하면 잠재옵션 1개가 무작위로 새로 정해집니다. 전투 보주(100,000G)는 무기·방어구에, 생활 보주(10,000G)는 곡괭이·도끼·괭이·삽·낚싯대에 사용합니다.</p>
+<p>보주 상인에게 보주를 사서 장비를 클릭하면 잠재옵션 1개가 무작위로 새로 정해집니다. 전투 보주(100,000G)는 무기·방어구와 <a href="#accessory">장신구</a>에, 생활 보주(10,000G)는 곡괭이·도끼·괭이·삽·낚싯대에 사용합니다.</p>
 <h3>전투 보주 옵션</h3>
 <div class="tw"><table class="stack"><thead><tr><th>장비</th><th>옵션</th></tr></thead><tbody id="pots-c"></tbody></table></div>
 <h3>생활 보주 옵션</h3>
@@ -344,23 +348,68 @@ footer p{max-width:none}
 </ul>
 <h3>부적 능력치</h3>
 <div class="tw"><table><thead><tr><th>부위</th><th>1단계</th><th>2단계</th><th>3단계</th><th>4단계</th></tr></thead><tbody>
-<tr><td style="white-space:nowrap">부적</td><td>공격력 +1<br>최대 체력 +4</td><td>공격력 +2<br>최대 체력 +8</td><td>공격력 +3<br>최대 체력 +14</td><td>공격력 +5<br>최대 체력 +20</td></tr>
+<tr><td style="white-space:nowrap">부적</td><td>공격력 +1<br>최대 체력 +10<br>받는 피해 -2%</td><td>공격력 +1<br>최대 체력 +20<br>받는 피해 -3%</td><td>공격력 +2<br>최대 체력 +30<br>받는 피해 -4%</td><td>공격력 +3<br>최대 체력 +40<br>받는 피해 -5%</td></tr>
 </tbody></table></div>
 <h3>장신구 능력치</h3>
 <div class="tw"><table><thead><tr><th>부위</th><th>희귀</th><th>영웅</th><th>전설</th><th>신화</th></tr></thead><tbody>
 <tr><td style="white-space:nowrap">목걸이</td><td>공격력 +6%</td><td>공격력 +10%</td><td>공격력 +14%</td><td>공격력 +20%</td></tr>
 <tr><td style="white-space:nowrap">반지</td><td>치명타 확률 +5%</td><td>치명타 확률 +9%</td><td>치명타 확률 +13%</td><td>치명타 확률 +20%</td></tr>
 <tr><td style="white-space:nowrap">귀걸이</td><td>치명타 피해 +10%</td><td>치명타 피해 +18%</td><td>치명타 피해 +26%</td><td>치명타 피해 +40%</td></tr>
-<tr><td style="white-space:nowrap">벨트</td><td>최대 체력 +12<br>받는 피해 -3%</td><td>최대 체력 +22<br>받는 피해 -5%</td><td>최대 체력 +32<br>받는 피해 -7%</td><td>최대 체력 +50<br>받는 피해 -10%</td></tr>
+<tr><td>벨트</td><td colspan="4">직접 골라 세공한 효과 (아래 벨트 세공 참고)</td></tr>
 <tr><td>팔찌</td><td colspan="4">무작위 옵션 3줄</td></tr>
 </tbody></table></div>
 <h3>부적 제작 재료</h3>
 <div class="tw"><table><thead><tr><th>단계</th><th>이름</th><th>재료</th><th class="n">골드</th></tr></thead><tbody>
-<tr><td style="white-space:nowrap">1단계</td><td style="white-space:nowrap">별빛 부적</td><td style="min-width:13em">밀 32, 아무 통나무 64, 철 주괴 16, 썩은 살점 16</td><td class="n">5,000G</td></tr>
-<tr><td style="white-space:nowrap">2단계</td><td style="white-space:nowrap">성채의 부적</td><td style="min-width:13em">당근 64, 석탄 64, 아무 물고기 16, 뼈 32</td><td class="n">15,000G</td></tr>
-<tr><td style="white-space:nowrap">3단계</td><td style="white-space:nowrap">불씨의 부적</td><td style="min-width:13em">호박 64, 금 주괴 32, 아무 물고기 32, 실 32</td><td class="n">40,000G</td></tr>
-<tr><td style="white-space:nowrap">4단계</td><td style="white-space:nowrap">심연의 부적</td><td style="min-width:13em">사탕수수 64, 다이아몬드 16, 아무 물고기 64, 화약 16</td><td class="n">80,000G</td></tr>
+<tr><td style="white-space:nowrap">1단계</td><td style="white-space:nowrap">별빛 부적</td><td style="min-width:13em">밀 32, 아무 원목 64, 다이아몬드 5, 썩은 살점 16</td><td class="n">5,000G</td></tr>
+<tr><td style="white-space:nowrap">2단계</td><td style="white-space:nowrap">성채의 부적</td><td style="min-width:13em">당근 64, 석탄 64, 흑요석 16, 뼈 32</td><td class="n">15,000G</td></tr>
+<tr><td style="white-space:nowrap">3단계</td><td style="white-space:nowrap">불씨의 부적</td><td style="min-width:13em">호박 64, 금 주괴 32, 블레이즈 막대 16, 실 32</td><td class="n">40,000G</td></tr>
+<tr><td style="white-space:nowrap">4단계</td><td style="white-space:nowrap">심연의 부적</td><td style="min-width:13em">사탕수수 64, 다이아몬드 16, 네더라이트 파편 4, 화약 16</td><td class="n">80,000G</td></tr>
 </tbody></table></div>
+<h3>부적 문양</h3>
+<p>부적에는 문양을 새겨 능력치를 더할 수 있습니다. 문양 조각을 쓰면 문양 5종 중 하나를 무작위로 1장 얻고, 장수가 모이면 문양 레벨이 오릅니다.</p>
+<ul>
+<li>장신구 창에서 부적을 우클릭하면 문양 창이 열립니다. 문양을 눌러 새기거나 빼며, 언제든 무료로 바꿀 수 있습니다.</li>
+<li>문양 조각은 문양 창의 '조각 사용'을 누르거나 손에 들고 우클릭해서 씁니다. 거래할 수 없습니다.</li>
+<li>이미 최대 레벨인 문양은 나오지 않습니다. 레벨이 내려가는 일도 없습니다.</li>
+<li>부적 단계가 오르면 새길 수 있는 칸과 적용되는 최대 레벨이 늘어납니다. 최대 레벨보다 높게 올린 문양은 부적 단계를 올리면 적용됩니다.</li>
+</ul>
+<div class="tw"><table><thead><tr><th>부적</th><th class="n">새길 수 있는 문양</th><th class="n">적용되는 최대 레벨</th></tr></thead><tbody>
+<tr><td>1단계</td><td class="n">1개</td><td class="n">3레벨</td></tr>
+<tr><td>2단계</td><td class="n">2개</td><td class="n">5레벨</td></tr>
+<tr><td>3단계</td><td class="n">3개</td><td class="n">7레벨</td></tr>
+<tr><td>4단계</td><td class="n">4개</td><td class="n">10레벨</td></tr>
+</tbody></table></div>
+<h3>문양 효과</h3>
+<div class="tw"><table><thead><tr><th>문양</th><th>효과</th><th class="n">1레벨마다</th><th class="n">3레벨</th><th class="n">5레벨</th><th class="n">7레벨</th><th class="n">10레벨</th></tr></thead><tbody>
+<tr><td><span style="white-space:nowrap">맹공</span></td><td><span style="display:inline-block;min-width:8em">공격력</span></td><td class="n">+0.5%</td><td class="n">+1.5%</td><td class="n">+2.5%</td><td class="n">+3.5%</td><td class="n">+5%</td></tr>
+<tr><td><span style="white-space:nowrap">강골</span></td><td><span style="display:inline-block;min-width:8em">최대 체력</span></td><td class="n">+3</td><td class="n">+9</td><td class="n">+15</td><td class="n">+21</td><td class="n">+30</td></tr>
+<tr><td><span style="white-space:nowrap">수호</span></td><td><span style="display:inline-block;min-width:8em">받는 피해</span></td><td class="n">-0.5%</td><td class="n">-1.5%</td><td class="n">-2.5%</td><td class="n">-3.5%</td><td class="n">-5%</td></tr>
+<tr><td><span style="white-space:nowrap">신속</span></td><td><span style="display:inline-block;min-width:8em">이동 속도</span></td><td class="n">+1%</td><td class="n">+3%</td><td class="n">+5%</td><td class="n">+7%</td><td class="n">+10%</td></tr>
+<tr><td><span style="white-space:nowrap">결계</span></td><td><span style="display:inline-block;min-width:8em">피해를 받으면 8초 동안 최대 체력에 비례한 보호막 (30초마다 한 번)</span></td><td class="n">1%</td><td class="n">3%</td><td class="n">5%</td><td class="n">7%</td><td class="n">10%</td></tr>
+</tbody></table></div>
+<h3>문양 레벨에 필요한 장수</h3>
+<div class="tw"><table><thead><tr><th>레벨</th><th class="n">필요한 장수</th><th class="n">처음부터 합계</th></tr></thead><tbody>
+<tr><td>1레벨</td><td class="n">1장</td><td class="n">1장</td></tr>
+<tr><td>2레벨</td><td class="n">1장</td><td class="n">2장</td></tr>
+<tr><td>3레벨</td><td class="n">2장</td><td class="n">4장</td></tr>
+<tr><td>4레벨</td><td class="n">3장</td><td class="n">7장</td></tr>
+<tr><td>5레벨</td><td class="n">3장</td><td class="n">10장</td></tr>
+<tr><td>6레벨</td><td class="n">4장</td><td class="n">14장</td></tr>
+<tr><td>7레벨</td><td class="n">5장</td><td class="n">19장</td></tr>
+<tr><td>8레벨</td><td class="n">6장</td><td class="n">25장</td></tr>
+<tr><td>9레벨</td><td class="n">7장</td><td class="n">32장</td></tr>
+<tr><td>10레벨</td><td class="n">8장</td><td class="n">40장</td></tr>
+</tbody></table></div>
+<h3>문양 조각 얻는 곳</h3>
+<p>부적을 만든 뒤부터 아래 활동에서 확률로 나옵니다. 하루에 12개까지 얻으며, 매일 자정(한국 시간)에 초기화됩니다.</p>
+<div class="tw"><table><thead><tr><th>활동</th><th class="n">확률</th></tr></thead><tbody>
+<tr><td>다 자란 작물 수확</td><td class="n">0.45%</td></tr>
+<tr><td>광물 캐기</td><td class="n">2%</td></tr>
+<tr><td>낚시 성공</td><td class="n">2%</td></tr>
+<tr><td>원목 캐기</td><td class="n">0.4%</td></tr>
+<tr><td>던전 몬스터 처치</td><td class="n">1%</td></tr>
+</tbody></table></div>
+<p class="note">직접 설치한 광물, 원목, 수박, 호박에서는 나오지 않습니다.</p>
 <h3>장신구 제작 재료</h3>
 <p>희귀는 새로 만들 때, 영웅부터는 바로 아래 등급에서 업그레이드할 때 드는 재료입니다.</p>
 <div class="tw"><table><thead><tr><th>등급</th><th>이름</th><th>재료</th><th class="n">골드</th></tr></thead><tbody>
@@ -398,9 +447,9 @@ footer p{max-width:none}
 </tbody></table></div>
 <p class="note">보스전에서 탈락해 관전 중이면 보스 재료를 받지 못합니다. 강화석 얻는 곳은 <a href="#enhance">강화</a>를 참고하시기 바랍니다.</p>
 <h3>남는 보스 재료 교환</h3>
-<p>장신구 창의 '재료 교환'에서 남는 보스 재료를 강화석으로 바꿉니다.</p>
+<p>재료 교환 상인에게서 남는 보스 재료를 강화석으로 바꿉니다. 한 번이라도 얻은 보스 재료만 창에 나옵니다.</p>
 <ul>
-<li>클릭하면 1개, Shift + 클릭하면 모두 바꿉니다.</li>
+<li>클릭하면 1개, Shift + 클릭하면 모두 바꿉니다. 확인 문구가 나오면 한 번 더 누릅니다.</li>
 <li>아직 만들지 않은 장신구에 필요한 개수는 남겨 둡니다.</li>
 </ul>
 <div class="tw"><table><thead><tr><th>보스 재료</th><th>1개를 바꾸면</th></tr></thead><tbody>
@@ -408,12 +457,98 @@ footer p{max-width:none}
 <tr><td>루인의 주먹돌</td><td>강화석 조각 5개</td></tr>
 <tr><td>꺼지지 않는 불씨</td><td>강화석 1개</td></tr>
 <tr><td>심연의 눈물</td><td>강화석 2개</td></tr>
-<tr><td>가라앉은 왕관 조각</td><td>강화석 3개</td></tr>
-<tr><td>멈춘 시간의 톱니</td><td>강화석 4개</td></tr>
-<tr><td>공명하는 칼날 조각</td><td>강화석 6개</td></tr>
-<tr><td>천의 목소리 비늘</td><td>강화석 8개</td></tr>
 </tbody></table></div>
-<p class="note">가라앉은 왕관 조각부터 천의 목소리 비늘까지는 5~8번째 보스에게서 차례로 얻으며, 처치할 때 1인당 3개입니다.</p>
+<h3>장신구 보주</h3>
+<p>반지, 목걸이, 귀걸이에는 전투 보주로 옵션 1줄을 붙일 수 있습니다. 장신구 창에서 만든 장신구를 우클릭하면 가지고 있는 전투 보주 1개를 쓰고 옵션이 정해집니다.</p>
+<ul>
+<li>아래 5개 옵션이 같은 확률로 나오고, 수치도 무작위입니다. 장신구 등급은 수치에 영향을 주지 않습니다.</li>
+<li>다시 우클릭하면 전투 보주 1개를 더 쓰고 새 옵션으로 바뀝니다. 전 옵션은 사라집니다.</li>
+<li>장신구를 업그레이드해도 옵션은 남습니다.</li>
+<li>부적, 벨트, 팔찌에는 쓸 수 없습니다.</li>
+</ul>
+<div class="tw"><table><thead><tr><th>옵션</th></tr></thead><tbody>
+<tr><td>크리티컬 확률 +1.0 ~ 10.0%</td></tr>
+<tr><td>크리티컬 대미지 +1.0 ~ 10.0%</td></tr>
+<tr><td>크리티컬 시 5 ~ 20초간 크리티컬 대미지 +5.0 ~ 10.0% (최대 5중첩, 크리티컬 확률 옵션 필요)</td></tr>
+<tr><td>내 체력이 10.0 ~ 25.0% 이하일 때 공격력 +3.0 ~ 7.0</td></tr>
+<tr><td>최대 체력 +0.5 ~ 3칸</td></tr>
+</tbody></table></div>
+<p class="note">크리티컬 시 크리티컬 대미지가 오르는 옵션은 장비와 장신구에 여러 줄 있어도 가장 좋은 한 줄만 적용됩니다. 전투 보주 얻는 곳은 <a href="#enhance">강화</a>를 참고하시기 바랍니다.</p>
+<h3>벨트 세공</h3>
+<p>벨트는 정해진 능력치 대신, 효과를 직접 골라 세공해서 능력치를 얻습니다. 벨트를 만들면 세공 창이 열리고, 나중에는 장신구 창에서 벨트를 눌러 '벨트 세공'으로 엽니다.</p>
+<ul>
+<li>올릴 효과 2개와 내릴 효과 1개를 고릅니다. 같은 능력치를 올리면서 내릴 수는 없고, 세공을 시작한 뒤 효과를 바꾸려면 초기화해야 합니다.</li>
+<li>효과마다 10칸씩 모두 30칸을 세공합니다. 어느 효과부터 세공할지는 한 칸마다 고를 수 있습니다.</li>
+<li>성공 확률은 75%에서 시작합니다. 성공하면 10%p 내려가고 실패하면 10%p 올라가며, 25~75% 사이에서 움직입니다. 이 확률은 세 효과가 함께 씁니다.</li>
+<li>성공한 칸이 많을수록 효과가 커집니다. 내릴 효과는 실패해야 이득입니다.</li>
+<li>30칸을 모두 세공해야 효과가 적용됩니다.</li>
+<li>벨트를 업그레이드해도 세공 결과는 그대로이고, 수치만 새 등급에 맞춰 바뀝니다.</li>
+<li>세공이 생기기 전에 만든 벨트는 등급은 그대로이고 세공하지 않은 상태가 됩니다.</li>
+</ul>
+<h3>벨트 세공 비용</h3>
+<p>1칸을 세공할 때마다 골드가 들며, 실패해도 돌려받지 못합니다.</p>
+<div class="tw"><table><thead><tr><th>벨트 등급</th><th class="n">1칸</th><th class="n">30칸 모두</th></tr></thead><tbody>
+<tr><td>희귀</td><td class="n">500G</td><td class="n">15,000G</td></tr>
+<tr><td>영웅</td><td class="n">1,200G</td><td class="n">36,000G</td></tr>
+<tr><td>전설</td><td class="n">2,500G</td><td class="n">75,000G</td></tr>
+<tr><td>신화</td><td class="n">5,000G</td><td class="n">150,000G</td></tr>
+</tbody></table></div>
+<h3>벨트 칸 보너스</h3>
+<p>올릴 효과는 5칸 이상 성공하면 보너스 칸이 더해집니다. 내릴 효과에는 보너스가 없습니다.</p>
+<div class="tw"><table><thead><tr><th>성공한 칸</th><th>보너스</th><th>적용되는 수치</th></tr></thead><tbody>
+<tr><td>5칸</td><td>+1칸</td><td>6칸만큼</td></tr>
+<tr><td>6칸</td><td>+1칸</td><td>7칸만큼</td></tr>
+<tr><td>7칸</td><td>+2칸</td><td>9칸만큼</td></tr>
+<tr><td>8칸</td><td>+2칸</td><td>10칸만큼</td></tr>
+<tr><td>9칸</td><td>+3칸</td><td>12칸만큼</td></tr>
+<tr><td>10칸</td><td>+5칸</td><td>15칸만큼</td></tr>
+</tbody></table></div>
+<h3>벨트 올릴 효과</h3>
+<p>위 수치는 1칸 성공할 때, 아래 수치는 10칸을 모두 성공해 보너스까지 받았을 때입니다. 휴대폰에서는 표를 옆으로 밀면 나머지 등급이 보입니다.</p>
+<div class="tw"><table><thead><tr><th>효과</th><th class="n">희귀</th><th class="n">영웅</th><th class="n">전설</th><th class="n">신화</th></tr></thead><tbody>
+<tr><td style="min-width:7.5em;word-break:keep-all">공격력 증가</td><td class="n">+0.4%<br><span class="note">10칸 +6%</span></td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">치명타 확률 증가</td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">치명타 피해 증가</td><td class="n">+1.8%<br><span class="note">10칸 +27%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+2.4%<br><span class="note">10칸 +36%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">보스 피해 증가</td><td class="n">+0.4%<br><span class="note">10칸 +6%</span></td><td class="n">+0.6%<br><span class="note">10칸 +9%</span></td><td class="n">+0.7%<br><span class="note">10칸 +10.5%</span></td><td class="n">+0.9%<br><span class="note">10칸 +13.5%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">쿨타임 감소</td><td class="n">-0.6%<br><span class="note">10칸 -9%</span></td><td class="n">-0.9%<br><span class="note">10칸 -13.5%</span></td><td class="n">-1.1%<br><span class="note">10칸 -16.5%</span></td><td class="n">-1.3%<br><span class="note">10칸 -19.5%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">몬스터 피해 증가</td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">스킬 피해 증가<br><span class="note">궁극기를 제외한 스킬 피해</span></td><td class="n">+0.7%<br><span class="note">10칸 +10.5%</span></td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.1%<br><span class="note">10칸 +16.5%</span></td><td class="n">+1.4%<br><span class="note">10칸 +21%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">일반 공격 피해 증가</td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+4.2%<br><span class="note">10칸 +63%</span></td><td class="n">+6%<br><span class="note">10칸 +90%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">궁극기 피해 증가</td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td><td class="n">+2.9%<br><span class="note">10칸 +43.5%</span></td><td class="n">+3.6%<br><span class="note">10칸 +54%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">체력 60% 이상 시 피해 증가</td><td class="n">+0.5%<br><span class="note">10칸 +7.5%</span></td><td class="n">+0.7%<br><span class="note">10칸 +10.5%</span></td><td class="n">+0.9%<br><span class="note">10칸 +13.5%</span></td><td class="n">+1.1%<br><span class="note">10칸 +16.5%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">체력 60% 미만 시 피해 증가</td><td class="n">+1%<br><span class="note">10칸 +15%</span></td><td class="n">+1.4%<br><span class="note">10칸 +21%</span></td><td class="n">+1.8%<br><span class="note">10칸 +27%</span></td><td class="n">+2.2%<br><span class="note">10칸 +33%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">성수 회복 증가</td><td class="n">+2%<br><span class="note">10칸 +30%</span></td><td class="n">+3%<br><span class="note">10칸 +45%</span></td><td class="n">+4%<br><span class="note">10칸 +60%</span></td><td class="n">+5%<br><span class="note">10칸 +75%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">성수 쿨타임 감소</td><td class="n">-0.2초<br><span class="note">10칸 -3초</span></td><td class="n">-0.3초<br><span class="note">10칸 -4.5초</span></td><td class="n">-0.4초<br><span class="note">10칸 -6초</span></td><td class="n">-0.5초<br><span class="note">10칸 -7.5초</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">이동 속도 증가</td><td class="n">+0.8%<br><span class="note">10칸 +12%</span></td><td class="n">+1.2%<br><span class="note">10칸 +18%</span></td><td class="n">+1.6%<br><span class="note">10칸 +24%</span></td><td class="n">+2%<br><span class="note">10칸 +30%</span></td></tr>
+</tbody></table></div>
+<h3>벨트 내릴 효과</h3>
+<p>위 수치는 1칸 성공할 때, 아래 수치는 10칸을 모두 성공했을 때입니다.</p>
+<div class="tw"><table><thead><tr><th>효과</th><th class="n">희귀</th><th class="n">영웅</th><th class="n">전설</th><th class="n">신화</th></tr></thead><tbody>
+<tr><td style="min-width:7.5em;word-break:keep-all">공격력 감소</td><td class="n">-0.3%<br><span class="note">10칸 -3%</span></td><td class="n">-0.4%<br><span class="note">10칸 -4%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">체력 감소</td><td class="n">-0.6<br><span class="note">10칸 -6</span></td><td class="n">-0.8<br><span class="note">10칸 -8</span></td><td class="n">-1.2<br><span class="note">10칸 -12</span></td><td class="n">-1.6<br><span class="note">10칸 -16</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">받는 피해 증가</td><td class="n">+1.2%<br><span class="note">10칸 +12%</span></td><td class="n">+1.3%<br><span class="note">10칸 +13%</span></td><td class="n">+1.4%<br><span class="note">10칸 +14%</span></td><td class="n">+1.5%<br><span class="note">10칸 +15%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">쿨타임 증가</td><td class="n">+0.5%<br><span class="note">10칸 +5%</span></td><td class="n">+0.6%<br><span class="note">10칸 +6%</span></td><td class="n">+0.8%<br><span class="note">10칸 +8%</span></td><td class="n">+0.9%<br><span class="note">10칸 +9%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">이동 속도 감소</td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td><td class="n">-0.8%<br><span class="note">10칸 -8%</span></td><td class="n">-1%<br><span class="note">10칸 -10%</span></td><td class="n">-1.2%<br><span class="note">10칸 -12%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">성수 회복 감소</td><td class="n">-1.5%<br><span class="note">10칸 -15%</span></td><td class="n">-2%<br><span class="note">10칸 -20%</span></td><td class="n">-2.5%<br><span class="note">10칸 -25%</span></td><td class="n">-3%<br><span class="note">10칸 -30%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">치명타 확률 감소</td><td class="n">-0.4%<br><span class="note">10칸 -4%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td><td class="n">-0.6%<br><span class="note">10칸 -6%</span></td><td class="n">-0.7%<br><span class="note">10칸 -7%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">치명타 피해 감소</td><td class="n">-2%<br><span class="note">10칸 -20%</span></td><td class="n">-1.8%<br><span class="note">10칸 -18%</span></td><td class="n">-1.6%<br><span class="note">10칸 -16%</span></td><td class="n">-1.4%<br><span class="note">10칸 -14%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">보스 피해 감소</td><td class="n">-0.3%<br><span class="note">10칸 -3%</span></td><td class="n">-0.35%<br><span class="note">10칸 -3.5%</span></td><td class="n">-0.45%<br><span class="note">10칸 -4.5%</span></td><td class="n">-0.5%<br><span class="note">10칸 -5%</span></td></tr>
+<tr><td style="min-width:7.5em;word-break:keep-all">성수 쿨타임 증가</td><td class="n">+0.2초<br><span class="note">10칸 +2초</span></td><td class="n">+0.3초<br><span class="note">10칸 +3초</span></td><td class="n">+0.4초<br><span class="note">10칸 +4초</span></td><td class="n">+0.5초<br><span class="note">10칸 +5초</span></td></tr>
+</tbody></table></div>
+<p class="note">벨트의 쿨타임 감소와 팔찌의 가속은 합쳐서 최대 40%까지만 적용됩니다. 게임 화면의 수치는 소수 첫째 자리까지 반올림해 보일 수 있습니다.</p>
+<h3>벨트 초기화</h3>
+<p>초기화하면 세공 결과가 사라지고 효과 고르기부터 다시 시작합니다. 세공하는 도중에도, 모두 세공한 뒤에도 할 수 있습니다. 그동안 쓴 골드는 돌려받지 못합니다.</p>
+<p>벨트 초기화권 1장을 쓰거나, 초기화권이 없으면 벨트 등급에 따라 골드를 냅니다. 초기화권이 있으면 초기화권을 먼저 씁니다.</p>
+<div class="tw"><table><thead><tr><th>벨트 등급</th><th class="n">초기화 골드</th></tr></thead><tbody>
+<tr><td>희귀</td><td class="n">15,000G</td></tr>
+<tr><td>영웅</td><td class="n">36,000G</td></tr>
+<tr><td>전설</td><td class="n">75,000G</td></tr>
+<tr><td>신화</td><td class="n">150,000G</td></tr>
+</tbody></table></div>
+<ul>
+<li>별젤리 슬라임을 잡으면 10% 확률로 벨트 초기화권 1장을 얻으며, 높은 보스일수록 잘 나옵니다. 살아 있는 사람마다 확률을 따로 계산합니다.</li>
+<li><a href="#dungeon">보스 경매</a>에도 확률로 나오며, 유저끼리 거래할 수 있습니다.</li>
+</ul>
 <h3>팔찌 옵션</h3>
 <p>팔찌를 만들면 아래 옵션 중 3줄이 무작위로 붙습니다.</p>
 <ul>
@@ -421,55 +556,85 @@ footer p{max-width:none}
 <li><b>(공격)</b> 옵션은 한 팔찌에 최대 1줄만 나옵니다. <b>(기타)</b> 옵션도 최대 1줄입니다.</li>
 <li><b>(전투)</b>와 <b>(생활)</b> 옵션은 서로 다른 옵션이면 여러 줄이 함께 나올 수 있습니다.</li>
 <li>옵션 수치도 무작위이고, 팔찌 등급이 높을수록 더 높은 수치가 나올 수 있습니다.</li>
-<li>팔찌를 업그레이드하면 옵션 종류는 그대로이고, 수치는 새 등급의 범위에 맞춰 함께 오릅니다.</li>
+<li>팔찌를 업그레이드하면 옵션 종류는 그대로이고, 수치는 새 등급의 범위에 맞춰 조정됩니다.</li>
 </ul>
 <h3>옵션 다시 뽑기</h3>
-<p>팔찌 창의 '옵션 바꾸기'를 누르면 원래 옵션과 새 옵션을 비교하는 창이 열립니다. 강화석을 내고 뽑은 뒤 둘 중 하나를 고릅니다.</p>
+<p>장신구 창에서 팔찌를 눌러 '옵션 변환'을 누르거나 <code>/옵션변환</code>을 입력하면 원래 옵션과 새 옵션을 비교하는 창이 열립니다. 강화석과 골드를 내거나 팔찌 효과 변환권을 내고 뽑은 뒤 둘 중 하나를 고릅니다.</p>
 <ul>
 <li>왼쪽의 원래 옵션을 누르면 그 줄이 잠겨 그대로 유지됩니다. 2줄까지 잠글 수 있습니다.</li>
 <li>새 옵션이 마음에 들지 않으면 '한 번 더'를 눌러 바로 다시 뽑습니다. 새 옵션은 사라지고 비용이 다시 들며, 원래 옵션은 남아 있습니다.</li>
 <li>'한 번 더'를 누르기 전에 잠근 줄을 바꿀 수 있습니다.</li>
 </ul>
-<div class="tw"><table><thead><tr><th>잠근 줄</th><th>새로 뽑는 줄</th><th class="n">비용</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>잠근 줄</th><th>새로 뽑는 줄</th><th class="n">강화석</th></tr></thead><tbody>
 <tr><td>없음</td><td>3줄</td><td class="n">강화석 10개</td></tr>
-<tr><td>1줄</td><td>2줄</td><td class="n">강화석 15개</td></tr>
-<tr><td>2줄</td><td>1줄</td><td class="n">강화석 20개</td></tr>
+<tr><td>1줄</td><td>2줄</td><td class="n">강화석 20개</td></tr>
+<tr><td>2줄</td><td>1줄</td><td class="n">강화석 30개</td></tr>
 </tbody></table></div>
+<p>강화석과 함께 팔찌 등급에 따라 골드가 듭니다. 골드는 잠근 줄 수와 상관없이 같습니다.</p>
+<div class="tw"><table><thead><tr><th>팔찌 등급</th><th class="n">골드</th></tr></thead><tbody>
+<tr><td>희귀</td><td class="n">1,000G</td></tr>
+<tr><td>영웅</td><td class="n">2,500G</td></tr>
+<tr><td>전설</td><td class="n">5,000G</td></tr>
+<tr><td>신화</td><td class="n">10,000G</td></tr>
+</tbody></table></div>
+<h3>팔찌 효과 변환권</h3>
+<p>보스를 잡으면 확률로 1장을 얻습니다. 옵션을 다시 뽑을 때 강화석과 골드 대신 쓰는 아이템이며, 유저끼리 거래할 수 있습니다.</p>
+<ul>
+<li>잠근 줄 수와 상관없이 한 번에 1장만 쓰며, 강화석과 골드는 들지 않습니다.</li>
+<li>변환권이 있으면 강화석과 골드보다 먼저 쓰입니다.</li>
+<li>별젤리 슬라임은 10% 확률로 주며, 높은 보스일수록 잘 나옵니다.</li>
+<li>보스를 잡았을 때 살아 있는 사람마다 확률을 따로 계산합니다.</li>
+</ul>
 <h3>팔찌 옵션 목록</h3>
-<p>오른쪽 네 칸은 팔찌 등급마다 나올 수 있는 수치의 범위입니다. 투지와 집념은 한 번 쌓일 때의 수치입니다. 휴대폰에서는 표를 옆으로 밀면 나머지 등급이 보입니다.</p>
+<p>오른쪽 네 칸은 팔찌 등급마다 나올 수 있는 수치의 범위입니다. 투지, 집념, 연환격의 수치는 최대로 쌓이는 횟수입니다. 휴대폰에서는 표를 옆으로 밀면 나머지 등급이 보입니다.</p>
 <div class="tw"><table><thead><tr><th>구분</th><th>옵션</th><th>효과</th><th class="n">희귀</th><th class="n">영웅</th><th class="n">전설</th><th class="n">신화</th></tr></thead><tbody>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">예리함</td><td style="min-width:11em">치명타 확률 증가</td><td class="n">2~3%</td><td class="n">2~4%</td><td class="n">2~4.5%</td><td class="n">2~5%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">무자비</td><td style="min-width:11em">치명타 피해 증가</td><td class="n">6~10%</td><td class="n">6~11%</td><td class="n">6~13%</td><td class="n">6~15%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">강타</td><td style="min-width:11em">공격력 증가, 대신 스킬 쿨타임 7% 증가</td><td class="n">8~11%</td><td class="n">8~12%</td><td class="n">8~13.5%</td><td class="n">8~15%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">신속</td><td style="min-width:11em">스킬 쿨타임 감소</td><td class="n">5~7%</td><td class="n">5~8%</td><td class="n">5~9%</td><td class="n">5~10%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">투지</td><td style="min-width:11em">공격 시 공격력 증가 (최대 6번 중첩, 쿨타임 1초)</td><td class="n">0.5~0.8%</td><td class="n">0.5~0.9%</td><td class="n">0.5~1.1%</td><td class="n">0.5~1.2%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">집념</td><td style="min-width:11em">보스전에서 30초마다 공격력 증가 (최대 10번)</td><td class="n">0.3~0.5%</td><td class="n">0.3~0.6%</td><td class="n">0.3~0.7%</td><td class="n">0.3~0.8%</td></tr>
-<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">건배</td><td style="min-width:11em">성수를 마시면 8초 동안 10칸 안 파티 전원의 공격력 증가</td><td class="n">2~3%</td><td class="n">2~4%</td><td class="n">2~4.5%</td><td class="n">2~5%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">맷집</td><td style="min-width:11em">받는 피해 감소</td><td class="n">2~3%</td><td class="n">2~4%</td><td class="n">2~4.5%</td><td class="n">2~5%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">활력</td><td style="min-width:11em">최대 체력 증가</td><td class="n">5~9</td><td class="n">5~11</td><td class="n">5~13</td><td class="n">5~15</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">사냥꾼</td><td style="min-width:11em">일반 몬스터에게 주는 피해 증가</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">노련함</td><td style="min-width:11em">일반 몬스터에게 받는 피해 감소 (보스전 제외)</td><td class="n">5~9%</td><td class="n">5~11%</td><td class="n">5~13%</td><td class="n">5~15%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">맑은 성수</td><td style="min-width:11em">성수 쿨타임 감소</td><td class="n">1~2.5초</td><td class="n">1~3.5초</td><td class="n">1~4초</td><td class="n">1~5초</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">성수의 축복</td><td style="min-width:11em">성수를 마시면 10칸 안 파티원도 함께 회복 (내 회복량 기준)</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">진한 성수</td><td style="min-width:11em">성수 회복량 증가</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">성수의 가호</td><td style="min-width:11em">성수를 마시면 3초 동안 받는 피해 감소</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">성수의 바람</td><td style="min-width:11em">성수를 마시면 3초 동안 이동 속도 증가</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">날렵함</td><td style="min-width:11em">이동 속도 증가</td><td class="n">5~9%</td><td class="n">5~11%</td><td class="n">5~13%</td><td class="n">5~15%</td></tr>
-<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">불굴</td><td style="min-width:11em">보스전마다 한 번, 쓰러질 공격을 버티고 체력 회복 (최대 체력 기준, 즉사 공격은 막지 못함)</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">광부의 손길</td><td style="min-width:11em">채굴 속도 증가</td><td class="n">5~9%</td><td class="n">5~11%</td><td class="n">5~13%</td><td class="n">5~15%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">강태공</td><td style="min-width:11em">낚시 입질까지 기다리는 시간 감소</td><td class="n">5~9%</td><td class="n">5~11%</td><td class="n">5~13%</td><td class="n">5~15%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">가뿐한 걸음</td><td style="min-width:11em">한 칸 높이는 점프 없이 올라감 (수치 없음)</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">-</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">사뿐한 착지</td><td style="min-width:11em">낙하 피해 감소</td><td class="n">20~36%</td><td class="n">20~44%</td><td class="n">20~52%</td><td class="n">20~60%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">물개</td><td style="min-width:11em">물속에서 덜 느려짐</td><td class="n">10~22%</td><td class="n">10~28%</td><td class="n">10~34%</td><td class="n">10~40%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">아가미</td><td style="min-width:11em">물속에서 숨 참는 시간 증가</td><td class="n">50~110%</td><td class="n">50~140%</td><td class="n">50~170%</td><td class="n">50~200%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">잠행</td><td style="min-width:11em">웅크리고 걷는 속도 증가</td><td class="n">20~36%</td><td class="n">20~44%</td><td class="n">20~52%</td><td class="n">20~60%</td></tr>
-<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">소식가</td><td style="min-width:11em">확률로 배고픔이 줄지 않음</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">한입 더</td><td style="min-width:11em">음식을 먹으면 확률로 배고픔 반 칸 더 회복</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">불조심</td><td style="min-width:11em">몸에 불이 붙어 있는 시간 감소</td><td class="n">10~18%</td><td class="n">10~22%</td><td class="n">10~26%</td><td class="n">10~30%</td></tr>
-<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">달팽이</td><td style="min-width:11em">이동 속도 아주 조금 증가</td><td class="n">0.1~0.3%</td><td class="n">0.1~0.3%</td><td class="n">0.1~0.4%</td><td class="n">0.1~0.5%</td></tr>
-<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">선인장 친구</td><td style="min-width:11em">선인장에 찔리는 피해 감소</td><td class="n">20~36%</td><td class="n">20~44%</td><td class="n">20~52%</td><td class="n">20~60%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">예리한 감각</td><td style="min-width:11em">치명타 확률 증가</td><td class="n">2~4%</td><td class="n">2~6%</td><td class="n">2~8%</td><td class="n">2~10%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">잔혹한 일격</td><td style="min-width:11em">치명타 피해 증가</td><td class="n">6~10%</td><td class="n">6~15%</td><td class="n">6~20%</td><td class="n">6~25%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">괴력</td><td style="min-width:11em">공격력 증가, 대신 스킬 쿨타임 5% 증가</td><td class="n">8~11%</td><td class="n">8~12%</td><td class="n">8~14%</td><td class="n">8~15%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">투지</td><td style="min-width:11em">공격하면 10초 동안 공격력 +1% (최대 수치만큼 중첩, 1초에 한 번)</td><td class="n">3~5번</td><td class="n">3~6번</td><td class="n">3~8번</td><td class="n">3~10번</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">집념</td><td style="min-width:11em">보스전에서 10초가 지날 때마다 공격력 +2% (최대 수치만큼 중첩, 보스전이 끝날 때까지 유지)</td><td class="n">3~5번</td><td class="n">3~6번</td><td class="n">3~8번</td><td class="n">3~10번</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">만전의 태세</td><td style="min-width:11em">내 체력이 90% 이상이면 공격력 증가</td><td class="n">8~12%</td><td class="n">8~15%</td><td class="n">8~18%</td><td class="n">8~22%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">연환격</td><td style="min-width:11em">직전과 다른 스킬을 사용하면 5초 동안 공격력 +3% (최대 수치만큼 중첩)</td><td class="n">1~2번</td><td class="n">1~3번</td><td class="n">1~4번</td><td class="n">1~5번</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">각성</td><td style="min-width:11em">궁극기를 쓰면 6초 동안 주는 피해 증가</td><td class="n">10~16%</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">저격수</td><td style="min-width:11em">10칸 넘게 떨어진 적에게 주는 피해 증가</td><td class="n">5~8%</td><td class="n">5~10%</td><td class="n">5~12%</td><td class="n">5~14%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">백병전</td><td style="min-width:11em">4칸 안의 적에게 주는 피해 증가</td><td class="n">3~5%</td><td class="n">3~6%</td><td class="n">3~8%</td><td class="n">3~10%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">회심의 일격</td><td style="min-width:11em">5초 동안 공격하지 않으면 다음 공격 피해 증가</td><td class="n">20~40%</td><td class="n">20~50%</td><td class="n">20~65%</td><td class="n">20~80%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">광기</td><td style="min-width:11em">치명타가 터지면 4초 동안 공격력 증가</td><td class="n">3~5%</td><td class="n">3~6%</td><td class="n">3~8%</td><td class="n">3~10%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">급소 추적</td><td style="min-width:11em">치명타가 안 터질 때마다 치명타 확률 증가 (계속 쌓이고, 터지면 초기화)</td><td class="n">3~6%</td><td class="n">3~9%</td><td class="n">3~12%</td><td class="n">3~15%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">바리케이드</td><td style="min-width:11em">스킬, 팔찌, 문양으로 생긴 보호막이 있는 동안 공격력 증가</td><td class="n">10~15%</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td></tr>
+<tr><td style="white-space:nowrap">(공격)</td><td style="white-space:nowrap">양날의 검</td><td style="min-width:11em">공격력 증가, 대신 받는 피해 10% 증가</td><td class="n">7~10%</td><td class="n">7~12%</td><td class="n">7~16%</td><td class="n">7~20%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">철벽</td><td style="min-width:11em">받는 피해 감소</td><td class="n">2~4%</td><td class="n">2~5%</td><td class="n">2~6%</td><td class="n">2~8%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">강인한 육체</td><td style="min-width:11em">최대 체력 증가</td><td class="n">5~10</td><td class="n">5~12</td><td class="n">5~14</td><td class="n">5~15</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">마물 사냥꾼</td><td style="min-width:11em">일반 몬스터에게 주는 피해 증가</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">마물 저항</td><td style="min-width:11em">일반 몬스터에게 받는 피해 감소 (보스전 제외)</td><td class="n">5~10%</td><td class="n">5~12%</td><td class="n">5~15%</td><td class="n">5~20%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">성수 순환</td><td style="min-width:11em">성수 쿨타임 감소</td><td class="n">1~3초</td><td class="n">1~4초</td><td class="n">1~4초</td><td class="n">1~5초</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">축복의 파동</td><td style="min-width:11em">성수를 마시면 24칸 이내의 파티원도 함께 회복 (내 회복량 기준)</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">고농축 성수</td><td style="min-width:11em">성수 회복량 증가</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">성수의 가호</td><td style="min-width:11em">성수를 마시면 3초 동안 받는 피해 감소</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~35%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">질풍의 성수</td><td style="min-width:11em">성수를 마시면 3초 동안 이동 속도 증가</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">신성 보호막</td><td style="min-width:11em">성수를 마실 때 최대 체력을 넘은 회복량의 일부를 5초 동안 보호막으로 바꿈</td><td class="n">15~25%</td><td class="n">15~35%</td><td class="n">15~45%</td><td class="n">15~60%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">쾌속</td><td style="min-width:11em">이동 속도 증가</td><td class="n">5~10%</td><td class="n">5~12%</td><td class="n">5~14%</td><td class="n">5~15%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">불굴의 의지</td><td style="min-width:11em">보스전마다 한 번, 쓰러질 공격을 버티고 체력 회복 (최대 체력 기준, 즉사 공격은 막지 못함)</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">자연 치유</td><td style="min-width:11em">5초 동안 피해를 받지 않으면 2초마다 체력 회복 (최대 체력 기준)</td><td class="n">1~2%</td><td class="n">1~3%</td><td class="n">1~4%</td><td class="n">1~5%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">빗겨 막기</td><td style="min-width:11em">확률로 받는 피해가 절반</td><td class="n">3~5%</td><td class="n">3~10%</td><td class="n">3~15%</td><td class="n">3~20%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">최후의 저항</td><td style="min-width:11em">내 체력이 30% 이하면 받는 피해 감소</td><td class="n">10~16%</td><td class="n">10~24%</td><td class="n">10~32%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">무한의 성수</td><td style="min-width:11em">성수를 마시면 확률로 쿨타임이 바로 끝남</td><td class="n">5~10%</td><td class="n">5~15%</td><td class="n">5~20%</td><td class="n">5~25%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">치유의 물결</td><td style="min-width:11em">성수를 마시면 5초에 걸쳐 체력 추가 회복 (최대 체력 기준)</td><td class="n">3~5%</td><td class="n">3~8%</td><td class="n">3~10%</td><td class="n">3~15%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">회복 증폭</td><td style="min-width:11em">받는 모든 회복량 증가</td><td class="n">5~10%</td><td class="n">5~15%</td><td class="n">5~20%</td><td class="n">5~25%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">축배</td><td style="min-width:11em">성수를 마시면 8초 동안 24칸 이내 파티 전원의 공격력 증가</td><td class="n">3~5%</td><td class="n">3~6%</td><td class="n">3~8%</td><td class="n">3~10%</td></tr>
+<tr><td style="white-space:nowrap">(전투)</td><td style="white-space:nowrap">가속</td><td style="min-width:11em">스킬 쿨타임 감소 (벨트와 합쳐 최대 40%)</td><td class="n">5~7%</td><td class="n">5~8%</td><td class="n">5~9%</td><td class="n">5~10%</td></tr>
+<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">등반가</td><td style="min-width:11em">한 칸 높이는 점프 없이 올라감 (수치 없음)</td><td class="n">-</td><td class="n">-</td><td class="n">-</td><td class="n">-</td></tr>
+<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">깃털 착지</td><td style="min-width:11em">낙하 피해 감소</td><td class="n">20~40%</td><td class="n">20~50%</td><td class="n">20~60%</td><td class="n">20~80%</td></tr>
+<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">물갈퀴</td><td style="min-width:11em">물속에서 덜 느려짐</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td><td class="n">10~50%</td></tr>
+<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">수중 호흡</td><td style="min-width:11em">물속에서 숨 참는 시간 증가</td><td class="n">50~120%</td><td class="n">50~150%</td><td class="n">50~180%</td><td class="n">50~200%</td></tr>
+<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">은밀한 걸음</td><td style="min-width:11em">웅크리고 걷는 속도 증가</td><td class="n">20~40%</td><td class="n">20~50%</td><td class="n">20~60%</td><td class="n">20~80%</td></tr>
+<tr><td style="white-space:nowrap">(생활)</td><td style="white-space:nowrap">생존 전문가</td><td style="min-width:11em">확률로 배고픔이 줄지 않음</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">미식가</td><td style="min-width:11em">음식을 먹으면 확률로 배고픔 반 칸 더 회복</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">방화복</td><td style="min-width:11em">몸에 불이 붙어 있는 시간 감소</td><td class="n">10~20%</td><td class="n">10~25%</td><td class="n">10~30%</td><td class="n">10~40%</td></tr>
+<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">달팽이 질주</td><td style="min-width:11em">이동 속도 아주 조금 증가</td><td class="n">1%</td><td class="n">1%</td><td class="n">1~2%</td><td class="n">1~2%</td></tr>
+<tr><td style="white-space:nowrap">(기타)</td><td style="white-space:nowrap">선인장 내성</td><td style="min-width:11em">선인장에 찔리는 피해 감소</td><td class="n">20~40%</td><td class="n">20~50%</td><td class="n">20~60%</td><td class="n">20~80%</td></tr>
 </tbody></table></div>
-<p class="note">건배는 파티원 여러 명이 써도 겹치지 않고 가장 높은 수치 하나만 적용됩니다.</p>
+<p class="note">축배는 파티원 여러 명이 써도 겹치지 않고 가장 높은 수치 하나만 적용됩니다.</p>
 </section>
 
 <section id="repair" data-t="수리 키트">
@@ -577,6 +742,7 @@ footer p{max-width:none}
 <tr><td>인벤토리 보호권</td><td class="n">10%</td><td class="n">10%</td><td class="n">10%</td><td class="n">15%</td></tr>
 <tr><td>하락 방지권</td><td class="n">20%</td><td class="n">25%</td><td class="n">35%</td><td class="n">50% (2)</td></tr>
 <tr><td>파괴 방지권</td><td class="n">5%</td><td class="n">10%</td><td class="n">15%</td><td class="n">25%</td></tr>
+<tr><td>벨트 초기화권</td><td class="n">10%</td><td class="n">16%</td><td class="n">20%</td><td class="n">30%</td></tr>
 </tbody></table></div>
 <p class="note">확률로 나오는 물품이 하나도 없으면 하락 방지권이 대신 나옵니다.</p>
 </section>
@@ -736,7 +902,7 @@ $('lifejobs').innerHTML=life.map(j=>'<div class="box"><h3>'+j[0]+'</h3><ul>'+j[2
 const pots=[['전투','무기·방어구','생명력 흡수 +0.5 ~ 1.5'],['전투','무기·방어구','크리티컬 확률 +1.0 ~ 10.0%'],['전투','무기·방어구','크리티컬 대미지 +1.0 ~ 10.0%'],['전투','무기·방어구','회피 확률 +0.5 ~ 5.0%'],['전투','무기·방어구','내 체력이 10.0 ~ 25.0% 이하일 때 공격력 +3.0 ~ 7.0'],['전투','무기·방어구','크리티컬 시 5 ~ 20초간 크리티컬 대미지 +5.0 ~ 10.0% (최대 5중첩, 크리티컬 확률 옵션 필요)'],['전투','무기','공격력 +0.5 ~ 5.0'],['전투','무기','타격 시 0.1 ~ 3.0% 확률로 체력 10 ~ 30% 이하 대상 즉시 처치 (보스 제외)'],['전투','방어구','최대 체력 +0.5 ~ 3칸'],['전투','방어구','피격 시 1.0 ~ 2.0% 확률로 포화 I 1초'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 닭 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 토끼 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 돼지 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 양 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 소 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 몬스터 처치 시 전리품 1 ~ 2개 추가'],['생활','모든 생활 도구','1.0 ~ 5.0% 확률로 농작물 수확 시 뼛가루 1 ~ 2개'],['생활','모든 생활 도구','2.0 ~ 5.0% 확률로 경험치 획득 시 경험치 +3 ~ 5'],['생활','곡괭이','광물 채굴 시 제련된 형태로 드랍 (섬세한 손길과 함께 못 씀)'],['생활','곡괭이','채굴 시 상·하 1칸 또는 3×3 범위 동시 채굴 (야생)'],['생활','곡괭이','0.1 ~ 5.0% 확률로 광물 채굴 시 1 ~ 3등급 광물 드랍 (섬세한 손길과 함께 못 씀)'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 작물 1 ~ 3개 추가'],['생활','괭이','2.0 ~ 5.0% 확률로 농작물 수확 시 씨앗 1 ~ 3개 추가'],['생활','삽','모래를 채굴하면 유리로 드랍'],['생활','도끼','원목 위로 3 ~ 5칸까지 동시 채굴 (야생)'],['생활','낚싯대','입질 시간 -5 ~ 20%'],['생활','낚싯대','2.0 ~ 5.0% 확률로 물고기 1 ~ 2마리 추가'],['생활','낚싯대','낚시 보물상자 확률 +5 ~ 20%']];
 $('pots-c').innerHTML=pots.filter(r=>r[0]==='전투').map(r=>row(r.slice(1))).join('');$('pots-l').innerHTML=pots.filter(r=>r[0]!=='전투').map(r=>row(r.slice(1))).join('');
 const BOSS=[
-['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','9,000G · 강화석 조각 25~35개 · 별젤리 조각 3개 · 직업 코인 랜덤 상자 30%']]],
+['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','9,000G · 강화석 조각 25~35개 · 별젤리 조각 3개 · 직업 코인 랜덤 상자 30% · 팔찌 효과 변환권 10% · 벨트 초기화권 10%']]],
 ['ruinfist','루인 피스트','오래전 성채의 문을 지키던 수문장 골렘. 마지막 명령을 잊지 못해 무너진 성벽을 홀로 지키고 있습니다.',[['입장권','버려진 성채 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','20,000G · 강화석 조각 40~55개 · 루인의 주먹돌 3개 · 직업 코인 랜덤 상자 40%'],['상태','업데이트 예정']]],
 ['redstone_golem','용광로 사령관','제련소의 불을 책임지던 용광로의 지휘관. 지금도 망치를 든 채 꺼져 가는 불씨 곁을 떠나지 않습니다.',[['입장권','낡은 제련소 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','40,000G · 강화석 12~16개 · 꺼지지 않는 불씨 3개 · 직업 코인 랜덤 상자 50%'],['상태','업데이트 예정']]],
 ['deep_creature','심연의 괴수','공허의 가장 깊은 곳에서 잠들어 있던 존재. 작은 발소리에도 깨어나 모든 것을 삼킨다고 전해집니다.',[['입장권','공허 몹에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','80,000G · 강화석 20~30개 · 심연의 눈물 3개 · 직업 코인 랜덤 상자 60%'],['상태','업데이트 예정']]]];
@@ -755,7 +921,7 @@ const pets=[['포브레',3,'[공격] 15칸 이내 몬스터에게 화살(1 공�
 $('petlist').innerHTML=pets.map(p=>row([p[0],p[2],[p[1]?p[1]+'초':'없음']])).join('');
 const mt=[['일반',65,120,.7,'백마, 흑마, 갈색마'],['고급',29,150,.75,'유니콘, 티라노사우루스, 구미호'],['희귀',5,200,.85,'가시덤불 짐승, 자수정 동굴거미, 이끼 멧돼지'],['전설',1,250,1,'꽃사슴, 슬라임, 그리핀']];
 $('mounts').innerHTML=mt.map(m=>row([m[0],[m[1]+'%'],[m[2]+'%'],[m[3]],m[4]])).join('');
-$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','바로 광장으로 이동 (3시간마다 한 번)'],['/골드','내 골드 잔액'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/장신구','부적과 장신구 제작, 업그레이드, 팔찌 옵션 바꾸기'],['/능력치','내 능력치 창 열기'],['/출석','출석판 열기 (2027년 1월 1일부터)'],['/쓰레기통','필요 없는 아이템 버리기'],['/골드랭킹','골드 랭킹 보기'],['/튜토리얼','튜토리얼 다시 하기 (광장에서만)'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
+$('cmds').innerHTML=[['/도움말 [명령어]','쓸 수 있는 명령어와 설명'],['/긴급귀환','바로 광장으로 이동 (3시간마다 한 번)'],['/골드','내 골드 잔액'],['/수표 <금액>','골드를 동전·지폐·돈주머니로 뽑기'],['/거래 <닉네임>','16칸 안 플레이어와 아이템·골드 거래, 골드는 5% 수수료 (/거래 수락 · 거절 · 취소)'],['/장신구','부적과 장신구 제작, 업그레이드, 보주, 벨트 세공'],['/옵션변환','팔찌 옵션 변환 창 바로 열기'],['/능력치','내 능력치 창 열기'],['/출석','출석판 열기 (2027년 1월 1일부터)'],['/쓰레기통','필요 없는 아이템 버리기'],['/골드랭킹','골드 랭킹 보기'],['/튜토리얼','튜토리얼 다시 하기 (광장에서만)'],['/자랑','손에 든 아이템을 채팅에 자랑 (10초마다)'],['/파티 …','생성 · 초대 · 나가기 · 목록 · 채팅 · 추방 · 위임 · 해체']].map(r=>row(['<code>'+r[0].replace(/</g,'&lt;')+'</code>',r[1]])).join('');
 
 const secs=[...document.querySelectorAll('main section')];
 $('nav').innerHTML=secs.map(s=>'<a href="#'+s.id+'">'+s.dataset.t+'</a>').join('');
