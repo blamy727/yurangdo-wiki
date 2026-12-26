@@ -115,12 +115,37 @@ footer p{max-width:none}
 <section id="start" data-t="시작하기">
 <h2>처음 오셨다면</h2>
 <p class="intro">유랑도는 생활 직업으로 돈을 벌고, 던전에서 장비를 키우는 힐링 RPG 경제 서버입니다.</p>
-<p class="intro"><b>Shift + F</b>로 메뉴를 열 수 있습니다.</p>
+<p class="intro">모드팩을 쓰면 <b>숫자 1 왼쪽의 ` 키</b>로, 아니면 채팅에 <code>/메뉴</code>를 입력해 메뉴를 열 수 있습니다.</p>
 <div class="tw"><table class="stack"><thead><tr><th>메뉴</th><th>들어 있는 기능</th></tr></thead><tbody>
 <tr><td>도감 · 펫 · 생활 직업</td><td>누르면 바로 열립니다</td></tr>
 <tr><td>기능</td><td>칭호, 우편함, 출석, 파티, 쓰레기통, 꾸미기</td></tr>
 <tr><td>전투</td><td>스킬, 장신구, 내 능력치</td></tr>
 <tr><td>기타</td><td>위키, 디스코드, 튜토리얼</td></tr>
+</tbody></table></div>
+<h3>단축키</h3>
+<p>아래 단축키는 서버 모드팩을 설치해야 쓸 수 있습니다. 설정의 조작 → 키 지정에서 각자 원하는 키로 바꿀 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>여는 창</th><th>기본 키</th></tr></thead><tbody>
+<tr><td>메뉴</td><td>` (숫자 1 왼쪽)</td></tr>
+<tr><td>능력치</td><td>N</td></tr>
+<tr><td>스킬 창</td><td>K</td></tr>
+<tr><td>장신구</td><td>H</td></tr>
+<tr><td>도감</td><td>J</td></tr>
+<tr><td>파티</td><td>P</td></tr>
+<tr><td>펫</td><td>. (마침표)</td></tr>
+<tr><td>탈것</td><td>, (쉼표)</td></tr>
+<tr><td>칭호</td><td>\ (한글 키보드는 ₩)</td></tr>
+<tr><td>우편함</td><td>Page Down</td></tr>
+<tr><td>출석</td><td>Backspace</td></tr>
+<tr><td>쓰레기통</td><td>Delete</td></tr>
+<tr><td>악명</td><td>End</td></tr>
+</tbody></table></div>
+<p>스킬은 무기를 들고 씁니다. 모드팩이 없어도 표에 적힌 다른 조작으로 쓸 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>스킬</th><th>모드팩</th><th>모드팩 없이</th></tr></thead><tbody>
+<tr><td>스킬 1</td><td>F</td><td>F</td></tr>
+<tr><td>스킬 2</td><td>G</td><td>Q</td></tr>
+<tr><td>스킬 3</td><td>T</td><td>Shift + Q</td></tr>
+<tr><td>스킬 4</td><td>Y</td><td>Shift + F</td></tr>
+<tr><td>궁극기</td><td>X</td><td>Shift + 좌클릭</td></tr>
 </tbody></table></div>
 <div class="cols">
 <div class="box"><h3>첫 접속</h3><ul>
@@ -158,7 +183,7 @@ footer p{max-width:none}
 </ul></div>
 </div>
 <h3>파티</h3>
-<p>파티는 최대 4명입니다. <code>/파티 생성 [이름]</code>, <code>/파티 초대 &lt;닉네임&gt;</code>, <code>/파티 나가기</code>, <code>/파티 채팅 &lt;내용&gt;</code>을 씁니다. 파티장은 <code>/파티 추방</code>, <code>/파티 위임</code>, <code>/파티 해체</code>를 쓸 수 있습니다. 초대는 60초 동안 유효합니다.</p>
+<p>파티는 최대 4명입니다. 파티 창은 P키(모드팩) 또는 <code>/파티</code>로 엽니다. <code>/파티 생성 [이름]</code>, <code>/파티 초대 &lt;닉네임&gt;</code>, <code>/파티 나가기</code>, <code>/파티 채팅 &lt;내용&gt;</code>을 씁니다. 파티장은 <code>/파티 추방</code>, <code>/파티 위임</code>, <code>/파티 해체</code>를 쓸 수 있습니다. 초대는 60초 동안 유효합니다.</p>
 <h3>출석</h3>
 <p>2027년 1월 1일부터 메뉴의 출석이나 <code>/출석</code>에서 하루에 한 칸씩 받습니다. 하루는 0시에 바뀌고, 빠진 날이 있어도 이어서 받습니다. 출석판은 14일마다 모두 함께 초기화됩니다.</p>
 <div class="tw"><table><thead><tr><th>칸</th><th class="n">골드</th><th>아이템</th></tr></thead><tbody>
@@ -346,7 +371,7 @@ footer p{max-width:none}
 
 <section id="accessory" data-t="장신구">
 <h2>부적과 장신구</h2>
-<p class="intro">부적은 평소 생활에서 모이는 재료로, 장신구는 던전과 보스에서 얻는 재료로 만들어 능력치를 올립니다. Shift + F 메뉴의 전투에서 장신구를 누르거나 <code>/장신구</code>를 입력하면 창이 열립니다.</p>
+<p class="intro">부적은 평소 생활에서 모이는 재료로, 장신구는 던전과 보스에서 얻는 재료로 만들어 능력치를 올립니다. 메뉴(숫자 1 왼쪽의 ` 키 또는 <code>/메뉴</code>)의 전투에서 장신구를 누르거나 <code>/장신구</code>를 입력하면 창이 열립니다.</p>
 <ul>
 <li>장신구는 희귀, 영웅, 전설, 신화 순서로 업그레이드합니다.</li>
 <li>부적 단계가 오를 때마다 장신구 등급이 하나씩 열립니다. 부적 1단계는 희귀, 2단계는 영웅, 3단계는 전설, 4단계는 신화입니다.</li>
@@ -876,7 +901,7 @@ footer p{max-width:none}
 <section id="faq" data-t="자주 묻는 질문">
 <h2>자주 묻는 질문</h2>
 <div class="cols">
-<div class="box"><h3>메뉴는 어떻게 여나요?</h3><p>Shift + F를 누르면 메뉴가 열립니다.</p></div>
+<div class="box"><h3>메뉴는 어떻게 여나요?</h3><p>모드팩을 쓰면 숫자 1 왼쪽의 ` 키를 누르고, 아니면 채팅에 <code>/메뉴</code>를 입력하면 메뉴가 열립니다.</p></div>
 <div class="box"><h3>죽으면 아이템을 잃나요?</h3><p>초보자 기간(생활 직업을 처음 고르기 전)과 보스전에서는 잃지 않습니다. 그 밖에는 인벤토리 보호권을 가지고 있어야 지킬 수 있습니다.</p></div>
 <div class="box"><h3>땅은 어떻게 구하나요?</h3><p>도감 30종 보상으로 땅문서 1장을 지급하며, 그 이후엔 기본 상인에게 100,000G로 구매할 수 있습니다. 땅문서를 들고 광장 주거 구역에서 초록색 청크를 우클릭하면 됩니다.</p></div>
 <div class="box"><h3>생활 직업을 바꿀 수 있나요?</h3><p>유랑 코인 상점의 생활 직업 초기화권(50코인)을 써야 바꿀 수 있습니다.</p></div>
@@ -889,7 +914,7 @@ footer p{max-width:none}
 
 <section id="commands" data-t="명령어">
 <h2>명령어</h2>
-<p class="intro">대부분의 기능은 광장 NPC와 메뉴에서 엽니다. 직접 입력하는 명령어는 아래와 같습니다. 메뉴는 Shift + F로 열 수 있습니다.</p>
+<p class="intro">대부분의 기능은 광장 NPC와 메뉴에서 엽니다. 직접 입력하는 명령어는 아래와 같습니다. 메뉴는 숫자 1 왼쪽의 ` 키(모드팩) 또는 <code>/메뉴</code>로 열 수 있습니다.</p>
 <div class="tw"><table class="stack"><thead><tr><th>명령어</th><th>하는 일</th></tr></thead><tbody id="cmds"></tbody></table></div>
 
 </section>
