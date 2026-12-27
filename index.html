@@ -107,7 +107,7 @@ footer p{max-width:none}
 <div class="wrap head">
 <h1>유랑도 위키</h1>
 <p class="lead">힐링 RPG 경제 서버 유랑도의 안내서입니다.</p>
-<form class="search" id="sf" role="search"><input id="q" type="search" placeholder="예) 강화 확률, 별젤리, 탈것" aria-label="위키 검색" autocomplete="off"><button type="submit">찾기</button></form>
+<form class="search" id="sf" role="search"><input id="q" type="search" placeholder="예) 강화 확률, 부적, 탈것" aria-label="위키 검색" autocomplete="off"><button type="submit">찾기</button></form>
 </div>
 </header>
 <nav><div class="scroll" id="nav"></div></nav>
@@ -243,7 +243,7 @@ footer p{max-width:none}
 <tr><td>A급</td><td>세공사 3차</td><td>B급 열쇠 1 + 150,000G</td></tr>
 <tr><td>S급</td><td>세공사 4차</td><td>A급 열쇠 1 + 300,000G</td></tr>
 </tbody></table></div>
-<p class="note">보물 상자는 던전 몬스터와 보스 경매에서 얻습니다. 확률은 <a href="#dungeon">던전</a>에서 볼 수 있습니다.</p>
+<p class="note" data-k="box">보물 상자는 던전 몬스터가 떨어뜨립니다. 지금 나오는 상자는 C급이며, 확률은 <a href="#dungeon">던전</a>에서 볼 수 있습니다.</p>
 <h3>직업 코인</h3>
 <p>직업 코인은 생활 직업 활동을 하다 보면 모입니다. 같은 코인 4개나 서로 다른 직업 코인 2개로 유랑 코인을 만들 수 있습니다.</p>
 </section>
@@ -267,7 +267,7 @@ footer p{max-width:none}
 <ul>
 <li>필요한 경험치를 모은 뒤 광장에서 스킬 창의 '전직하기'를 두 번 눌러 전직합니다. 이때 전직 비용을 냅니다.</li>
 <li>차수가 오르면 새 스킬이 열립니다. 궁극기는 2차와 4차 때 하나씩 열립니다.</li>
-<li>전투 경험치는 던전 몬스터와 보스를 잡으면 얻습니다. 별젤리 슬라임은 한 사람당 경험치 2,500을 주며, 쓰러진 상태에서 파티가 잡으면 절반만 받습니다.</li>
+<li data-k="exp">전투 경험치는 던전 몬스터와 보스를 잡으면 얻습니다. 보스전에서 쓰러진 상태로 파티가 보스를 잡으면 절반만 받습니다.</li>
 </ul>
 </section>
 
@@ -371,14 +371,14 @@ footer p{max-width:none}
 <div class="box"><h3>별의 파편과 달의 파편</h3><ul>
 <li>강화하다 파괴된 장비는 잔해로 남습니다.</li>
 <li>검 잔해는 무료로 12성까지, <b>별의 파편</b>으로 22성까지 복구할 수 있습니다. 방어구 잔해는 <b>달의 파편</b>으로 +5까지 복구할 수 있습니다. 잠재옵션도 그대로 돌아옵니다.</li>
-<li>파편은 A·S급 보물 상자와 보스 경매에서 나옵니다.</li>
+<li data-k="shard">파편은 보스에게서 얻을 수 있습니다.</li>
 </ul></div>
 <div class="box"><h3>강화석 얻는 곳</h3><ul>
 <li>던전 몬스터가 강화석 조각을 떨어뜨립니다. 확률은 <a href="#dungeon">던전</a>에서 볼 수 있습니다.</li>
 <li>야생에 나오는 특별 몬스터(숲 도적, 번개 크리퍼, 해골 기사, 화염 망령, 공허 추적자, 공허 유령)가 50% 확률로 강화석 조각 1~2개를 줍니다. 하루에 10번까지 받습니다.</li>
 <li>강화석 조각 9개를 조합대에서 합치면 강화석 1개가 됩니다.</li>
-<li><a href="#treasure">보물 상자</a>를 열면 A·S급에서는 강화석, B·C급에서는 강화석 조각이 반드시 나옵니다.</li>
-<li>보스를 잡으면 강화석 조각을 받습니다.</li>
+<li><a href="#treasure">보물 상자</a>를 열면 강화석 조각이 반드시 나옵니다.</li>
+<li data-k="frag" hidden></li>
 </ul></div>
 </div>
 <h3>잠재옵션과 보주</h3>
@@ -460,16 +460,16 @@ footer p{max-width:none}
 </tbody></table></div>
 <p class="note">직접 설치한 광물, 원목, 수박, 호박에서는 나오지 않습니다.</p>
 <h3>장신구 제작 재료</h3>
-<div class="tw"><table><thead><tr><th>등급</th><th>이름</th><th>재료</th><th class="n">골드</th></tr></thead><tbody>
-<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">별젤리 목걸이</td><td style="min-width:13em">별젤리 조각 15, 별빛 머금은 점액 18, 강화석 27</td><td class="n">110,000G</td></tr>
-<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">별젤리 반지</td><td style="min-width:13em">별젤리 조각 9, 별빛 머금은 점액 12, 강화석 18</td><td class="n">70,000G</td></tr>
-<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">별젤리 귀걸이</td><td style="min-width:13em">별젤리 조각 9, 별빛 머금은 점액 12, 강화석 18</td><td class="n">70,000G</td></tr>
-<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">별젤리 벨트</td><td style="min-width:13em">별젤리 조각 5, 별빛 머금은 점액 8, 강화석 12</td><td class="n">50,000G</td></tr>
-<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">별젤리 팔찌</td><td style="min-width:13em">별젤리 조각 7, 별빛 머금은 점액 10, 강화석 15</td><td class="n">60,000G</td></tr>
+<div class="tw"><table><thead><tr><th>등급</th><th>이름</th><th>재료</th><th class="n">골드</th></tr></thead><tbody data-k="acc">
+<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">??? 목걸이</td><td style="min-width:13em">보스 재료 ???, 별빛 머금은 점액 18, 강화석 27</td><td class="n">110,000G</td></tr>
+<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">??? 반지</td><td style="min-width:13em">보스 재료 ???, 별빛 머금은 점액 12, 강화석 18</td><td class="n">70,000G</td></tr>
+<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">??? 귀걸이</td><td style="min-width:13em">보스 재료 ???, 별빛 머금은 점액 12, 강화석 18</td><td class="n">70,000G</td></tr>
+<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">??? 벨트</td><td style="min-width:13em">보스 재료 ???, 별빛 머금은 점액 8, 강화석 12</td><td class="n">50,000G</td></tr>
+<tr><td style="white-space:nowrap">희귀</td><td style="white-space:nowrap">??? 팔찌</td><td style="min-width:13em">보스 재료 ???, 별빛 머금은 점액 10, 강화석 15</td><td class="n">60,000G</td></tr>
 </tbody></table></div>
 <h3>장신구 재료 얻는 곳</h3>
 <div class="tw"><table><thead><tr><th>등급</th><th>던전 재료</th><th>보스 재료</th></tr></thead><tbody>
-<tr><td>희귀</td><td>별빛 머금은 점액<br><span class="note">슬라임 동굴 몬스터 15% 확률</span></td><td>별젤리 조각<br><span class="note">별젤리 슬라임 처치 시 1인당 3개</span></td></tr>
+<tr><td>희귀</td><td>별빛 머금은 점액<br><span class="note">슬라임 동굴 몬스터 15% 확률</span></td><td data-k="mat">???</td></tr>
 </tbody></table></div>
 <p class="note">보스전에서 탈락해 관전 중이면 보스 재료를 받지 못합니다. 강화석 얻는 곳은 <a href="#enhance">강화</a>를 참고하시기 바랍니다.</p>
 <h3>남는 보스 재료 교환</h3>
@@ -478,9 +478,7 @@ footer p{max-width:none}
 <li>클릭하면 1개, Shift + 클릭하면 모두 바꿉니다. 확인 문구가 나오면 한 번 더 누릅니다.</li>
 <li>아직 만들지 않은 장신구에 필요한 개수는 바꾸지 않고 남겨 둡니다.</li>
 </ul>
-<div class="tw"><table><thead><tr><th>보스 재료</th><th>1개를 바꾸면</th></tr></thead><tbody>
-<tr><td>별젤리 조각</td><td>강화석 조각 3개</td></tr>
-</tbody></table></div>
+<div data-k="exch" hidden></div>
 <h3>장신구 보주</h3>
 <p>반지, 목걸이, 귀걸이에는 전투 보주로 옵션 1줄을 붙일 수 있습니다. 장신구 창에서 이미 만든 장신구를 우클릭하면 전투 보주 1개를 쓰고 옵션이 붙습니다.</p>
 <ul>
@@ -556,8 +554,8 @@ footer p{max-width:none}
 <p>벨트 초기화권이 있으면 1장을 쓰고, 없으면 15,000G를 냅니다.</p>
 
 <ul>
-<li>별젤리 슬라임을 잡으면 10% 확률로 벨트 초기화권 1장을 얻습니다. 살아 있는 사람마다 확률을 따로 계산합니다.</li>
-<li><a href="#dungeon">보스 경매</a>에도 확률로 나오며, 유저끼리 거래할 수 있습니다.</li>
+<li data-k="belt">벨트 초기화권은 보스를 잡으면 확률로 얻고, 유저끼리 거래할 수 있습니다. 살아 있는 사람마다 확률을 따로 계산합니다.</li>
+<li data-k="belt2" hidden></li>
 </ul>
 <h3>팔찌 옵션</h3>
 <p>팔찌를 만들면 아래 옵션 중 3줄이 무작위로 붙습니다.</p>
@@ -585,7 +583,7 @@ footer p{max-width:none}
 <ul>
 <li>잠근 줄 수와 상관없이 한 번에 1장만 씁니다.</li>
 <li>변환권이 있으면 강화석과 골드보다 먼저 씁니다.</li>
-<li>별젤리 슬라임을 잡으면 10% 확률로 나옵니다.</li>
+<li data-k="brace" hidden></li>
 <li>보스를 잡았을 때 살아 있는 사람마다 확률을 따로 계산합니다.</li>
 </ul>
 <h3>팔찌 옵션 목록</h3>
@@ -687,6 +685,7 @@ footer p{max-width:none}
 <p class="intro">유랑도에만 있는 인챈트 3종입니다.</p>
 <div class="tw"><table class="stack"><thead><tr><th>인챈트</th><th>최대</th><th>효과</th></tr></thead><tbody><tr><td>날카로운 눈</td><td>V</td><td>치명타 확률 +3% / 레벨 (주무기)</td></tr><tr><td>치명상</td><td>V</td><td>치명타 피해 +8% / 레벨 (주무기)</td></tr><tr><td>격노</td><td>IV</td><td>공격 피해 +2% / 레벨 (착용한 방어구 레벨 합산)</td></tr></tbody></table></div>
 <ul>
+<li>유랑 코인 상점의 인챈트북 뽑기권(10코인)을 쓰면 인챈트북 하나가 무작위로 나옵니다.</li>
 <li>격노와 보호는 한 방어구에 함께 붙일 수 없습니다.</li>
 </ul>
 </section>
@@ -701,16 +700,16 @@ footer p{max-width:none}
 <ul>
 <li>슬라임 동굴 몬스터가 주는 피해의 30%는 방어구와 보호 인챈트를 무시합니다. 보스가 주는 피해에는 적용되지 않습니다.</li>
 <li>던전 안에서는 블록을 캐거나 놓을 수 없습니다.</li>
-<li>던전이나 보스방에서 접속을 끊으면 사냥이 끝나고, 다시 접속하면 들어오기 전 자리로 돌아갑니다.</li>
+<li>던전이나 보스방에서 접속을 끊으면 사냥이나 보스전이 그대로 끝나고, 다시 접속하면 들어오기 전 자리로 돌아갑니다.</li>
 </ul>
 <h3>던전 몬스터 전리품</h3>
-<p>몬스터 한 마리를 잡을 때 나올 확률이며, 괄호 안은 개수입니다.</p>
+<p>몬스터 한 마리를 잡을 때 나올 확률입니다. 한 번에 1개씩 나옵니다.</p>
 <div class="tw"><table><thead><tr><th>아이템</th><th class="n">슬라임 동굴</th></tr></thead><tbody>
-<tr><td style="white-space:nowrap">강화석 조각</td><td class="n">10% (1)</td></tr>
+<tr><td style="white-space:nowrap">강화석 조각</td><td class="n">10%</td></tr>
 <tr><td style="white-space:nowrap">하락 방지권</td><td class="n">0.3%</td></tr>
 <tr><td style="white-space:nowrap">파괴 방지권</td><td class="n">0.1%</td></tr>
 <tr><td style="white-space:nowrap">C급 보물 상자</td><td class="n">1%</td></tr>
-<tr><td style="white-space:nowrap">별젤리 슬라임 입장권</td><td class="n">0.3%</td></tr>
+<tr><td style="white-space:nowrap" data-k="ticket">보스 입장권</td><td class="n">0.3%</td></tr>
 <tr><td style="white-space:nowrap">인벤토리 보호권</td><td class="n">0.05%</td></tr>
 <tr><td style="white-space:nowrap">직업 코인 랜덤 상자</td><td class="n">0.2%</td></tr>
 </tbody></table></div>
@@ -724,24 +723,15 @@ footer p{max-width:none}
 <ul>
 <li>물품마다 500G부터 시작합니다. 입찰이 들어오면 남은 시간이 10초로 돌아가고, 입찰이 없으면 유찰됩니다.</li>
 <li>낙찰 골드는 수수료 5%를 뺀 뒤 나머지 파티원이 나눠 받습니다.</li>
-<li>보스 강화석 상자, 보물 상자, 보스 재료 상자(재료 5개)는 항상 나오고, 나머지는 확률로 나옵니다.</li>
+<li data-k="aucli">경매에 나오는 물품은 보스마다 다릅니다.</li>
 </ul>
-<div class="tw"><table><thead><tr><th>경매 물품</th><th class="n">별젤리 슬라임</th></tr></thead><tbody>
-<tr><td>보스 강화석 상자</td><td class="n">강화석 조각 25~35</td></tr>
-<tr><td>보물 상자</td><td class="n">C급</td></tr>
-<tr><td>별의 파편</td><td class="n">5%</td></tr>
-<tr><td>달의 파편</td><td class="n">5%</td></tr>
-<tr><td>인벤토리 보호권</td><td class="n">10%</td></tr>
-<tr><td>하락 방지권</td><td class="n">20%</td></tr>
-<tr><td>파괴 방지권</td><td class="n">5%</td></tr>
-<tr><td>벨트 초기화권</td><td class="n">10%</td></tr>
-</tbody></table></div>
-<p class="note">확률로 나오는 물품이 하나도 없으면 하락 방지권이 대신 나옵니다.</p>
+<div data-k="auc" hidden></div>
+<p class="note" data-k="aucnote" hidden></p>
 </section>
 
 <section id="explore" data-t="탐험">
 <h2>탐험</h2>
-<p class="intro">광장 성문을 나서면 넓은 탐험 지역이 있습니다. 네 방향으로 난 길을 따라가면 됩니다. 언제든 할 수 있고, 모은 것과 기록은 계속 남습니다. 보상은 칭호, 가구, 꾸미기이며, 능력치는 오르지 않습니다.</p>
+<p class="intro">광장 성문을 나서면 넓은 탐험 지역이 있습니다. 네 방향으로 난 길을 따라가면 됩니다. 언제든 할 수 있고, 모은 것과 기록은 계속 남습니다. 보상은 칭호, 가구, 꾸미기, 펫 외형, 탈것이며, 능력치는 오르지 않습니다.</p>
 <h3>탐험 수첩</h3>
 <ul>
 <li>L 키를 누르거나 <code>/탐험</code>을 입력하면 탐험 수첩이 열립니다.</li>
@@ -755,7 +745,7 @@ footer p{max-width:none}
 <tr><td>강가</td><td><b>사금 찾기</b> 강물 옆의 모래, 자갈, 점토를 맨손으로 우클릭하면 시작합니다. 흔들기가 나오면 좌클릭하고, 담그기가 나오면 웅크립니다.<br><b>유리병</b> 강에 떠내려오는 병을 건지면 편지가 들어 있습니다.</td></tr>
 <tr><td>과수원</td><td><b>과일 배달</b> 농가 앞 통을 누르면 주문이 보입니다. 나무에 달린 과일을 딴 뒤 통을 다시 누르면 됩니다.<br><b>황금 사과</b> 하루에 한 그루에만 열립니다.</td></tr>
 <tr><td>옛 유적</td><td>석판 여섯 개와 아무도 읽지 못하는 비석이 남아 있습니다.</td></tr>
-<tr><td>화산 전망대</td><td><b>망원경</b> 누르면 채팅에 힌트가 나옵니다. 힌트에 맞는 곳을 찾아 바라보면 됩니다. 힌트는 매일 오전 6시에 바뀝니다.<br><b>화산석</b> 45분마다 화산이 터지면 떨어진 화산석을 줍습니다. 남은 시간은 전망대에 나옵니다.</td></tr>
+<tr><td>화산 전망대</td><td><b>망원경</b> 누르면 채팅에 힌트가 나옵니다. 힌트에 맞는 곳을 찾아 바라보면 됩니다. 힌트는 매일 오전 6시에 바뀝니다.<br><b>화산석</b> 화산은 45분마다 터집니다. 이때 떨어진 화산석을 줍습니다. 남은 시간은 전망대에 나옵니다.</td></tr>
 <tr><td>산꼭대기 전망대</td><td><b>별 잇기</b> 전망대의 나무 안내판을 누르면 하늘에 별이 뜹니다. 별이 빛난 차례대로 바라보면 별자리가 됩니다.<br>화산 전망대와 같은 망원경도 있습니다.</td></tr>
 <tr><td>벚꽃 언덕</td><td><b>꽃잎 잡기</b> 나무 안내판을 누른 뒤, 하늘색 동그라미로 가서 떨어지는 꽃잎을 받습니다. 금빛 꽃잎은 세 장으로 칩니다.</td></tr>
 <tr><td>설산 얼음 호수</td><td><b>얼음 호수 한 바퀴</b> 호숫가의 나무 안내판을 누른 뒤, 얼음 문을 차례로 지나 돌아옵니다.</td></tr>
@@ -817,7 +807,7 @@ footer p{max-width:none}
 <tr><td>늪 100%</td><td>연꽃 등불</td></tr>
 <tr><td>바닷가 100%</td><td>진주조개</td></tr>
 <tr><td>호숫가 100%</td><td>나룻배</td></tr>
-<tr><td>활동 숙련 명인</td><td>활동마다 다른 명인 트로피 (모두 9개)</td></tr>
+<tr><td>활동 숙련 등급 명인</td><td>활동마다 다른 명인 트로피 (모두 9개)</td></tr>
 <tr><td>전체 달성률 25%</td><td>유랑 깃털 광채 (머리 위 꾸미기)</td></tr>
 <tr><td>전체 달성률 50%</td><td>펫 외형 길잡이 새</td></tr>
 <tr><td>전체 달성률 75%</td><td>탈것 바람고래</td></tr>
@@ -921,12 +911,12 @@ footer p{max-width:none}
 <tr><td>인벤토리 보호권</td><td class="n">50개</td></tr>
 <tr><td>강화석 랜덤 박스</td><td class="n">100개</td></tr>
 </tbody></table></div>
-<p class="note">강화석 랜덤 박스를 열면 강화석 조각 1~3개가 나옵니다. 별젤리 슬라임을 잡은 적이 있으면 8~15개가 나옵니다.</p>
+<p class="note" data-k="sbox">강화석 랜덤 박스를 열면 강화석 조각 1~3개가 나옵니다. 보스를 잡은 적이 있으면 더 많이 나옵니다.</p>
 </section>
 
 <section id="treasure" data-t="보물 상자">
 <h2>보물 상자</h2>
-<p class="intro">C·B·A·S급 보물 상자는 세공 상인에게 그대로 팔거나, 같은 등급 열쇠로 열어 강화 재료와 여러 아이템을 얻을 수 있습니다. 열쇠는 세공사가 만들며, 재료는 <a href="#life">생활 직업</a>에서 볼 수 있습니다.</p>
+<p class="intro">보물 상자는 세공 상인에게 그대로 팔거나, 같은 등급 열쇠로 열어 강화 재료와 여러 아이템을 얻을 수 있습니다. 열쇠는 세공사가 만들며, 재료는 <a href="#life">생활 직업</a>에서 볼 수 있습니다. 지금 나오는 상자는 C급입니다.</p>
 <div class="cols" id="boxes"></div>
 
 <h3>낚시 보물상자</h3>
@@ -951,7 +941,7 @@ footer p{max-width:none}
 <h2>펫과 탈것</h2>
 <p class="intro">펫에는 생활펫과 전투펫이 있고, 한 번에 한 마리만 꺼낼 수 있습니다. 탈것은 등급이 높을수록 광장에서 빠르게 달립니다.</p>
 <h3>펫</h3>
-<p>펫 티켓으로 14마리 중 하나를 무작위로 얻습니다. 펫 창(. 키)에서 꺼내고 넣습니다. 펫 외형은 펫 외형 상인에게 산 펫 외형 뽑기 토큰(500,000G)으로 뽑고, 어느 펫에나 입힐 수 있습니다.</p>
+<p>펫 티켓으로 14마리 중 하나를 무작위로 얻습니다. 펫 티켓은 <a href="#codex">도감</a> 150종을 등록하면 받습니다. 펫 창(. 키)에서 꺼내고 넣습니다. 펫 외형은 펫 외형 상인에게 산 펫 외형 뽑기 토큰(500,000G)으로 뽑고, 어느 펫에나 입힐 수 있습니다.</p>
 <h4>생활펫</h4>
 <div class="tw"><table><thead><tr><th>펫</th><th>효과</th></tr></thead><tbody id="petlife"></tbody></table></div>
 <h4>전투펫</h4>
@@ -979,7 +969,7 @@ footer p{max-width:none}
 <div class="cols">
 <div class="box"><h3>얻는 법</h3><ul>
 <li>외형 상인에게 외형 코인으로 상자를 삽니다. 꾸밈 랜덤 박스(전체) 1코인, 모자·등 장식·풍선 랜덤 상자 각 3코인입니다.</li>
-<li>외형 코인은 유랑 코인 상점에서 20코인에 사거나, S급 보물 상자를 열어 1개 얻습니다.</li>
+<li>외형 코인은 유랑 코인 상점에서 20코인에 살 수 있고, <a href="#start">출석</a> 5일차에도 1개 받습니다.</li>
 <li>나온 꾸미기 아이템을 우클릭하면 도감에 등록됩니다.</li>
 </ul></div>
 
@@ -1013,7 +1003,7 @@ footer p{max-width:none}
 <h2>자주 묻는 질문</h2>
 <div class="cols">
 <div class="box"><h3>메뉴는 어떻게 여나요?</h3><p>Home 키를 누르거나 <code>/메뉴</code>를 입력하면 열립니다.</p></div>
-<div class="box"><h3>죽으면 아이템을 잃나요?</h3><p>초보자 기간(생활 직업 1차 전직 전)과 보스전에서는 잃지 않습니다. 그 밖에는 인벤토리 보호권이 있어야 잃지 않습니다.</p></div>
+<div class="box"><h3>죽으면 아이템을 잃나요?</h3><p>초보자 기간(생활 직업 1차 전직 전)과 보스전, 투기장에서는 잃지 않습니다. 그 밖에는 인벤토리 보호권이 있어야 잃지 않습니다.</p></div>
 <div class="box"><h3>땅은 어떻게 구하나요?</h3><p>도감 30종을 등록하면 땅문서 1장을 받고, 더 필요하면 기본 상인에게 100,000G에 살 수 있습니다. 땅문서를 들고 광장 주거 구역에서 초록색 청크를 우클릭하면 됩니다.</p></div>
 <div class="box"><h3>생활 직업을 바꿀 수 있나요?</h3><p>유랑 코인 상점에서 생활 직업 초기화권(50코인)을 사서 쓰면 바꿀 수 있습니다.</p></div>
 <div class="box"><h3>전투 직업은 언제 고르나요?</h3><p>도감 100종을 등록하면 고를 수 있습니다.</p></div>
@@ -1042,7 +1032,7 @@ const P=v=>(Math.round(v*1000)/10)+'%';
 const row=a=>'<tr>'+a.map(c=>Array.isArray(c)?'<td class="n">'+c[0]+'</td>':'<td>'+c+'</td>').join('')+'</tr>';
 
 const life=[
-['광부',[10000,25000,50000,80000],['광물·돌 150개마다 성급함 I 15초 · 광물 판매가 +25%','150개마다 성급함 I 15초 · 5% 확률로 광물 +1 · 판매가 +50%','100개마다 성급함 II 15초 · 20% 확률로 광물 +1 · 화염 저항 상시 · 판매가 +100%','100개마다 성급함 II 15초 · 20% 확률로 광물 +2 · 화염 저항 · 판매가 +150%']],
+['광부',[10000,25000,50000,80000],['광물·돌 150개마다 성급함 I 15초 · 광물 판매가 +25%','150개마다 성급함 I 15초 · 5% 확률로 광물 +1 · 판매가 +50%','100개마다 성급함 II 15초 · 20% 확률로 광물 +1 · 화염 저항 상시 · 판매가 +100%','100개마다 성급함 II 15초 · 20% 확률로 광물 +2 · 화염 저항 상시 · 판매가 +150%']],
 ['농부',[5000,25000,60000,100000],['10% 확률로 작물 +1 · 작물 판매가 +20%','15% 확률로 작물 +1 · 판매가 +40%','20% 확률로 작물 +1 · 기본 작물 자동 심기 · 재생 · 판매가 +70%','20% 확률로 작물 +2 · 자동 심기 · 재생 · 판매가 +100%']],
 ['어부',[10000,25000,60000,100000],['5% 확률로 물고기 +1','20% 확률로 물고기 +1 · 물고기 판매가 +100%','30% 확률로 물고기 +1 · 수중 호흡 · 판매가 +150%','30% 확률로 물고기 +2 · 수중 호흡 · 판매가 +300%']],
 ['세공사',[15000,30000,70000,100000],['C급 열쇠 제작','B급 열쇠 제작','A급 열쇠 제작','S급 열쇠 제작']]];
@@ -1055,15 +1045,31 @@ $('pots-c').innerHTML=pots.filter(r=>r[0]==='전투').map(r=>row(r.slice(1))).jo
 const BOSS=[
 ['starjelly','별젤리 슬라임','동굴에 떨어진 별똥별을 삼킨 슬라임. 밤마다 은은하게 빛나며 길 잃은 슬라임들을 불러 모읍니다.',[['입장권','슬라임 동굴 몬스터에게서 얻습니다'],['파티','최대 4명 · 제한 60분'],['보상(1인)','9,000G · 강화석 조각 25~35개 · 별젤리 조각 3개 · 직업 코인 랜덤 상자 30% · 팔찌 효과 변환권 10% · 벨트 초기화권 10%']]]
 ];
+const SECRET={starjelly:{
+box:"보물 상자는 던전 몬스터와 보스 경매에서 얻습니다. 지금 나오는 상자는 C급이며, 확률은 <a href=\"#dungeon\">던전<\/a>에서 볼 수 있습니다.",
+exp:"전투 경험치는 던전 몬스터와 보스를 잡으면 얻습니다. 별젤리 슬라임은 한 사람당 경험치 2,500을 주며, 쓰러진 상태에서 파티가 잡으면 절반만 받습니다.",
+shard:"파편은 보스 경매에서 나옵니다.",
+frag:"보스를 잡으면 강화석 조각을 받습니다.",
+acc:"<tr><td style=\"white-space:nowrap\">희귀<\/td><td style=\"white-space:nowrap\">별젤리 목걸이<\/td><td style=\"min-width:13em\">별젤리 조각 15, 별빛 머금은 점액 18, 강화석 27<\/td><td class=\"n\">110,000G<\/td><\/tr><tr><td style=\"white-space:nowrap\">희귀<\/td><td style=\"white-space:nowrap\">별젤리 반지<\/td><td style=\"min-width:13em\">별젤리 조각 9, 별빛 머금은 점액 12, 강화석 18<\/td><td class=\"n\">70,000G<\/td><\/tr><tr><td style=\"white-space:nowrap\">희귀<\/td><td style=\"white-space:nowrap\">별젤리 귀걸이<\/td><td style=\"min-width:13em\">별젤리 조각 9, 별빛 머금은 점액 12, 강화석 18<\/td><td class=\"n\">70,000G<\/td><\/tr><tr><td style=\"white-space:nowrap\">희귀<\/td><td style=\"white-space:nowrap\">별젤리 벨트<\/td><td style=\"min-width:13em\">별젤리 조각 5, 별빛 머금은 점액 8, 강화석 12<\/td><td class=\"n\">50,000G<\/td><\/tr><tr><td style=\"white-space:nowrap\">희귀<\/td><td style=\"white-space:nowrap\">별젤리 팔찌<\/td><td style=\"min-width:13em\">별젤리 조각 7, 별빛 머금은 점액 10, 강화석 15<\/td><td class=\"n\">60,000G<\/td><\/tr>",
+mat:"별젤리 조각<br><span class=\"note\">별젤리 슬라임 처치 시 1인당 3개<\/span>",
+exch:"<div class=\"tw\"><table><thead><tr><th>보스 재료<\/th><th>1개를 바꾸면<\/th><\/tr><\/thead><tbody><tr><td>별젤리 조각<\/td><td>강화석 조각 3개<\/td><\/tr><\/tbody><\/table><\/div>",
+auc:"<div class=\"tw\"><table><thead><tr><th>경매 물품<\/th><th class=\"n\">별젤리 슬라임<\/th><\/tr><\/thead><tbody><tr><td>보스 강화석 상자<\/td><td class=\"n\">강화석 조각 25~35<\/td><\/tr><tr><td>보물 상자<\/td><td class=\"n\">C급<\/td><\/tr><tr><td>별의 파편<\/td><td class=\"n\">5%<\/td><\/tr><tr><td>달의 파편<\/td><td class=\"n\">5%<\/td><\/tr><tr><td>인벤토리 보호권<\/td><td class=\"n\">10%<\/td><\/tr><tr><td>하락 방지권<\/td><td class=\"n\">20%<\/td><\/tr><tr><td>파괴 방지권<\/td><td class=\"n\">5%<\/td><\/tr><tr><td>벨트 초기화권<\/td><td class=\"n\">10%<\/td><\/tr><\/tbody><\/table><\/div>",
+aucnote:"확률로 나오는 물품이 하나도 없으면 하락 방지권이 대신 나옵니다.",
+aucli:"보스 강화석 상자, 보물 상자, 보스 재료 상자(재료 5개)는 항상 나오고, 나머지는 확률로 나옵니다.",
+belt:"별젤리 슬라임을 잡으면 10% 확률로 벨트 초기화권 1장을 얻습니다. 살아 있는 사람마다 확률을 따로 계산합니다.",
+belt2:"<a href=\"#dungeon\">보스 경매<\/a>에도 확률로 나오며, 유저끼리 거래할 수 있습니다.",
+brace:"별젤리 슬라임을 잡으면 10% 확률로 나옵니다.",
+ticket:"별젤리 슬라임 입장권",
+sbox:"강화석 랜덤 박스를 열면 강화석 조각 1~3개가 나옵니다. 별젤리 슬라임을 잡은 적이 있으면 8~15개가 나옵니다."
+}};
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const drawBoss=d=>{$('bosses').innerHTML=BOSS.map(b=>{const r=d&&d[b[0]];if(!r)return '<div class="box"><h3>???</h3><p class="note">아직 아무도 입장하지 않은 보스입니다.</p></div>';return '<div class="box"><h3>'+b[1]+'</h3><p>'+b[2]+'</p><table><tbody>'+b[3].map(x=>'<tr><td style="white-space:nowrap">'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('')+'</tbody></table><p class="note">처음 입장: '+esc(r.first||'')+'<br>첫 클리어: '+(r.clear?esc([].concat(r.clear).join(', ')):'아직 없음')+'</p></div>'}).join('')};
 drawBoss(null);
-fetch('discovered.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>drawBoss(d)).catch(()=>{});
+/* 보스가 공개되기 전에는 본문에 넣지 않고, 공개되면 채운다 */
+const reveal=d=>{for(const b in SECRET)if(d&&d[b])for(const k in SECRET[b]){const e=document.querySelector('[data-k="'+k+'"]');if(e){e.innerHTML=SECRET[b][k];e.hidden=false}}};
+fetch('discovered.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{const q=$('q').value;unmark();drawBoss(d);reveal(d);if(q)search(q)}).catch(()=>{});
 const boxes=[
-['C','100',['골드 1,000 · 1,500 · 2,000G 중 하나','강화석 조각 9~18개','길벗 전병 3~5개','요구르트 젤리 1개'],['하락 방지권 5% (1)','파괴 방지권 2% (1)','던전 입장권 20% (1)','마을 귀환 주문서 30% (1~2)','생활 보주 3% (1)','인벤토리 보호권 1% (1)']],
-['B','500',['골드 4,000 · 5,000 · 6,000G 중 하나','강화석 조각 18~30개','마을 귀환 주문서 1~3장','생활 보주 1~2개','길벗 전병 5~10개','요구르트 젤리 1~3개'],['하락 방지권 15% (3)','파괴 방지권 8% (2)','인챈트북 뽑기권 5% (1)','던전 입장권 30% (1~2)','전투 보주 10% (1)','인벤토리 보호권 20% (1)']],
-['A','1,000',['골드 15,000 · 20,000 · 25,000G 중 하나','강화석 10~16개','하락 방지권 3~5장','마을 귀환 주문서 2~4장','생활 보주 1~3개','길벗 전병 10~20개','요구르트 젤리 3~8개'],['파괴 방지권 40% (2~3)','달·별의 파편 각 3%','인챈트북 뽑기권 15% (1)','던전 입장권 40% (1~3)','전투 보주 10% (1)','인벤토리 보호권 20% (1)']],
-['S','5,000',['골드 60,000 · 80,000 · 100,000G 중 하나','강화석 20~30개','하락 방지권 5~10장','인챈트북 뽑기권 1장','외형 코인 1개','마을 귀환 주문서 3~5장','생활 보주 3~5개','전투 보주 1개','인벤토리 보호권 1장','길벗 전병 20~32개','요구르트 젤리 8~10개'],['파괴 방지권 75% (3~5)','달·별의 파편 각 10%','던전 입장권 50% (2~4)']]];
+['C','100',['골드 1,000 · 1,500 · 2,000G 중 하나','강화석 조각 9~18개','길벗 전병 3~5개','요구르트 젤리 1개'],['하락 방지권 5% (1)','파괴 방지권 2% (1)','던전 입장권 20% (1)','마을 귀환 주문서 30% (1~2)','생활 보주 3% (1)','인벤토리 보호권 1% (1)']]];
 $('boxes').innerHTML=boxes.map(b=>'<div class="box"><h3>'+b[0]+'급 보물 상자</h3><p class="note">세공 상인 판매가 '+b[1]+'G</p><h4>확정 보상</h4><ul>'+b[2].map(x=>'<li>'+x+'</li>').join('')+'</ul><h4>확률 보상</h4><ul>'+b[3].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
 
 const petLife=[['클레릭','8칸 이내 아이템을 끌어당겨 인벤토리에 넣습니다.'],['루이드','8칸 이내 경험치 구슬을 끌어당깁니다.'],['미스트','물속에서 숨이 줄지 않습니다.'],['브루리아','주인의 주변을 밝혀 줍니다.']];
